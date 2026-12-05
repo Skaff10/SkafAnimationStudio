@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+
+# Temporary & cache files
+.temp/
+**/__pycache__/
+**/_cache/
+*.pyc
+
+# Rendered outputs
+renders/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+mo
+references/
+
+models/
+master-ref/
+
+episodes/
+
+tools/
+caches/

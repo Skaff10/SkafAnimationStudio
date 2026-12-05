@@ -1,0 +1,19 @@
+{
+  "protectedRoot": "apps/renderer/src/videos/bridge",
+  "algorithm": "sha256",
+  "files": {
+    "Bridge.tsx": "b00459e823158d2456a4b3431694a216c6f90a6c2c2c685d9b0ed2bd5755ef4f",
+    "build.ts": "123661159440d3f80a279b858e944d375c11565dfe4444867e9e2aff857f130d",
+    "cardshade.ts": "1fd5ac260f6b3bd9870c02de0b9ba1048feac7e371d64ba71c41332ecc0797f9",
+    "cast.ts": "263810c8382b7bd5221032fdb58a0a2b3079b0d655e2c02d7eef370b192e8a9b",
+    "grade.ts": "7990d14890fd5b3c1a9eeca025dcd182bc80b354088deb24259bd8ad665a8460",
+    "ink.ts": "081e2312e270db2e155dc27f12918bf2f33c8afdc6fad2d64ac5c21a01052e90",
+    "lensblur.ts": "9127af79670739c43126c603ee1afd42b25b4f79881d9a77d4656b2de50c769b",
+    "lights.ts": "3680bf5d46f243e6989eb883e48d7e4d83d985e855e68a3a89dfb299f026b935",
+    "paint.ts": "87fd1869dda4d535a6e3c3dd8c72cacd95c090050fbf5b65eb9a2abcea61a745",
+    "shade.ts": "8ae15854315c3e365dbb181e8d85570e19fe2655069e3dc6c76c2412a51c41a5",
+    "story.ts": "1f6f46068fb983856dcdde2d292e12370ee225258eca4a6e3e1e1d67b74db781",
+    "toon.ts": "524f6dfa0c41d4976268636ce2c3ff910ca65a7bec04648f88d2588e803b9aa5",
+    "world.ts": "2de1348d8c2fc238b2549c1f6fe1d8b12e6ac306bd853c6b312fa3473820f03a"
+  }
+}

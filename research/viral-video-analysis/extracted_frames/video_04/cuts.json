@@ -1,0 +1,8 @@
+{
+  "threshold": 0.25,
+  "cut_count": 1,
+  "cut_timestamps_sec": [
+    3.1
+  ],
+  "avg_shot_length_sec": 32.47
+}

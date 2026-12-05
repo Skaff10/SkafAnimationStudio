@@ -1,0 +1,430 @@
+{
+  "whisper_init": {
+    "device": "cuda",
+    "compute_type": "float16",
+    "note": "CUDA float16 initialized"
+  },
+  "videos": [
+    {
+      "video_id": "video_01",
+      "filename": "An Unstoppable Spear vs an Unbreakable Shield.mp4",
+      "file_size_bytes": 7061166,
+      "duration_sec": 45.103,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "1122921"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "127996"
+          }
+        ],
+        "format": {
+          "duration": "45.103265",
+          "size": "7061166",
+          "bit_rate": "1252444"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -15.1,
+        "lra_lu": 2.3,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 165,
+        "wpm": 219.5,
+        "pause_count": 0
+      },
+      "visual_summary": {
+        "sec_frames_count": 45,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 1,
+          "cut_timestamps_sec": [
+            28.033
+          ],
+          "avg_shot_length_sec": 22.55
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_01_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_01_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_01_cuts_sheet.jpg"
+        ]
+      }
+    },
+    {
+      "video_id": "video_02",
+      "filename": "How Mine Salting Worked.mp4",
+      "file_size_bytes": 11036893,
+      "duration_sec": 61.148,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "1313482"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "128031"
+          }
+        ],
+        "format": {
+          "duration": "61.148254",
+          "size": "11036893",
+          "bit_rate": "1443952"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -14.3,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 231,
+        "wpm": 226.7,
+        "pause_count": 0
+      },
+      "visual_summary": {
+        "sec_frames_count": 61,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 16,
+          "cut_timestamps_sec": [
+            9.233,
+            10.733,
+            16.133,
+            21.5,
+            24.567,
+            27.5,
+            28.9,
+            31.033,
+            34.0,
+            35.7,
+            43.2,
+            45.367,
+            46.267,
+            51.233,
+            53.8,
+            54.767
+          ],
+          "avg_shot_length_sec": 3.6
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_02_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_02_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_02_sheet_03.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_02_cuts_sheet.jpg"
+        ]
+      }
+    },
+    {
+      "video_id": "video_03",
+      "filename": "How One Cart Stopped an Entire Army.mp4",
+      "file_size_bytes": 18790981,
+      "duration_sec": 66.93,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "2117178"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "127958"
+          }
+        ],
+        "format": {
+          "duration": "66.930023",
+          "size": "18790981",
+          "bit_rate": "2246045"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -14.1,
+        "lra_lu": 2.9,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 235,
+        "wpm": 210.7,
+        "pause_count": 0
+      },
+      "visual_summary": {
+        "sec_frames_count": 67,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 0,
+          "cut_timestamps_sec": [],
+          "avg_shot_length_sec": 66.93
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_03_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_03_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_03_sheet_03.jpg"
+        ]
+      }
+    },
+    {
+      "video_id": "video_04",
+      "filename": "The Ancient Jar That Warned an Empire.mp4",
+      "file_size_bytes": 10335000,
+      "duration_sec": 64.933,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "1143169"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "128004"
+          }
+        ],
+        "format": {
+          "duration": "64.933107",
+          "size": "10335000",
+          "bit_rate": "1273310"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -14.1,
+        "lra_lu": 2.1,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 235,
+        "wpm": 217.1,
+        "pause_count": 1
+      },
+      "visual_summary": {
+        "sec_frames_count": 65,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 1,
+          "cut_timestamps_sec": [
+            3.1
+          ],
+          "avg_shot_length_sec": 32.47
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_04_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_04_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_04_sheet_03.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_04_cuts_sheet.jpg"
+        ]
+      }
+    },
+    {
+      "video_id": "video_05",
+      "filename": "Why Humans Can't Pick Random Numbers.mp4",
+      "file_size_bytes": 7138367,
+      "duration_sec": 47.193,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "1080188"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "127964"
+          }
+        ],
+        "format": {
+          "duration": "47.193061",
+          "size": "7138367",
+          "bit_rate": "1210070"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -13.3,
+        "lra_lu": 0.8,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 166,
+        "wpm": 211.0,
+        "pause_count": 3
+      },
+      "visual_summary": {
+        "sec_frames_count": 47,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 1,
+          "cut_timestamps_sec": [
+            14.333
+          ],
+          "avg_shot_length_sec": 23.6
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_05_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_05_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_05_cuts_sheet.jpg"
+        ]
+      }
+    },
+    {
+      "video_id": "video_06",
+      "filename": "Why Sailors Carried Storm Oil.mp4",
+      "file_size_bytes": 11843352,
+      "duration_sec": 64.654,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "bit_rate": "1335317"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "127984"
+          }
+        ],
+        "format": {
+          "duration": "64.654467",
+          "size": "11843352",
+          "bit_rate": "1465433"
+        }
+      },
+      "audio_stats": {
+        "integrated_lufs": -14.1,
+        "lra_lu": 1.0,
+        "true_peak_dbfs": null,
+        "silences_35db_030s": []
+      },
+      "transcript_summary": {
+        "device_used": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "word_count": 246,
+        "wpm": 228.3,
+        "pause_count": 1
+      },
+      "visual_summary": {
+        "sec_frames_count": 65,
+        "cuts_meta": {
+          "threshold": 0.25,
+          "cut_count": 0,
+          "cut_timestamps_sec": [],
+          "avg_shot_length_sec": 64.65
+        },
+        "contact_sheets": [
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_06_sheet_01.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_06_sheet_02.jpg",
+          "D:\\SkafAnimationStudio\\research\\viral-video-analysis\\contact_sheets\\video_06_sheet_03.jpg"
+        ]
+      }
+    }
+  ]
+}

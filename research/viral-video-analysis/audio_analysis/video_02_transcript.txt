@@ -1,0 +1,37 @@
+# video_02 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 61.15s | Words: 231 | WPM: 226.7
+# Loudness: -14.3 LUFS | LRA: 1.1 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator + Character Voices)
+[00:00.00 - 00:03.54] [NARRATOR] He loaded the shotgun with gold and fired it into the walls of the mine.
+[00:03.74 - 00:06.36] [NARRATOR] His buddy just watches the gold vanish into the rock.
+[00:06.52 - 00:08.88] [BUDDY] So we're shooting gold into a gold mine?
+[00:09.10 - 00:10.56] [NARRATOR] You see, it's called salting.
+[00:10.72 - 00:13.76] [NARRATOR] He's dug this mine for ten years and found nothing but rock,
+[00:13.90 - 00:16.00] [NARRATOR] and tomorrow a rich guy is coming to buy it.
+[00:16.08 - 00:18.62] [NARRATOR] So he spent his last hundred bucks on gold dust instead.
+[00:18.90 - 00:23.16] [NARRATOR] Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.
+[00:23.32 - 00:25.82] [NARRATOR] But he's brought an expert, and the expert isn't stupid.
+[00:25.82 - 00:30.46] [NARRATOR] He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.
+[00:30.64 - 00:33.32] [NARRATOR] But under his magnifying glass, every flake is flat.
+[00:33.58 - 00:36.96] [NARRATOR] Somebody shot this gold into the wall, but the rich guy just laughs.
+[00:37.24 - 00:39.42] [RICH GUY] Why would anyone shoot gold into a wall? That's insane!
+[00:39.56 - 00:41.50] [NARRATOR] ...and his buddy nods.
+[00:41.72 - 00:42.72] [BUDDY] Completely insane.
+[00:43.06 - 00:46.02] [NARRATOR] So the rich guy pays up, and while those two bolt with the money,
+[00:46.18 - 00:49.12] [NARRATOR] he stays behind and pulls a stick of dynamite out of his suit.
+[00:49.24 - 00:52.08] [NARRATOR] He's never mined a day in his life, so he just lights it,
+[00:52.16 - 00:54.76] [NARRATOR] tosses it down the tunnel like a firecracker, and runs.
+[00:54.76 - 00:58.82] [NARRATOR] And when the dust clears, there's a vein of real gold as thick as your arm.
+[00:59.00 - 01:00.92] [NARRATOR] 10 feet past where the last guy gave up.
+
+## Verified Audio Events & Pauses
+- [00:00.0 - 01:01.1] Upbeat Old West / folk-adventure background music (acoustic guitar/banjo/percussion), pausing/ducking slightly for comedic beats.
+- [00:01.0 - 00:03.5] Shotgun load click + loud shotgun blast + rock impact echo.
+- [00:17.5 - 00:18.5] Metallic coin/gold shimmer on gold plate reveal.
+- [00:19.0 - 00:22.8] Vintage car engine/horn + wooden beam *bonk* when rich guy bangs his head.
+- [00:26.0 - 00:30.4] Pickaxe *clang* + water/pan swirling slosh.
+- [00:37.0 - 00:39.4] Rich guy hearty laugh before/during his line.
+- [00:51.0 - 00:55.5] Match strike + fuse hiss + massive dynamite explosion + falling rubble.
+- [00:56.0 - 01:00.9] Magical/triumphant gold shimmer chord on real gold vein reveal.

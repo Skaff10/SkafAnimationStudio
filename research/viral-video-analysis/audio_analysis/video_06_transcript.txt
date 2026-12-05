@@ -1,0 +1,48 @@
+# video_06 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 64.65s | Words: 246 | WPM: 228.3
+# Loudness: -14.1 LUFS | LRA: 1.0 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator + Character Voices)
+[00:00.00 - 00:01.72] [NARRATOR] He poured cooking oil into the sea.
+[00:01.92 - 00:03.86] [NARRATOR] With a pirate ship so close behind them,
+[00:03.94 - 00:05.36] [NARRATOR] he could hear the pirates laughing.
+[00:05.62 - 00:07.38] [NARRATOR] His captain grabs him by the collar and goes,
+[00:07.62 - 00:08.72] [CAPTAIN] "We're about to get boarded,
+[00:08.82 - 00:09.70] [CAPTAIN] and you're making soup?"
+[00:09.96 - 00:10.96] [NARRATOR] But he doesn't even look up.
+[00:11.16 - 00:14.00] [NARRATOR] He just points at the black clouds, "Steer into the storm."
+[00:14.20 - 00:16.32] [NARRATOR] The captain yells that they'll never survive it.
+[00:16.40 - 00:18.46] [NARRATOR] And all he gets back is, "Trust the oil."
+[00:18.64 - 00:20.98] [NARRATOR] But then, a grappling hook clangs off the railing.
+[00:21.10 - 00:22.32] [NARRATOR] So the captain turns the wheel
+[00:22.32 - 00:23.98] [NARRATOR] and the pirates couldn't be happier.
+[00:24.18 - 00:25.24] [PIRATE] "Why waste a cannonball
+[00:25.24 - 00:26.58] [PIRATE] when the storm will do it for free?"
+[00:26.84 - 00:29.24] [NARRATOR] Deeper in, the waves get taller than the mast.
+[00:29.24 - 00:31.98] [NARRATOR] And the crew is tying themselves to anything bolted down.
+[00:32.20 - 00:34.36] [NARRATOR] But he's still pouring, a little at a time.
+[00:34.56 - 00:36.40] [NARRATOR] Always on the side the wind is coming from.
+[00:36.66 - 00:38.38] [NARRATOR] Then the pirates swing in to board.
+[00:38.56 - 00:40.66] [NARRATOR] And up ahead, a wave big enough to swallow
+[00:40.66 - 00:42.66] [NARRATOR] both ships rises out of the dark.
+[00:42.90 - 00:45.52] [NARRATOR] You see, sailors really carried oil just for this.
+[00:45.78 - 00:47.04] [NARRATOR] They called it storm oil.
+[00:47.26 - 00:48.50] [NARRATOR] Ever blown on a bowl of soup?
+[00:48.70 - 00:50.70] [NARRATOR] The broth ripples, but the oily spots
+[00:50.70 - 00:53.48] [NARRATOR] stay perfectly smooth because your breath can't grab them.
+[00:53.60 - 00:55.94] [NARRATOR] And a wave can't crash if the wind can't grab it.
+[00:56.02 - 00:58.18] [NARRATOR] So when the wave reaches their oily patch of sea,
+[00:58.18 - 01:00.26] [NARRATOR] it just lifts the ship and sets it down.
+[00:100.42 - 01:02.36] [NARRATOR] And 50 yards behind, it curls over
+[01:02.36 - 01:04.42] [NARRATOR] and drops straight onto the pirate's deck.
+
+## Verified Audio Events & Pauses
+- [00:00.0 - 01:04.6] Swashbuckling nautical orchestral score, shifting to dark storm tension at 0:26 and triumphant swell at 0:58.
+- [00:01.0 - 00:02.0] Liquid pouring splash.
+- [00:04.0 - 00:05.3] Pirate laughter SFX.
+- [00:18.6 - 00:20.0] Metallic grappling hook *clang* on wooden railing.
+- [00:26.8 - 00:42.7] Howling wind, thunderclaps, creaking ship timbers, and roaring ocean waves.
+- [00:43.1 - 00:43.6] Pause (0.48s) as scene shifts to calm ship galley for soup explanation.
+- [00:51.0 - 00:52.5] Gentle breath/whoosh on soup bowl.
+- [01:01.5 - 01:04.4] Massive wave crash + wood splintering explosion on pirate ship.

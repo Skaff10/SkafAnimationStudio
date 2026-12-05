@@ -1,0 +1,1824 @@
+{
+  "video_id": "video_02",
+  "model": "small",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "en",
+  "language_probability": 0.999,
+  "duration_sec": 61.148,
+  "word_count": 231,
+  "wpm": 226.7,
+  "audio_stats": {
+    "integrated_lufs": -14.3,
+    "lra_lu": 1.1,
+    "true_peak_dbfs": null,
+    "silences_35db_030s": []
+  },
+  "pauses_ge_035s": [],
+  "rms_envelope_per_sec": [
+    {
+      "second": 0,
+      "rms_dbfs": -16.57
+    },
+    {
+      "second": 1,
+      "rms_dbfs": -16.6
+    },
+    {
+      "second": 2,
+      "rms_dbfs": -16.58
+    },
+    {
+      "second": 3,
+      "rms_dbfs": -18.52
+    },
+    {
+      "second": 4,
+      "rms_dbfs": -17.73
+    },
+    {
+      "second": 5,
+      "rms_dbfs": -16.1
+    },
+    {
+      "second": 6,
+      "rms_dbfs": -18.23
+    },
+    {
+      "second": 7,
+      "rms_dbfs": -16.53
+    },
+    {
+      "second": 8,
+      "rms_dbfs": -17.74
+    },
+    {
+      "second": 9,
+      "rms_dbfs": -18.01
+    },
+    {
+      "second": 10,
+      "rms_dbfs": -17.73
+    },
+    {
+      "second": 11,
+      "rms_dbfs": -17.09
+    },
+    {
+      "second": 12,
+      "rms_dbfs": -15.15
+    },
+    {
+      "second": 13,
+      "rms_dbfs": -18.95
+    },
+    {
+      "second": 14,
+      "rms_dbfs": -16.77
+    },
+    {
+      "second": 15,
+      "rms_dbfs": -17.1
+    },
+    {
+      "second": 16,
+      "rms_dbfs": -18.42
+    },
+    {
+      "second": 17,
+      "rms_dbfs": -15.58
+    },
+    {
+      "second": 18,
+      "rms_dbfs": -17.48
+    },
+    {
+      "second": 19,
+      "rms_dbfs": -17.45
+    },
+    {
+      "second": 20,
+      "rms_dbfs": -16.04
+    },
+    {
+      "second": 21,
+      "rms_dbfs": -17.15
+    },
+    {
+      "second": 22,
+      "rms_dbfs": -16.81
+    },
+    {
+      "second": 23,
+      "rms_dbfs": -17.13
+    },
+    {
+      "second": 24,
+      "rms_dbfs": -19.74
+    },
+    {
+      "second": 25,
+      "rms_dbfs": -17.96
+    },
+    {
+      "second": 26,
+      "rms_dbfs": -17.32
+    },
+    {
+      "second": 27,
+      "rms_dbfs": -17.14
+    },
+    {
+      "second": 28,
+      "rms_dbfs": -16.44
+    },
+    {
+      "second": 29,
+      "rms_dbfs": -17.77
+    },
+    {
+      "second": 30,
+      "rms_dbfs": -17.07
+    },
+    {
+      "second": 31,
+      "rms_dbfs": -17.82
+    },
+    {
+      "second": 32,
+      "rms_dbfs": -18.3
+    },
+    {
+      "second": 33,
+      "rms_dbfs": -18.85
+    },
+    {
+      "second": 34,
+      "rms_dbfs": -16.46
+    },
+    {
+      "second": 35,
+      "rms_dbfs": -17.21
+    },
+    {
+      "second": 36,
+      "rms_dbfs": -18.2
+    },
+    {
+      "second": 37,
+      "rms_dbfs": -17.53
+    },
+    {
+      "second": 38,
+      "rms_dbfs": -15.89
+    },
+    {
+      "second": 39,
+      "rms_dbfs": -17.94
+    },
+    {
+      "second": 40,
+      "rms_dbfs": -17.54
+    },
+    {
+      "second": 41,
+      "rms_dbfs": -19.52
+    },
+    {
+      "second": 42,
+      "rms_dbfs": -19.4
+    },
+    {
+      "second": 43,
+      "rms_dbfs": -17.45
+    },
+    {
+      "second": 44,
+      "rms_dbfs": -16.5
+    },
+    {
+      "second": 45,
+      "rms_dbfs": -15.89
+    },
+    {
+      "second": 46,
+      "rms_dbfs": -18.5
+    },
+    {
+      "second": 47,
+      "rms_dbfs": -17.82
+    },
+    {
+      "second": 48,
+      "rms_dbfs": -16.56
+    },
+    {
+      "second": 49,
+      "rms_dbfs": -16.67
+    },
+    {
+      "second": 50,
+      "rms_dbfs": -17.04
+    },
+    {
+      "second": 51,
+      "rms_dbfs": -17.98
+    },
+    {
+      "second": 52,
+      "rms_dbfs": -18.29
+    },
+    {
+      "second": 53,
+      "rms_dbfs": -17.02
+    },
+    {
+      "second": 54,
+      "rms_dbfs": -16.48
+    },
+    {
+      "second": 55,
+      "rms_dbfs": -17.12
+    },
+    {
+      "second": 56,
+      "rms_dbfs": -16.83
+    },
+    {
+      "second": 57,
+      "rms_dbfs": -16.09
+    },
+    {
+      "second": 58,
+      "rms_dbfs": -18.21
+    },
+    {
+      "second": 59,
+      "rms_dbfs": -17.68
+    },
+    {
+      "second": 60,
+      "rms_dbfs": -16.75
+    },
+    {
+      "second": 61,
+      "rms_dbfs": -39.67
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.54,
+      "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": " He",
+          "probability": 0.842
+        },
+        {
+          "start": 0.18,
+          "end": 0.44,
+          "word": " loaded",
+          "probability": 0.985
+        },
+        {
+          "start": 0.44,
+          "end": 0.62,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 0.62,
+          "end": 0.9,
+          "word": " shotgun",
+          "probability": 0.918
+        },
+        {
+          "start": 0.9,
+          "end": 1.22,
+          "word": " with",
+          "probability": 0.994
+        },
+        {
+          "start": 1.22,
+          "end": 1.52,
+          "word": " gold",
+          "probability": 0.958
+        },
+        {
+          "start": 1.52,
+          "end": 1.84,
+          "word": " and",
+          "probability": 0.84
+        },
+        {
+          "start": 1.84,
+          "end": 2.2,
+          "word": " fired",
+          "probability": 0.994
+        },
+        {
+          "start": 2.2,
+          "end": 2.38,
+          "word": " it",
+          "probability": 0.981
+        },
+        {
+          "start": 2.38,
+          "end": 2.58,
+          "word": " into",
+          "probability": 0.975
+        },
+        {
+          "start": 2.58,
+          "end": 2.74,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 2.74,
+          "end": 2.98,
+          "word": " walls",
+          "probability": 0.992
+        },
+        {
+          "start": 2.98,
+          "end": 3.16,
+          "word": " of",
+          "probability": 0.997
+        },
+        {
+          "start": 3.16,
+          "end": 3.28,
+          "word": " the",
+          "probability": 0.971
+        },
+        {
+          "start": 3.28,
+          "end": 3.54,
+          "word": " mine.",
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.74,
+      "end": 6.36,
+      "text": "His buddy just watches the gold vanish into the rock.",
+      "words": [
+        {
+          "start": 3.74,
+          "end": 3.88,
+          "word": " His",
+          "probability": 0.976
+        },
+        {
+          "start": 3.88,
+          "end": 4.16,
+          "word": " buddy",
+          "probability": 0.977
+        },
+        {
+          "start": 4.16,
+          "end": 4.4,
+          "word": " just",
+          "probability": 0.987
+        },
+        {
+          "start": 4.4,
+          "end": 4.74,
+          "word": " watches",
+          "probability": 0.961
+        },
+        {
+          "start": 4.74,
+          "end": 4.94,
+          "word": " the",
+          "probability": 0.989
+        },
+        {
+          "start": 4.94,
+          "end": 5.14,
+          "word": " gold",
+          "probability": 0.996
+        },
+        {
+          "start": 5.14,
+          "end": 5.64,
+          "word": " vanish",
+          "probability": 0.989
+        },
+        {
+          "start": 5.64,
+          "end": 5.86,
+          "word": " into",
+          "probability": 0.994
+        },
+        {
+          "start": 5.86,
+          "end": 6.0,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 6.0,
+          "end": 6.36,
+          "word": " rock.",
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.52,
+      "end": 8.88,
+      "text": "So we're shooting gold into a gold mine?",
+      "words": [
+        {
+          "start": 6.52,
+          "end": 6.82,
+          "word": " So",
+          "probability": 0.96
+        },
+        {
+          "start": 6.82,
+          "end": 7.08,
+          "word": " we're",
+          "probability": 0.772
+        },
+        {
+          "start": 7.08,
+          "end": 7.32,
+          "word": " shooting",
+          "probability": 0.997
+        },
+        {
+          "start": 7.32,
+          "end": 7.78,
+          "word": " gold",
+          "probability": 0.968
+        },
+        {
+          "start": 7.78,
+          "end": 8.18,
+          "word": " into",
+          "probability": 0.843
+        },
+        {
+          "start": 8.18,
+          "end": 8.38,
+          "word": " a",
+          "probability": 0.992
+        },
+        {
+          "start": 8.38,
+          "end": 8.64,
+          "word": " gold",
+          "probability": 0.996
+        },
+        {
+          "start": 8.64,
+          "end": 8.88,
+          "word": " mine?",
+          "probability": 0.922
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.1,
+      "end": 10.56,
+      "text": "You see, it's called salting.",
+      "words": [
+        {
+          "start": 9.1,
+          "end": 9.22,
+          "word": " You",
+          "probability": 0.896
+        },
+        {
+          "start": 9.22,
+          "end": 9.4,
+          "word": " see,",
+          "probability": 0.997
+        },
+        {
+          "start": 9.58,
+          "end": 9.72,
+          "word": " it's",
+          "probability": 0.99
+        },
+        {
+          "start": 9.72,
+          "end": 9.96,
+          "word": " called",
+          "probability": 0.998
+        },
+        {
+          "start": 9.96,
+          "end": 10.56,
+          "word": " salting.",
+          "probability": 0.858
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 10.72,
+      "end": 13.76,
+      "text": "He's dug this mine for ten years and found nothing but rock,",
+      "words": [
+        {
+          "start": 10.72,
+          "end": 10.9,
+          "word": " He's",
+          "probability": 0.989
+        },
+        {
+          "start": 10.9,
+          "end": 11.04,
+          "word": " dug",
+          "probability": 0.998
+        },
+        {
+          "start": 11.04,
+          "end": 11.24,
+          "word": " this",
+          "probability": 0.991
+        },
+        {
+          "start": 11.24,
+          "end": 11.48,
+          "word": " mine",
+          "probability": 0.984
+        },
+        {
+          "start": 11.48,
+          "end": 11.68,
+          "word": " for",
+          "probability": 0.998
+        },
+        {
+          "start": 11.68,
+          "end": 11.98,
+          "word": " ten",
+          "probability": 0.466
+        },
+        {
+          "start": 11.98,
+          "end": 12.38,
+          "word": " years",
+          "probability": 0.999
+        },
+        {
+          "start": 12.38,
+          "end": 12.6,
+          "word": " and",
+          "probability": 0.911
+        },
+        {
+          "start": 12.6,
+          "end": 12.78,
+          "word": " found",
+          "probability": 0.998
+        },
+        {
+          "start": 12.78,
+          "end": 13.22,
+          "word": " nothing",
+          "probability": 0.998
+        },
+        {
+          "start": 13.22,
+          "end": 13.42,
+          "word": " but",
+          "probability": 0.998
+        },
+        {
+          "start": 13.42,
+          "end": 13.76,
+          "word": " rock,",
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.9,
+      "end": 16.0,
+      "text": "and tomorrow a rich guy is coming to buy it.",
+      "words": [
+        {
+          "start": 13.9,
+          "end": 14.0,
+          "word": " and",
+          "probability": 0.985
+        },
+        {
+          "start": 14.0,
+          "end": 14.36,
+          "word": " tomorrow",
+          "probability": 0.989
+        },
+        {
+          "start": 14.36,
+          "end": 14.7,
+          "word": " a",
+          "probability": 0.676
+        },
+        {
+          "start": 14.7,
+          "end": 14.92,
+          "word": " rich",
+          "probability": 0.991
+        },
+        {
+          "start": 14.92,
+          "end": 15.16,
+          "word": " guy",
+          "probability": 0.997
+        },
+        {
+          "start": 15.16,
+          "end": 15.3,
+          "word": " is",
+          "probability": 0.994
+        },
+        {
+          "start": 15.3,
+          "end": 15.48,
+          "word": " coming",
+          "probability": 0.995
+        },
+        {
+          "start": 15.48,
+          "end": 15.64,
+          "word": " to",
+          "probability": 0.998
+        },
+        {
+          "start": 15.64,
+          "end": 15.84,
+          "word": " buy",
+          "probability": 0.998
+        },
+        {
+          "start": 15.84,
+          "end": 16.0,
+          "word": " it.",
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 16.08,
+      "end": 18.62,
+      "text": "So he spent his last hundred bucks on gold dust instead.",
+      "words": [
+        {
+          "start": 16.08,
+          "end": 16.2,
+          "word": " So",
+          "probability": 0.99
+        },
+        {
+          "start": 16.2,
+          "end": 16.32,
+          "word": " he",
+          "probability": 0.972
+        },
+        {
+          "start": 16.32,
+          "end": 16.48,
+          "word": " spent",
+          "probability": 0.96
+        },
+        {
+          "start": 16.48,
+          "end": 16.66,
+          "word": " his",
+          "probability": 0.992
+        },
+        {
+          "start": 16.66,
+          "end": 16.84,
+          "word": " last",
+          "probability": 0.99
+        },
+        {
+          "start": 16.84,
+          "end": 17.16,
+          "word": " hundred",
+          "probability": 0.759
+        },
+        {
+          "start": 17.16,
+          "end": 17.46,
+          "word": " bucks",
+          "probability": 0.988
+        },
+        {
+          "start": 17.46,
+          "end": 17.68,
+          "word": " on",
+          "probability": 0.996
+        },
+        {
+          "start": 17.68,
+          "end": 17.96,
+          "word": " gold",
+          "probability": 0.984
+        },
+        {
+          "start": 17.96,
+          "end": 18.26,
+          "word": " dust",
+          "probability": 0.997
+        },
+        {
+          "start": 18.26,
+          "end": 18.62,
+          "word": " instead.",
+          "probability": 0.986
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 18.9,
+      "end": 23.16,
+      "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+      "words": [
+        {
+          "start": 18.9,
+          "end": 19.1,
+          "word": " Next",
+          "probability": 0.988
+        },
+        {
+          "start": 19.1,
+          "end": 19.42,
+          "word": " morning,",
+          "probability": 0.998
+        },
+        {
+          "start": 19.68,
+          "end": 19.72,
+          "word": " the",
+          "probability": 0.982
+        },
+        {
+          "start": 19.72,
+          "end": 19.92,
+          "word": " rich",
+          "probability": 0.998
+        },
+        {
+          "start": 19.92,
+          "end": 20.12,
+          "word": " guy",
+          "probability": 0.994
+        },
+        {
+          "start": 20.12,
+          "end": 20.38,
+          "word": " rolls",
+          "probability": 0.991
+        },
+        {
+          "start": 20.38,
+          "end": 20.62,
+          "word": " up",
+          "probability": 0.996
+        },
+        {
+          "start": 20.62,
+          "end": 20.74,
+          "word": " in",
+          "probability": 0.996
+        },
+        {
+          "start": 20.74,
+          "end": 20.82,
+          "word": " a",
+          "probability": 0.988
+        },
+        {
+          "start": 20.82,
+          "end": 21.02,
+          "word": " white",
+          "probability": 0.99
+        },
+        {
+          "start": 21.02,
+          "end": 21.34,
+          "word": " suit",
+          "probability": 0.999
+        },
+        {
+          "start": 21.34,
+          "end": 21.58,
+          "word": " and",
+          "probability": 0.978
+        },
+        {
+          "start": 21.58,
+          "end": 21.94,
+          "word": " bangs",
+          "probability": 0.946
+        },
+        {
+          "start": 21.94,
+          "end": 22.14,
+          "word": " his",
+          "probability": 0.997
+        },
+        {
+          "start": 22.14,
+          "end": 22.38,
+          "word": " head",
+          "probability": 0.999
+        },
+        {
+          "start": 22.38,
+          "end": 22.5,
+          "word": " on",
+          "probability": 0.996
+        },
+        {
+          "start": 22.5,
+          "end": 22.62,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 22.62,
+          "end": 22.86,
+          "word": " first",
+          "probability": 0.993
+        },
+        {
+          "start": 22.86,
+          "end": 23.16,
+          "word": " beam.",
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 23.32,
+      "end": 25.82,
+      "text": "But he's brought an expert, and the expert isn't stupid.",
+      "words": [
+        {
+          "start": 23.32,
+          "end": 23.42,
+          "word": " But",
+          "probability": 0.991
+        },
+        {
+          "start": 23.42,
+          "end": 23.6,
+          "word": " he's",
+          "probability": 0.984
+        },
+        {
+          "start": 23.6,
+          "end": 23.74,
+          "word": " brought",
+          "probability": 0.995
+        },
+        {
+          "start": 23.74,
+          "end": 23.92,
+          "word": " an",
+          "probability": 0.989
+        },
+        {
+          "start": 23.92,
+          "end": 24.18,
+          "word": " expert,",
+          "probability": 0.996
+        },
+        {
+          "start": 24.42,
+          "end": 24.5,
+          "word": " and",
+          "probability": 0.996
+        },
+        {
+          "start": 24.5,
+          "end": 24.58,
+          "word": " the",
+          "probability": 0.996
+        },
+        {
+          "start": 24.58,
+          "end": 25.04,
+          "word": " expert",
+          "probability": 0.996
+        },
+        {
+          "start": 25.04,
+          "end": 25.46,
+          "word": " isn't",
+          "probability": 0.998
+        },
+        {
+          "start": 25.46,
+          "end": 25.82,
+          "word": " stupid.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 25.82,
+      "end": 30.46,
+      "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+      "words": [
+        {
+          "start": 25.82,
+          "end": 26.12,
+          "word": " He",
+          "probability": 0.428
+        },
+        {
+          "start": 26.12,
+          "end": 26.58,
+          "word": " smashes",
+          "probability": 0.839
+        },
+        {
+          "start": 26.58,
+          "end": 26.78,
+          "word": " a",
+          "probability": 0.982
+        },
+        {
+          "start": 26.78,
+          "end": 26.96,
+          "word": " chunk",
+          "probability": 0.988
+        },
+        {
+          "start": 26.96,
+          "end": 27.12,
+          "word": " of",
+          "probability": 0.995
+        },
+        {
+          "start": 27.12,
+          "end": 27.4,
+          "word": " wall,",
+          "probability": 0.924
+        },
+        {
+          "start": 27.6,
+          "end": 28.02,
+          "word": " swirls",
+          "probability": 0.995
+        },
+        {
+          "start": 28.02,
+          "end": 28.1,
+          "word": " it",
+          "probability": 0.988
+        },
+        {
+          "start": 28.1,
+          "end": 28.22,
+          "word": " in",
+          "probability": 0.991
+        },
+        {
+          "start": 28.22,
+          "end": 28.28,
+          "word": " a",
+          "probability": 0.983
+        },
+        {
+          "start": 28.28,
+          "end": 28.56,
+          "word": " pan,",
+          "probability": 0.985
+        },
+        {
+          "start": 28.76,
+          "end": 28.82,
+          "word": " and",
+          "probability": 0.977
+        },
+        {
+          "start": 28.82,
+          "end": 29.12,
+          "word": " gold",
+          "probability": 0.85
+        },
+        {
+          "start": 29.12,
+          "end": 29.42,
+          "word": " flakes",
+          "probability": 0.729
+        },
+        {
+          "start": 29.42,
+          "end": 29.86,
+          "word": " spin",
+          "probability": 0.992
+        },
+        {
+          "start": 29.86,
+          "end": 30.06,
+          "word": " to",
+          "probability": 0.984
+        },
+        {
+          "start": 30.06,
+          "end": 30.16,
+          "word": " the",
+          "probability": 0.998
+        },
+        {
+          "start": 30.16,
+          "end": 30.46,
+          "word": " bottom.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 30.64,
+      "end": 33.32,
+      "text": "But under his magnifying glass, every flake is flat.",
+      "words": [
+        {
+          "start": 30.64,
+          "end": 30.7,
+          "word": " But",
+          "probability": 0.98
+        },
+        {
+          "start": 30.7,
+          "end": 30.92,
+          "word": " under",
+          "probability": 0.942
+        },
+        {
+          "start": 30.92,
+          "end": 31.04,
+          "word": " his",
+          "probability": 0.99
+        },
+        {
+          "start": 31.04,
+          "end": 31.52,
+          "word": " magnifying",
+          "probability": 0.995
+        },
+        {
+          "start": 31.52,
+          "end": 31.94,
+          "word": " glass,",
+          "probability": 0.996
+        },
+        {
+          "start": 32.12,
+          "end": 32.4,
+          "word": " every",
+          "probability": 0.982
+        },
+        {
+          "start": 32.4,
+          "end": 32.8,
+          "word": " flake",
+          "probability": 0.976
+        },
+        {
+          "start": 32.8,
+          "end": 32.96,
+          "word": " is",
+          "probability": 0.998
+        },
+        {
+          "start": 32.96,
+          "end": 33.32,
+          "word": " flat.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 33.58,
+      "end": 36.96,
+      "text": "Somebody shot this gold into the wall, but the rich guy just laughs.",
+      "words": [
+        {
+          "start": 33.58,
+          "end": 33.86,
+          "word": " Somebody",
+          "probability": 0.95
+        },
+        {
+          "start": 33.86,
+          "end": 34.24,
+          "word": " shot",
+          "probability": 0.99
+        },
+        {
+          "start": 34.24,
+          "end": 34.44,
+          "word": " this",
+          "probability": 0.98
+        },
+        {
+          "start": 34.44,
+          "end": 34.78,
+          "word": " gold",
+          "probability": 0.967
+        },
+        {
+          "start": 34.78,
+          "end": 35.04,
+          "word": " into",
+          "probability": 0.987
+        },
+        {
+          "start": 35.04,
+          "end": 35.2,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 35.2,
+          "end": 35.52,
+          "word": " wall,",
+          "probability": 0.998
+        },
+        {
+          "start": 35.68,
+          "end": 35.78,
+          "word": " but",
+          "probability": 0.984
+        },
+        {
+          "start": 35.78,
+          "end": 35.88,
+          "word": " the",
+          "probability": 0.987
+        },
+        {
+          "start": 35.88,
+          "end": 36.1,
+          "word": " rich",
+          "probability": 0.983
+        },
+        {
+          "start": 36.1,
+          "end": 36.34,
+          "word": " guy",
+          "probability": 0.997
+        },
+        {
+          "start": 36.34,
+          "end": 36.58,
+          "word": " just",
+          "probability": 0.985
+        },
+        {
+          "start": 36.58,
+          "end": 36.96,
+          "word": " laughs.",
+          "probability": 0.984
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 37.24,
+      "end": 39.42,
+      "text": "Why would anyone shoot gold into a wall?",
+      "words": [
+        {
+          "start": 37.24,
+          "end": 37.42,
+          "word": " Why",
+          "probability": 0.827
+        },
+        {
+          "start": 37.42,
+          "end": 37.6,
+          "word": " would",
+          "probability": 0.996
+        },
+        {
+          "start": 37.6,
+          "end": 37.86,
+          "word": " anyone",
+          "probability": 0.99
+        },
+        {
+          "start": 37.86,
+          "end": 38.26,
+          "word": " shoot",
+          "probability": 0.99
+        },
+        {
+          "start": 38.26,
+          "end": 38.66,
+          "word": " gold",
+          "probability": 0.992
+        },
+        {
+          "start": 38.66,
+          "end": 38.94,
+          "word": " into",
+          "probability": 0.989
+        },
+        {
+          "start": 38.94,
+          "end": 39.1,
+          "word": " a",
+          "probability": 0.995
+        },
+        {
+          "start": 39.1,
+          "end": 39.42,
+          "word": " wall?",
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 39.56,
+      "end": 41.5,
+      "text": "That's insane, and his buddy nods.",
+      "words": [
+        {
+          "start": 39.56,
+          "end": 39.74,
+          "word": " That's",
+          "probability": 0.992
+        },
+        {
+          "start": 39.74,
+          "end": 40.18,
+          "word": " insane,",
+          "probability": 0.988
+        },
+        {
+          "start": 40.46,
+          "end": 40.58,
+          "word": " and",
+          "probability": 0.994
+        },
+        {
+          "start": 40.58,
+          "end": 40.7,
+          "word": " his",
+          "probability": 0.996
+        },
+        {
+          "start": 40.7,
+          "end": 40.94,
+          "word": " buddy",
+          "probability": 0.991
+        },
+        {
+          "start": 40.94,
+          "end": 41.5,
+          "word": " nods.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 41.72,
+      "end": 42.72,
+      "text": "Completely insane.",
+      "words": [
+        {
+          "start": 41.72,
+          "end": 42.16,
+          "word": " Completely",
+          "probability": 0.971
+        },
+        {
+          "start": 42.16,
+          "end": 42.72,
+          "word": " insane.",
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 43.06,
+      "end": 46.02,
+      "text": "So the rich guy pays up, and while those two bolt with the money,",
+      "words": [
+        {
+          "start": 43.06,
+          "end": 43.24,
+          "word": " So",
+          "probability": 0.992
+        },
+        {
+          "start": 43.24,
+          "end": 43.5,
+          "word": " the",
+          "probability": 0.478
+        },
+        {
+          "start": 43.5,
+          "end": 43.7,
+          "word": " rich",
+          "probability": 0.993
+        },
+        {
+          "start": 43.7,
+          "end": 43.92,
+          "word": " guy",
+          "probability": 0.993
+        },
+        {
+          "start": 43.92,
+          "end": 44.2,
+          "word": " pays",
+          "probability": 0.995
+        },
+        {
+          "start": 44.2,
+          "end": 44.46,
+          "word": " up,",
+          "probability": 0.999
+        },
+        {
+          "start": 44.58,
+          "end": 44.68,
+          "word": " and",
+          "probability": 0.993
+        },
+        {
+          "start": 44.68,
+          "end": 44.82,
+          "word": " while",
+          "probability": 0.994
+        },
+        {
+          "start": 44.82,
+          "end": 45.06,
+          "word": " those",
+          "probability": 0.986
+        },
+        {
+          "start": 45.06,
+          "end": 45.24,
+          "word": " two",
+          "probability": 0.99
+        },
+        {
+          "start": 45.24,
+          "end": 45.52,
+          "word": " bolt",
+          "probability": 0.988
+        },
+        {
+          "start": 45.52,
+          "end": 45.68,
+          "word": " with",
+          "probability": 0.991
+        },
+        {
+          "start": 45.68,
+          "end": 45.78,
+          "word": " the",
+          "probability": 0.98
+        },
+        {
+          "start": 45.78,
+          "end": 46.02,
+          "word": " money,",
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 46.18,
+      "end": 49.12,
+      "text": "he stays behind and pulls a stick of dynamite out of his suit.",
+      "words": [
+        {
+          "start": 46.18,
+          "end": 46.3,
+          "word": " he",
+          "probability": 0.984
+        },
+        {
+          "start": 46.3,
+          "end": 46.52,
+          "word": " stays",
+          "probability": 0.991
+        },
+        {
+          "start": 46.52,
+          "end": 46.9,
+          "word": " behind",
+          "probability": 0.999
+        },
+        {
+          "start": 46.9,
+          "end": 47.2,
+          "word": " and",
+          "probability": 0.962
+        },
+        {
+          "start": 47.2,
+          "end": 47.38,
+          "word": " pulls",
+          "probability": 0.991
+        },
+        {
+          "start": 47.38,
+          "end": 47.54,
+          "word": " a",
+          "probability": 0.99
+        },
+        {
+          "start": 47.54,
+          "end": 47.78,
+          "word": " stick",
+          "probability": 0.998
+        },
+        {
+          "start": 47.78,
+          "end": 47.94,
+          "word": " of",
+          "probability": 0.994
+        },
+        {
+          "start": 47.94,
+          "end": 48.52,
+          "word": " dynamite",
+          "probability": 0.998
+        },
+        {
+          "start": 48.52,
+          "end": 48.62,
+          "word": " out",
+          "probability": 0.997
+        },
+        {
+          "start": 48.62,
+          "end": 48.72,
+          "word": " of",
+          "probability": 0.964
+        },
+        {
+          "start": 48.72,
+          "end": 48.86,
+          "word": " his",
+          "probability": 0.995
+        },
+        {
+          "start": 48.86,
+          "end": 49.12,
+          "word": " suit.",
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 49.24,
+      "end": 52.08,
+      "text": "He's never mined a day in his life, so he just lights it,",
+      "words": [
+        {
+          "start": 49.24,
+          "end": 49.42,
+          "word": " He's",
+          "probability": 0.979
+        },
+        {
+          "start": 49.42,
+          "end": 49.72,
+          "word": " never",
+          "probability": 0.999
+        },
+        {
+          "start": 49.72,
+          "end": 50.12,
+          "word": " mined",
+          "probability": 0.893
+        },
+        {
+          "start": 50.12,
+          "end": 50.22,
+          "word": " a",
+          "probability": 0.992
+        },
+        {
+          "start": 50.22,
+          "end": 50.5,
+          "word": " day",
+          "probability": 0.998
+        },
+        {
+          "start": 50.5,
+          "end": 50.64,
+          "word": " in",
+          "probability": 0.997
+        },
+        {
+          "start": 50.64,
+          "end": 50.76,
+          "word": " his",
+          "probability": 0.998
+        },
+        {
+          "start": 50.76,
+          "end": 51.04,
+          "word": " life,",
+          "probability": 0.999
+        },
+        {
+          "start": 51.16,
+          "end": 51.3,
+          "word": " so",
+          "probability": 0.985
+        },
+        {
+          "start": 51.3,
+          "end": 51.44,
+          "word": " he",
+          "probability": 0.996
+        },
+        {
+          "start": 51.44,
+          "end": 51.58,
+          "word": " just",
+          "probability": 0.995
+        },
+        {
+          "start": 51.58,
+          "end": 51.82,
+          "word": " lights",
+          "probability": 0.991
+        },
+        {
+          "start": 51.82,
+          "end": 52.08,
+          "word": " it,",
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 52.16,
+      "end": 54.76,
+      "text": "tosses it down the tunnel like a firecracker, and runs.",
+      "words": [
+        {
+          "start": 52.16,
+          "end": 52.54,
+          "word": " tosses",
+          "probability": 0.988
+        },
+        {
+          "start": 52.54,
+          "end": 52.62,
+          "word": " it",
+          "probability": 0.994
+        },
+        {
+          "start": 52.62,
+          "end": 52.78,
+          "word": " down",
+          "probability": 0.993
+        },
+        {
+          "start": 52.78,
+          "end": 52.9,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 52.9,
+          "end": 53.14,
+          "word": " tunnel",
+          "probability": 0.999
+        },
+        {
+          "start": 53.14,
+          "end": 53.34,
+          "word": " like",
+          "probability": 0.96
+        },
+        {
+          "start": 53.34,
+          "end": 53.48,
+          "word": " a",
+          "probability": 0.996
+        },
+        {
+          "start": 53.48,
+          "end": 54.12,
+          "word": " firecracker,",
+          "probability": 0.992
+        },
+        {
+          "start": 54.34,
+          "end": 54.38,
+          "word": " and",
+          "probability": 0.998
+        },
+        {
+          "start": 54.38,
+          "end": 54.76,
+          "word": " runs.",
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 54.76,
+      "end": 58.82,
+      "text": "And when the dust clears, there's a vein of real gold as thick as your arm.",
+      "words": [
+        {
+          "start": 54.76,
+          "end": 55.18,
+          "word": " And",
+          "probability": 0.813
+        },
+        {
+          "start": 55.18,
+          "end": 55.3,
+          "word": " when",
+          "probability": 0.989
+        },
+        {
+          "start": 55.3,
+          "end": 55.4,
+          "word": " the",
+          "probability": 0.994
+        },
+        {
+          "start": 55.4,
+          "end": 55.64,
+          "word": " dust",
+          "probability": 0.996
+        },
+        {
+          "start": 55.64,
+          "end": 55.98,
+          "word": " clears,",
+          "probability": 0.998
+        },
+        {
+          "start": 56.26,
+          "end": 56.42,
+          "word": " there's",
+          "probability": 0.845
+        },
+        {
+          "start": 56.42,
+          "end": 56.5,
+          "word": " a",
+          "probability": 0.991
+        },
+        {
+          "start": 56.5,
+          "end": 56.78,
+          "word": " vein",
+          "probability": 0.878
+        },
+        {
+          "start": 56.78,
+          "end": 56.98,
+          "word": " of",
+          "probability": 0.996
+        },
+        {
+          "start": 56.98,
+          "end": 57.32,
+          "word": " real",
+          "probability": 0.989
+        },
+        {
+          "start": 57.32,
+          "end": 57.72,
+          "word": " gold",
+          "probability": 0.997
+        },
+        {
+          "start": 57.72,
+          "end": 57.92,
+          "word": " as",
+          "probability": 0.974
+        },
+        {
+          "start": 57.92,
+          "end": 58.2,
+          "word": " thick",
+          "probability": 0.998
+        },
+        {
+          "start": 58.2,
+          "end": 58.36,
+          "word": " as",
+          "probability": 0.995
+        },
+        {
+          "start": 58.36,
+          "end": 58.5,
+          "word": " your",
+          "probability": 0.992
+        },
+        {
+          "start": 58.5,
+          "end": 58.82,
+          "word": " arm.",
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 59.0,
+      "end": 60.92,
+      "text": "10 feet past where the last guy gave up.",
+      "words": [
+        {
+          "start": 59.0,
+          "end": 59.2,
+          "word": " 10",
+          "probability": 0.783
+        },
+        {
+          "start": 59.2,
+          "end": 59.46,
+          "word": " feet",
+          "probability": 0.953
+        },
+        {
+          "start": 59.46,
+          "end": 59.78,
+          "word": " past",
+          "probability": 0.701
+        },
+        {
+          "start": 59.78,
+          "end": 59.98,
+          "word": " where",
+          "probability": 0.991
+        },
+        {
+          "start": 59.98,
+          "end": 60.08,
+          "word": " the",
+          "probability": 0.975
+        },
+        {
+          "start": 60.08,
+          "end": 60.28,
+          "word": " last",
+          "probability": 0.985
+        },
+        {
+          "start": 60.28,
+          "end": 60.5,
+          "word": " guy",
+          "probability": 0.986
+        },
+        {
+          "start": 60.5,
+          "end": 60.7,
+          "word": " gave",
+          "probability": 0.988
+        },
+        {
+          "start": 60.7,
+          "end": 60.92,
+          "word": " up.",
+          "probability": 0.998
+        }
+      ]
+    }
+  ]
+}

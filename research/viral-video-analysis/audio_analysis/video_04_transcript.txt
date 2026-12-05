@@ -1,0 +1,34 @@
+# video_04 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 64.93s | Words: 235 | WPM: 217.1
+# Loudness: -14.1 LUFS | LRA: 2.1 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator + Character Voices)
+[00:00.00 - 00:04.98] [NARRATOR] He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run!
+[00:05.30 - 00:10.06] [NARRATOR] The whole court burst out laughing. You see, there were eight dragons coiled around a giant
+[00:10.06 - 00:15.00] [NARRATOR] bronze jar, each holding a ball over a frog's open mouth. But the emperor had the biggest army
+[00:15.00 - 00:19.72] [NARRATOR] in the world, and he wasn't about to run from a jar. Weeks later, a ball fell, but nothing
+[00:19.72 - 00:24.56] [NARRATOR] happened. Not even a ripple in the emperor's wine. Now they laughed even harder. The emperor
+[00:24.56 - 00:28.46] [NARRATOR] called it the world's most expensive toy and threw the inventor out of the city,
+[00:28.46 - 00:32.64] [NARRATOR] jar and all. So he dragged it up a hill outside the walls and lived there alone.
+[00:32.88 - 00:38.22] [NARRATOR] Then, one night, a ball dropped. Then another. Then all eight at once. He ran to the city gates,
+[00:38.34 - 00:43.28] [NARRATOR] screaming for everyone to get out. [GUARD] "Hey, it's the toy guy! Did your frogs get hungry again?"
+[00:43.48 - 00:47.38] [NARRATOR] The guards laughed him all the way back up the hill. The next morning, the palace was
+[00:47.38 - 00:52.24] [NARRATOR] a pile of rubble. Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.
+[00:52.46 - 00:56.48] [NARRATOR] The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's
+[00:56.48 - 01:00.14] [NARRATOR] jaw open, and the ball dropped. One ball meant a nudge from far away.
+[01:00.38 - 01:04.78] [NARRATOR] All eight meant the biggest earthquake the empire had ever seen was right underneath them.
+
+## Corrections from Raw Whisper Output
+- [00:35] Corrected Whisper homophone "Then all ate at once." -> "Then all eight at once." (verified by audio).
+
+## Verified Audio Events & Pauses
+- [00:00.0 - 01:04.9] Atmospheric historical/mystery orchestral score with subtle tension build at 0:33 and 0:58.
+- [00:05.3 - 00:07.5] Court laughter SFX.
+- [00:18.5 - 00:19.5] Heavy bronze ball *clink* into frog mouth.
+- [00:34.0 - 00:36.5] Rapid sequence of bronze ball *clinks* (1, 2, then all 8).
+- [00:43.5 - 00:45.0] Guard mocking laughter.
+- [00:47.0 - 00:48.5] Low seismic rumble / collapse whoosh.
+- [00:52.5 - 00:57.0] Mechanical pendulum *clunk* and rod snap SFX.
+- [00:58.0 - 00:58.3] Brief dramatic pause (0.36s) before "One ball meant..."
+- [01:01.5 - 01:04.8] Deep earthquake crack/rumble crescendo.

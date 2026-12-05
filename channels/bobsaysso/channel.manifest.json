@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bobsaysso",
+  "name": "Bob Says So",
+  "description": "Independent YouTube Shorts channel: Bob Says So (narration-based storytelling, 45-50s).",
+  "defaultResolution": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "defaultFps": 30,
+  "targetDurationSeconds": {
+    "min": 45,
+    "max": 50
+  },
+  "defaultStyle": {
+    "id": "bobsaysso-default",
+    "name": "Bob Says So Default Style",
+    "palette": {
+      "primary": "#1E293B",
+      "secondary": "#38BDF8",
+      "accent": "#F59E0B",
+      "background": "#0F172A",
+      "text": "#F8FAFC"
+    }
+  },
+  "voices": [
+    "narrator"
+  ],
+  "characters": [],
+  "environments": [],
+  "assets": []
+}

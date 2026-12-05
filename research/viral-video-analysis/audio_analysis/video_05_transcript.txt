@@ -1,0 +1,26 @@
+# video_05 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 47.19s | Words: 166 | WPM: 211.0
+# Loudness: -13.3 LUFS | LRA: 0.8 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator-only, single voice)
+[00:00.00 - 00:03.38] [NARRATOR] If you ever fake a number, there's a way to tell a human made it up.
+[00:03.56 - 00:08.38] [NARRATOR] A man stole 2 million dollars with fake checks, made every amount look totally random,
+[00:08.60 - 00:14.04] [NARRATOR] and still got caught. But how? Well, picture a building with 19 floors. Step into the elevator
+[00:14.04 - 00:19.04] [NARRATOR] and look at the buttons. Floors 2 through 9 each start with a different number. But floor 1
+[00:19.04 - 00:24.08] [NARRATOR] and 10 all the way up to 19 all start with a 1. That's more than half the buttons.
+[00:24.46 - 00:28.72] [NARRATOR] Real numbers work like that elevator, so ones show up way more than anything else.
+[00:28.72 - 00:33.10] [NARRATOR] On top of that, real randomness is streaky. Flip a coin a hundred times,
+[00:33.40 - 00:38.06] [NARRATOR] and you'll usually get 6 heads in a row. His checks mostly began with a 7, 8 or 9,
+[00:38.30 - 00:42.52] [NARRATOR] and he avoided doubles to make them look random. But truly random numbers are the opposite.
+[00:42.86 - 00:47.04] [NARRATOR] So no matter how random you try to make yours, there's almost always a way to tell.
+
+## Verified Audio Events & Pauses
+- [00:00.0 - 00:47.2] Crisp modern investigative/lo-fi synth beat with subtle bass pulse (matches modern office/bank setting).
+- [00:01.0 - 00:03.3] Pen scribble / paper check rustle.
+- [00:08.5 - 00:09.5] Camera shutter / security alert chime when caught on video teller.
+- [00:12.8 - 00:13.2] Brief beat (0.38s) as camera transitions into the 19-floor elevator.
+- [00:15.0 - 00:15.5] Pause (0.42s) + elevator button *ding/chime* as buttons 1 and 10–19 light up.
+- [00:24.1 - 00:24.5] Pause (0.38s) before "Real numbers work like that elevator..."
+- [00:32.0 - 00:34.5] Coin clink / glow SFX as 6 heads in a row illuminate.
+- [00:43.0 - 00:47.0] Jail cell door/bars clank + magnifying glass whoosh.

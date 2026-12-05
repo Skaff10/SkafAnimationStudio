@@ -1,0 +1,1812 @@
+{
+  "video_id": "video_04",
+  "model": "small",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "en",
+  "language_probability": 0.9992,
+  "duration_sec": 64.933,
+  "word_count": 235,
+  "wpm": 217.1,
+  "audio_stats": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 2.1,
+    "true_peak_dbfs": null,
+    "silences_35db_030s": []
+  },
+  "pauses_ge_035s": [
+    {
+      "start": 57.96,
+      "end": 58.32,
+      "duration": 0.36,
+      "after_word": "dropped.",
+      "before_word": "One"
+    }
+  ],
+  "rms_envelope_per_sec": [
+    {
+      "second": 0,
+      "rms_dbfs": -16.99
+    },
+    {
+      "second": 1,
+      "rms_dbfs": -15.18
+    },
+    {
+      "second": 2,
+      "rms_dbfs": -17.43
+    },
+    {
+      "second": 3,
+      "rms_dbfs": -19.74
+    },
+    {
+      "second": 4,
+      "rms_dbfs": -16.48
+    },
+    {
+      "second": 5,
+      "rms_dbfs": -18.3
+    },
+    {
+      "second": 6,
+      "rms_dbfs": -18.8
+    },
+    {
+      "second": 7,
+      "rms_dbfs": -18.62
+    },
+    {
+      "second": 8,
+      "rms_dbfs": -19.36
+    },
+    {
+      "second": 9,
+      "rms_dbfs": -16.07
+    },
+    {
+      "second": 10,
+      "rms_dbfs": -18.1
+    },
+    {
+      "second": 11,
+      "rms_dbfs": -15.96
+    },
+    {
+      "second": 12,
+      "rms_dbfs": -16.53
+    },
+    {
+      "second": 13,
+      "rms_dbfs": -18.08
+    },
+    {
+      "second": 14,
+      "rms_dbfs": -16.56
+    },
+    {
+      "second": 15,
+      "rms_dbfs": -16.38
+    },
+    {
+      "second": 16,
+      "rms_dbfs": -16.71
+    },
+    {
+      "second": 17,
+      "rms_dbfs": -17.84
+    },
+    {
+      "second": 18,
+      "rms_dbfs": -17.05
+    },
+    {
+      "second": 19,
+      "rms_dbfs": -16.38
+    },
+    {
+      "second": 20,
+      "rms_dbfs": -17.86
+    },
+    {
+      "second": 21,
+      "rms_dbfs": -15.1
+    },
+    {
+      "second": 22,
+      "rms_dbfs": -17.88
+    },
+    {
+      "second": 23,
+      "rms_dbfs": -16.32
+    },
+    {
+      "second": 24,
+      "rms_dbfs": -18.24
+    },
+    {
+      "second": 25,
+      "rms_dbfs": -17.33
+    },
+    {
+      "second": 26,
+      "rms_dbfs": -17.95
+    },
+    {
+      "second": 27,
+      "rms_dbfs": -16.16
+    },
+    {
+      "second": 28,
+      "rms_dbfs": -17.66
+    },
+    {
+      "second": 29,
+      "rms_dbfs": -17.88
+    },
+    {
+      "second": 30,
+      "rms_dbfs": -17.48
+    },
+    {
+      "second": 31,
+      "rms_dbfs": -18.26
+    },
+    {
+      "second": 32,
+      "rms_dbfs": -17.17
+    },
+    {
+      "second": 33,
+      "rms_dbfs": -17.5
+    },
+    {
+      "second": 34,
+      "rms_dbfs": -17.56
+    },
+    {
+      "second": 35,
+      "rms_dbfs": -15.66
+    },
+    {
+      "second": 36,
+      "rms_dbfs": -16.22
+    },
+    {
+      "second": 37,
+      "rms_dbfs": -15.01
+    },
+    {
+      "second": 38,
+      "rms_dbfs": -17.97
+    },
+    {
+      "second": 39,
+      "rms_dbfs": -16.32
+    },
+    {
+      "second": 40,
+      "rms_dbfs": -19.63
+    },
+    {
+      "second": 41,
+      "rms_dbfs": -18.23
+    },
+    {
+      "second": 42,
+      "rms_dbfs": -16.52
+    },
+    {
+      "second": 43,
+      "rms_dbfs": -17.58
+    },
+    {
+      "second": 44,
+      "rms_dbfs": -16.3
+    },
+    {
+      "second": 45,
+      "rms_dbfs": -17.59
+    },
+    {
+      "second": 46,
+      "rms_dbfs": -16.52
+    },
+    {
+      "second": 47,
+      "rms_dbfs": -17.84
+    },
+    {
+      "second": 48,
+      "rms_dbfs": -17.7
+    },
+    {
+      "second": 49,
+      "rms_dbfs": -15.8
+    },
+    {
+      "second": 50,
+      "rms_dbfs": -16.43
+    },
+    {
+      "second": 51,
+      "rms_dbfs": -17.46
+    },
+    {
+      "second": 52,
+      "rms_dbfs": -19.5
+    },
+    {
+      "second": 53,
+      "rms_dbfs": -16.11
+    },
+    {
+      "second": 54,
+      "rms_dbfs": -15.79
+    },
+    {
+      "second": 55,
+      "rms_dbfs": -16.93
+    },
+    {
+      "second": 56,
+      "rms_dbfs": -15.95
+    },
+    {
+      "second": 57,
+      "rms_dbfs": -17.21
+    },
+    {
+      "second": 58,
+      "rms_dbfs": -16.1
+    },
+    {
+      "second": 59,
+      "rms_dbfs": -14.98
+    },
+    {
+      "second": 60,
+      "rms_dbfs": -17.84
+    },
+    {
+      "second": 61,
+      "rms_dbfs": -15.95
+    },
+    {
+      "second": 62,
+      "rms_dbfs": -14.78
+    },
+    {
+      "second": 63,
+      "rms_dbfs": -15.58
+    },
+    {
+      "second": 64,
+      "rms_dbfs": -15.73
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.98,
+      "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run!",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": " He",
+          "probability": 0.798
+        },
+        {
+          "start": 0.18,
+          "end": 0.34,
+          "word": " put",
+          "probability": 0.983
+        },
+        {
+          "start": 0.34,
+          "end": 0.46,
+          "word": " a",
+          "probability": 0.994
+        },
+        {
+          "start": 0.46,
+          "end": 0.74,
+          "word": " bronze",
+          "probability": 0.957
+        },
+        {
+          "start": 0.74,
+          "end": 1.1,
+          "word": " ball",
+          "probability": 0.997
+        },
+        {
+          "start": 1.1,
+          "end": 1.28,
+          "word": " in",
+          "probability": 0.981
+        },
+        {
+          "start": 1.28,
+          "end": 1.4,
+          "word": " a",
+          "probability": 0.985
+        },
+        {
+          "start": 1.4,
+          "end": 1.82,
+          "word": " dragon's",
+          "probability": 0.957
+        },
+        {
+          "start": 1.82,
+          "end": 2.08,
+          "word": " mouth",
+          "probability": 0.997
+        },
+        {
+          "start": 2.08,
+          "end": 2.44,
+          "word": " and",
+          "probability": 0.661
+        },
+        {
+          "start": 2.44,
+          "end": 2.64,
+          "word": " told",
+          "probability": 0.991
+        },
+        {
+          "start": 2.64,
+          "end": 2.82,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 2.82,
+          "end": 3.0,
+          "word": " emperor,",
+          "probability": 0.541
+        },
+        {
+          "start": 3.3,
+          "end": 3.42,
+          "word": " if",
+          "probability": 0.533
+        },
+        {
+          "start": 3.42,
+          "end": 3.62,
+          "word": " this",
+          "probability": 0.99
+        },
+        {
+          "start": 3.62,
+          "end": 3.9,
+          "word": " ever",
+          "probability": 0.992
+        },
+        {
+          "start": 3.9,
+          "end": 4.18,
+          "word": " falls",
+          "probability": 0.986
+        },
+        {
+          "start": 4.18,
+          "end": 4.48,
+          "word": " out,",
+          "probability": 0.997
+        },
+        {
+          "start": 4.72,
+          "end": 4.98,
+          "word": " run!",
+          "probability": 0.639
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.3,
+      "end": 10.06,
+      "text": "The whole court burst out laughing. You see, there were eight dragons coiled around a giant",
+      "words": [
+        {
+          "start": 5.3,
+          "end": 5.4,
+          "word": " The",
+          "probability": 0.966
+        },
+        {
+          "start": 5.4,
+          "end": 5.68,
+          "word": " whole",
+          "probability": 0.997
+        },
+        {
+          "start": 5.68,
+          "end": 6.04,
+          "word": " court",
+          "probability": 0.974
+        },
+        {
+          "start": 6.04,
+          "end": 6.38,
+          "word": " burst",
+          "probability": 0.993
+        },
+        {
+          "start": 6.38,
+          "end": 6.66,
+          "word": " out",
+          "probability": 0.996
+        },
+        {
+          "start": 6.66,
+          "end": 7.0,
+          "word": " laughing.",
+          "probability": 0.978
+        },
+        {
+          "start": 7.26,
+          "end": 7.36,
+          "word": " You",
+          "probability": 0.962
+        },
+        {
+          "start": 7.36,
+          "end": 7.5,
+          "word": " see,",
+          "probability": 0.997
+        },
+        {
+          "start": 7.76,
+          "end": 7.86,
+          "word": " there",
+          "probability": 0.992
+        },
+        {
+          "start": 7.86,
+          "end": 8.02,
+          "word": " were",
+          "probability": 0.993
+        },
+        {
+          "start": 8.02,
+          "end": 8.3,
+          "word": " eight",
+          "probability": 0.546
+        },
+        {
+          "start": 8.3,
+          "end": 8.8,
+          "word": " dragons",
+          "probability": 0.988
+        },
+        {
+          "start": 8.8,
+          "end": 9.24,
+          "word": " coiled",
+          "probability": 0.993
+        },
+        {
+          "start": 9.24,
+          "end": 9.48,
+          "word": " around",
+          "probability": 0.995
+        },
+        {
+          "start": 9.48,
+          "end": 9.66,
+          "word": " a",
+          "probability": 0.988
+        },
+        {
+          "start": 9.66,
+          "end": 10.06,
+          "word": " giant",
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.06,
+      "end": 15.0,
+      "text": "bronze jar, each holding a ball over a frog's open mouth. But the emperor had the biggest army",
+      "words": [
+        {
+          "start": 10.06,
+          "end": 10.38,
+          "word": " bronze",
+          "probability": 0.969
+        },
+        {
+          "start": 10.38,
+          "end": 10.74,
+          "word": " jar,",
+          "probability": 0.994
+        },
+        {
+          "start": 10.98,
+          "end": 11.18,
+          "word": " each",
+          "probability": 0.992
+        },
+        {
+          "start": 11.18,
+          "end": 11.44,
+          "word": " holding",
+          "probability": 0.997
+        },
+        {
+          "start": 11.44,
+          "end": 11.6,
+          "word": " a",
+          "probability": 0.995
+        },
+        {
+          "start": 11.6,
+          "end": 11.84,
+          "word": " ball",
+          "probability": 0.997
+        },
+        {
+          "start": 11.84,
+          "end": 12.12,
+          "word": " over",
+          "probability": 0.997
+        },
+        {
+          "start": 12.12,
+          "end": 12.3,
+          "word": " a",
+          "probability": 0.991
+        },
+        {
+          "start": 12.3,
+          "end": 12.7,
+          "word": " frog's",
+          "probability": 0.968
+        },
+        {
+          "start": 12.7,
+          "end": 12.9,
+          "word": " open",
+          "probability": 0.992
+        },
+        {
+          "start": 12.9,
+          "end": 13.22,
+          "word": " mouth.",
+          "probability": 0.998
+        },
+        {
+          "start": 13.4,
+          "end": 13.52,
+          "word": " But",
+          "probability": 0.985
+        },
+        {
+          "start": 13.52,
+          "end": 13.64,
+          "word": " the",
+          "probability": 0.988
+        },
+        {
+          "start": 13.64,
+          "end": 13.94,
+          "word": " emperor",
+          "probability": 0.888
+        },
+        {
+          "start": 13.94,
+          "end": 14.2,
+          "word": " had",
+          "probability": 0.997
+        },
+        {
+          "start": 14.2,
+          "end": 14.32,
+          "word": " the",
+          "probability": 0.997
+        },
+        {
+          "start": 14.32,
+          "end": 14.66,
+          "word": " biggest",
+          "probability": 0.996
+        },
+        {
+          "start": 14.66,
+          "end": 15.0,
+          "word": " army",
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.0,
+      "end": 19.72,
+      "text": "in the world, and he wasn't about to run from a jar. Weeks later, a ball fell, but nothing",
+      "words": [
+        {
+          "start": 15.0,
+          "end": 15.14,
+          "word": " in",
+          "probability": 0.997
+        },
+        {
+          "start": 15.14,
+          "end": 15.24,
+          "word": " the",
+          "probability": 0.999
+        },
+        {
+          "start": 15.24,
+          "end": 15.54,
+          "word": " world,",
+          "probability": 0.998
+        },
+        {
+          "start": 15.74,
+          "end": 15.88,
+          "word": " and",
+          "probability": 0.987
+        },
+        {
+          "start": 15.88,
+          "end": 16.02,
+          "word": " he",
+          "probability": 0.992
+        },
+        {
+          "start": 16.02,
+          "end": 16.3,
+          "word": " wasn't",
+          "probability": 0.992
+        },
+        {
+          "start": 16.3,
+          "end": 16.56,
+          "word": " about",
+          "probability": 0.995
+        },
+        {
+          "start": 16.56,
+          "end": 16.74,
+          "word": " to",
+          "probability": 0.997
+        },
+        {
+          "start": 16.74,
+          "end": 16.94,
+          "word": " run",
+          "probability": 0.998
+        },
+        {
+          "start": 16.94,
+          "end": 17.1,
+          "word": " from",
+          "probability": 0.994
+        },
+        {
+          "start": 17.1,
+          "end": 17.2,
+          "word": " a",
+          "probability": 0.985
+        },
+        {
+          "start": 17.2,
+          "end": 17.46,
+          "word": " jar.",
+          "probability": 0.996
+        },
+        {
+          "start": 17.74,
+          "end": 18.08,
+          "word": " Weeks",
+          "probability": 0.959
+        },
+        {
+          "start": 18.08,
+          "end": 18.28,
+          "word": " later,",
+          "probability": 0.998
+        },
+        {
+          "start": 18.56,
+          "end": 18.66,
+          "word": " a",
+          "probability": 0.99
+        },
+        {
+          "start": 18.66,
+          "end": 18.88,
+          "word": " ball",
+          "probability": 0.997
+        },
+        {
+          "start": 18.88,
+          "end": 19.1,
+          "word": " fell,",
+          "probability": 0.999
+        },
+        {
+          "start": 19.34,
+          "end": 19.44,
+          "word": " but",
+          "probability": 0.992
+        },
+        {
+          "start": 19.44,
+          "end": 19.72,
+          "word": " nothing",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.72,
+      "end": 24.56,
+      "text": "happened. Not even a ripple in the emperor's wine. Now they laughed even harder. The emperor",
+      "words": [
+        {
+          "start": 19.72,
+          "end": 20.12,
+          "word": " happened.",
+          "probability": 0.996
+        },
+        {
+          "start": 20.34,
+          "end": 20.52,
+          "word": " Not",
+          "probability": 0.993
+        },
+        {
+          "start": 20.52,
+          "end": 20.68,
+          "word": " even",
+          "probability": 0.997
+        },
+        {
+          "start": 20.68,
+          "end": 20.86,
+          "word": " a",
+          "probability": 0.999
+        },
+        {
+          "start": 20.86,
+          "end": 21.12,
+          "word": " ripple",
+          "probability": 0.978
+        },
+        {
+          "start": 21.12,
+          "end": 21.34,
+          "word": " in",
+          "probability": 0.995
+        },
+        {
+          "start": 21.34,
+          "end": 21.44,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 21.44,
+          "end": 21.84,
+          "word": " emperor's",
+          "probability": 0.954
+        },
+        {
+          "start": 21.84,
+          "end": 22.1,
+          "word": " wine.",
+          "probability": 0.98
+        },
+        {
+          "start": 22.38,
+          "end": 22.6,
+          "word": " Now",
+          "probability": 0.991
+        },
+        {
+          "start": 22.6,
+          "end": 22.8,
+          "word": " they",
+          "probability": 0.697
+        },
+        {
+          "start": 22.8,
+          "end": 23.08,
+          "word": " laughed",
+          "probability": 0.98
+        },
+        {
+          "start": 23.08,
+          "end": 23.46,
+          "word": " even",
+          "probability": 0.996
+        },
+        {
+          "start": 23.46,
+          "end": 23.94,
+          "word": " harder.",
+          "probability": 0.997
+        },
+        {
+          "start": 24.18,
+          "end": 24.28,
+          "word": " The",
+          "probability": 0.995
+        },
+        {
+          "start": 24.28,
+          "end": 24.56,
+          "word": " emperor",
+          "probability": 0.966
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 24.56,
+      "end": 28.46,
+      "text": "called it the world's most expensive toy and threw the inventor out of the city,",
+      "words": [
+        {
+          "start": 24.56,
+          "end": 24.86,
+          "word": " called",
+          "probability": 0.999
+        },
+        {
+          "start": 24.86,
+          "end": 25.02,
+          "word": " it",
+          "probability": 0.993
+        },
+        {
+          "start": 25.02,
+          "end": 25.14,
+          "word": " the",
+          "probability": 0.958
+        },
+        {
+          "start": 25.14,
+          "end": 25.52,
+          "word": " world's",
+          "probability": 0.978
+        },
+        {
+          "start": 25.52,
+          "end": 25.6,
+          "word": " most",
+          "probability": 0.997
+        },
+        {
+          "start": 25.6,
+          "end": 26.2,
+          "word": " expensive",
+          "probability": 0.997
+        },
+        {
+          "start": 26.2,
+          "end": 26.64,
+          "word": " toy",
+          "probability": 0.999
+        },
+        {
+          "start": 26.64,
+          "end": 26.96,
+          "word": " and",
+          "probability": 0.784
+        },
+        {
+          "start": 26.96,
+          "end": 27.22,
+          "word": " threw",
+          "probability": 0.993
+        },
+        {
+          "start": 27.22,
+          "end": 27.38,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 27.38,
+          "end": 27.7,
+          "word": " inventor",
+          "probability": 0.991
+        },
+        {
+          "start": 27.7,
+          "end": 28.0,
+          "word": " out",
+          "probability": 0.99
+        },
+        {
+          "start": 28.0,
+          "end": 28.1,
+          "word": " of",
+          "probability": 0.988
+        },
+        {
+          "start": 28.1,
+          "end": 28.22,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 28.22,
+          "end": 28.46,
+          "word": " city,",
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 28.46,
+      "end": 32.64,
+      "text": "jar and all. So he dragged it up a hill outside the walls and lived there alone.",
+      "words": [
+        {
+          "start": 28.46,
+          "end": 28.92,
+          "word": " jar",
+          "probability": 0.09
+        },
+        {
+          "start": 28.92,
+          "end": 29.12,
+          "word": " and",
+          "probability": 0.907
+        },
+        {
+          "start": 29.12,
+          "end": 29.32,
+          "word": " all.",
+          "probability": 0.993
+        },
+        {
+          "start": 29.52,
+          "end": 29.64,
+          "word": " So",
+          "probability": 0.95
+        },
+        {
+          "start": 29.64,
+          "end": 29.92,
+          "word": " he",
+          "probability": 0.615
+        },
+        {
+          "start": 29.92,
+          "end": 30.24,
+          "word": " dragged",
+          "probability": 0.989
+        },
+        {
+          "start": 30.24,
+          "end": 30.38,
+          "word": " it",
+          "probability": 0.896
+        },
+        {
+          "start": 30.38,
+          "end": 30.5,
+          "word": " up",
+          "probability": 0.992
+        },
+        {
+          "start": 30.5,
+          "end": 30.6,
+          "word": " a",
+          "probability": 0.977
+        },
+        {
+          "start": 30.6,
+          "end": 30.76,
+          "word": " hill",
+          "probability": 0.997
+        },
+        {
+          "start": 30.76,
+          "end": 31.08,
+          "word": " outside",
+          "probability": 0.971
+        },
+        {
+          "start": 31.08,
+          "end": 31.32,
+          "word": " the",
+          "probability": 0.968
+        },
+        {
+          "start": 31.32,
+          "end": 31.58,
+          "word": " walls",
+          "probability": 0.986
+        },
+        {
+          "start": 31.58,
+          "end": 31.94,
+          "word": " and",
+          "probability": 0.802
+        },
+        {
+          "start": 31.94,
+          "end": 32.14,
+          "word": " lived",
+          "probability": 0.981
+        },
+        {
+          "start": 32.14,
+          "end": 32.34,
+          "word": " there",
+          "probability": 0.993
+        },
+        {
+          "start": 32.34,
+          "end": 32.64,
+          "word": " alone.",
+          "probability": 0.982
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 32.88,
+      "end": 38.22,
+      "text": "Then, one night, a ball dropped. Then another. Then all ate at once. He ran to the city gates,",
+      "words": [
+        {
+          "start": 32.88,
+          "end": 33.1,
+          "word": " Then,",
+          "probability": 0.976
+        },
+        {
+          "start": 33.3,
+          "end": 33.52,
+          "word": " one",
+          "probability": 0.988
+        },
+        {
+          "start": 33.52,
+          "end": 33.76,
+          "word": " night,",
+          "probability": 0.998
+        },
+        {
+          "start": 33.98,
+          "end": 34.08,
+          "word": " a",
+          "probability": 0.99
+        },
+        {
+          "start": 34.08,
+          "end": 34.3,
+          "word": " ball",
+          "probability": 0.996
+        },
+        {
+          "start": 34.3,
+          "end": 34.58,
+          "word": " dropped.",
+          "probability": 0.991
+        },
+        {
+          "start": 34.84,
+          "end": 35.0,
+          "word": " Then",
+          "probability": 0.983
+        },
+        {
+          "start": 35.0,
+          "end": 35.26,
+          "word": " another.",
+          "probability": 0.979
+        },
+        {
+          "start": 35.52,
+          "end": 35.66,
+          "word": " Then",
+          "probability": 0.963
+        },
+        {
+          "start": 35.66,
+          "end": 36.02,
+          "word": " all",
+          "probability": 0.877
+        },
+        {
+          "start": 36.02,
+          "end": 36.36,
+          "word": " ate",
+          "probability": 0.909
+        },
+        {
+          "start": 36.36,
+          "end": 36.5,
+          "word": " at",
+          "probability": 0.626
+        },
+        {
+          "start": 36.5,
+          "end": 36.76,
+          "word": " once.",
+          "probability": 0.997
+        },
+        {
+          "start": 37.08,
+          "end": 37.2,
+          "word": " He",
+          "probability": 0.991
+        },
+        {
+          "start": 37.2,
+          "end": 37.48,
+          "word": " ran",
+          "probability": 0.995
+        },
+        {
+          "start": 37.48,
+          "end": 37.62,
+          "word": " to",
+          "probability": 0.993
+        },
+        {
+          "start": 37.62,
+          "end": 37.74,
+          "word": " the",
+          "probability": 0.979
+        },
+        {
+          "start": 37.74,
+          "end": 37.88,
+          "word": " city",
+          "probability": 0.964
+        },
+        {
+          "start": 37.88,
+          "end": 38.22,
+          "word": " gates,",
+          "probability": 0.984
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 38.34,
+      "end": 43.28,
+      "text": "screaming for everyone to get out. Hey, it's the toy guy! Did your frogs get hungry again?",
+      "words": [
+        {
+          "start": 38.34,
+          "end": 38.82,
+          "word": " screaming",
+          "probability": 0.987
+        },
+        {
+          "start": 38.82,
+          "end": 39.08,
+          "word": " for",
+          "probability": 0.989
+        },
+        {
+          "start": 39.08,
+          "end": 39.52,
+          "word": " everyone",
+          "probability": 0.991
+        },
+        {
+          "start": 39.52,
+          "end": 39.7,
+          "word": " to",
+          "probability": 0.996
+        },
+        {
+          "start": 39.7,
+          "end": 39.92,
+          "word": " get",
+          "probability": 0.986
+        },
+        {
+          "start": 39.92,
+          "end": 40.16,
+          "word": " out.",
+          "probability": 0.997
+        },
+        {
+          "start": 40.44,
+          "end": 40.7,
+          "word": " Hey,",
+          "probability": 0.497
+        },
+        {
+          "start": 40.86,
+          "end": 41.02,
+          "word": " it's",
+          "probability": 0.982
+        },
+        {
+          "start": 41.02,
+          "end": 41.14,
+          "word": " the",
+          "probability": 0.985
+        },
+        {
+          "start": 41.14,
+          "end": 41.4,
+          "word": " toy",
+          "probability": 0.782
+        },
+        {
+          "start": 41.4,
+          "end": 41.64,
+          "word": " guy!",
+          "probability": 0.995
+        },
+        {
+          "start": 41.9,
+          "end": 42.02,
+          "word": " Did",
+          "probability": 0.993
+        },
+        {
+          "start": 42.02,
+          "end": 42.16,
+          "word": " your",
+          "probability": 0.985
+        },
+        {
+          "start": 42.16,
+          "end": 42.44,
+          "word": " frogs",
+          "probability": 0.987
+        },
+        {
+          "start": 42.44,
+          "end": 42.64,
+          "word": " get",
+          "probability": 0.997
+        },
+        {
+          "start": 42.64,
+          "end": 42.98,
+          "word": " hungry",
+          "probability": 0.995
+        },
+        {
+          "start": 42.98,
+          "end": 43.28,
+          "word": " again?",
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 43.48,
+      "end": 47.38,
+      "text": "The guards laughed him all the way back up the hill. The next morning, the palace was",
+      "words": [
+        {
+          "start": 43.48,
+          "end": 43.62,
+          "word": " The",
+          "probability": 0.993
+        },
+        {
+          "start": 43.62,
+          "end": 43.84,
+          "word": " guards",
+          "probability": 0.991
+        },
+        {
+          "start": 43.84,
+          "end": 44.18,
+          "word": " laughed",
+          "probability": 0.99
+        },
+        {
+          "start": 44.18,
+          "end": 44.38,
+          "word": " him",
+          "probability": 0.984
+        },
+        {
+          "start": 44.38,
+          "end": 44.68,
+          "word": " all",
+          "probability": 0.984
+        },
+        {
+          "start": 44.68,
+          "end": 44.82,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 44.82,
+          "end": 44.98,
+          "word": " way",
+          "probability": 0.987
+        },
+        {
+          "start": 44.98,
+          "end": 45.16,
+          "word": " back",
+          "probability": 0.988
+        },
+        {
+          "start": 45.16,
+          "end": 45.36,
+          "word": " up",
+          "probability": 0.994
+        },
+        {
+          "start": 45.36,
+          "end": 45.48,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 45.48,
+          "end": 45.68,
+          "word": " hill.",
+          "probability": 0.994
+        },
+        {
+          "start": 45.86,
+          "end": 45.96,
+          "word": " The",
+          "probability": 0.991
+        },
+        {
+          "start": 45.96,
+          "end": 46.12,
+          "word": " next",
+          "probability": 0.999
+        },
+        {
+          "start": 46.12,
+          "end": 46.44,
+          "word": " morning,",
+          "probability": 0.999
+        },
+        {
+          "start": 46.72,
+          "end": 46.8,
+          "word": " the",
+          "probability": 0.987
+        },
+        {
+          "start": 46.8,
+          "end": 47.12,
+          "word": " palace",
+          "probability": 0.93
+        },
+        {
+          "start": 47.12,
+          "end": 47.38,
+          "word": " was",
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 47.38,
+      "end": 52.24,
+      "text": "a pile of rubble. Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+      "words": [
+        {
+          "start": 47.38,
+          "end": 47.5,
+          "word": " a",
+          "probability": 0.974
+        },
+        {
+          "start": 47.5,
+          "end": 47.86,
+          "word": " pile",
+          "probability": 0.999
+        },
+        {
+          "start": 47.86,
+          "end": 48.06,
+          "word": " of",
+          "probability": 0.999
+        },
+        {
+          "start": 48.06,
+          "end": 48.38,
+          "word": " rubble.",
+          "probability": 0.995
+        },
+        {
+          "start": 48.56,
+          "end": 48.84,
+          "word": " Inside",
+          "probability": 0.996
+        },
+        {
+          "start": 48.84,
+          "end": 49.1,
+          "word": " the",
+          "probability": 0.987
+        },
+        {
+          "start": 49.1,
+          "end": 49.36,
+          "word": " jar",
+          "probability": 0.997
+        },
+        {
+          "start": 49.36,
+          "end": 49.58,
+          "word": " hung",
+          "probability": 0.963
+        },
+        {
+          "start": 49.58,
+          "end": 49.74,
+          "word": " a",
+          "probability": 0.996
+        },
+        {
+          "start": 49.74,
+          "end": 50.0,
+          "word": " heavy",
+          "probability": 0.995
+        },
+        {
+          "start": 50.0,
+          "end": 50.42,
+          "word": " pendulum,",
+          "probability": 0.997
+        },
+        {
+          "start": 50.64,
+          "end": 50.74,
+          "word": " with",
+          "probability": 0.996
+        },
+        {
+          "start": 50.74,
+          "end": 50.94,
+          "word": " a",
+          "probability": 0.991
+        },
+        {
+          "start": 50.94,
+          "end": 51.1,
+          "word": " rod",
+          "probability": 0.999
+        },
+        {
+          "start": 51.1,
+          "end": 51.42,
+          "word": " pointing",
+          "probability": 0.996
+        },
+        {
+          "start": 51.42,
+          "end": 51.66,
+          "word": " at",
+          "probability": 0.995
+        },
+        {
+          "start": 51.66,
+          "end": 51.88,
+          "word": " each",
+          "probability": 0.996
+        },
+        {
+          "start": 51.88,
+          "end": 52.24,
+          "word": " dragon.",
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 52.46,
+      "end": 56.48,
+      "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's",
+      "words": [
+        {
+          "start": 52.46,
+          "end": 52.58,
+          "word": " The",
+          "probability": 0.994
+        },
+        {
+          "start": 52.58,
+          "end": 52.9,
+          "word": " slightest",
+          "probability": 0.989
+        },
+        {
+          "start": 52.9,
+          "end": 53.32,
+          "word": " nudge,",
+          "probability": 0.996
+        },
+        {
+          "start": 53.54,
+          "end": 53.6,
+          "word": " and",
+          "probability": 0.989
+        },
+        {
+          "start": 53.6,
+          "end": 53.72,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 53.72,
+          "end": 54.04,
+          "word": " pendulum",
+          "probability": 0.978
+        },
+        {
+          "start": 54.04,
+          "end": 54.5,
+          "word": " swung",
+          "probability": 0.994
+        },
+        {
+          "start": 54.5,
+          "end": 54.7,
+          "word": " into",
+          "probability": 0.975
+        },
+        {
+          "start": 54.7,
+          "end": 54.84,
+          "word": " a",
+          "probability": 0.979
+        },
+        {
+          "start": 54.84,
+          "end": 55.1,
+          "word": " rod,",
+          "probability": 0.999
+        },
+        {
+          "start": 55.24,
+          "end": 55.32,
+          "word": " the",
+          "probability": 0.97
+        },
+        {
+          "start": 55.32,
+          "end": 55.52,
+          "word": " rod",
+          "probability": 0.975
+        },
+        {
+          "start": 55.52,
+          "end": 55.84,
+          "word": " snapped",
+          "probability": 0.986
+        },
+        {
+          "start": 55.84,
+          "end": 56.1,
+          "word": " the",
+          "probability": 0.995
+        },
+        {
+          "start": 56.1,
+          "end": 56.48,
+          "word": " dragon's",
+          "probability": 0.982
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 56.48,
+      "end": 60.14,
+      "text": "jaw open, and the ball dropped. One ball meant a nudge from far away.",
+      "words": [
+        {
+          "start": 56.48,
+          "end": 56.66,
+          "word": " jaw",
+          "probability": 0.765
+        },
+        {
+          "start": 56.66,
+          "end": 56.96,
+          "word": " open,",
+          "probability": 0.929
+        },
+        {
+          "start": 57.22,
+          "end": 57.26,
+          "word": " and",
+          "probability": 0.964
+        },
+        {
+          "start": 57.26,
+          "end": 57.36,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 57.36,
+          "end": 57.6,
+          "word": " ball",
+          "probability": 0.994
+        },
+        {
+          "start": 57.6,
+          "end": 57.96,
+          "word": " dropped.",
+          "probability": 0.995
+        },
+        {
+          "start": 58.32,
+          "end": 58.5,
+          "word": " One",
+          "probability": 0.982
+        },
+        {
+          "start": 58.5,
+          "end": 58.74,
+          "word": " ball",
+          "probability": 0.997
+        },
+        {
+          "start": 58.74,
+          "end": 58.96,
+          "word": " meant",
+          "probability": 0.996
+        },
+        {
+          "start": 58.96,
+          "end": 59.1,
+          "word": " a",
+          "probability": 0.989
+        },
+        {
+          "start": 59.1,
+          "end": 59.44,
+          "word": " nudge",
+          "probability": 0.99
+        },
+        {
+          "start": 59.44,
+          "end": 59.6,
+          "word": " from",
+          "probability": 0.969
+        },
+        {
+          "start": 59.6,
+          "end": 59.88,
+          "word": " far",
+          "probability": 0.993
+        },
+        {
+          "start": 59.88,
+          "end": 60.14,
+          "word": " away.",
+          "probability": 0.992
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 60.38,
+      "end": 64.78,
+      "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+      "words": [
+        {
+          "start": 60.38,
+          "end": 60.56,
+          "word": " All",
+          "probability": 0.991
+        },
+        {
+          "start": 60.56,
+          "end": 60.88,
+          "word": " eight",
+          "probability": 0.788
+        },
+        {
+          "start": 60.88,
+          "end": 61.14,
+          "word": " meant",
+          "probability": 0.984
+        },
+        {
+          "start": 61.14,
+          "end": 61.28,
+          "word": " the",
+          "probability": 0.972
+        },
+        {
+          "start": 61.28,
+          "end": 61.6,
+          "word": " biggest",
+          "probability": 0.995
+        },
+        {
+          "start": 61.6,
+          "end": 62.06,
+          "word": " earthquake",
+          "probability": 0.986
+        },
+        {
+          "start": 62.06,
+          "end": 62.3,
+          "word": " the",
+          "probability": 0.983
+        },
+        {
+          "start": 62.3,
+          "end": 62.66,
+          "word": " empire",
+          "probability": 0.328
+        },
+        {
+          "start": 62.66,
+          "end": 62.88,
+          "word": " had",
+          "probability": 0.974
+        },
+        {
+          "start": 62.88,
+          "end": 63.2,
+          "word": " ever",
+          "probability": 0.986
+        },
+        {
+          "start": 63.2,
+          "end": 63.58,
+          "word": " seen",
+          "probability": 0.997
+        },
+        {
+          "start": 63.58,
+          "end": 63.78,
+          "word": " was",
+          "probability": 0.989
+        },
+        {
+          "start": 63.78,
+          "end": 64.12,
+          "word": " right",
+          "probability": 0.995
+        },
+        {
+          "start": 64.12,
+          "end": 64.52,
+          "word": " underneath",
+          "probability": 0.967
+        },
+        {
+          "start": 64.52,
+          "end": 64.78,
+          "word": " them.",
+          "probability": 0.993
+        }
+      ]
+    }
+  ]
+}

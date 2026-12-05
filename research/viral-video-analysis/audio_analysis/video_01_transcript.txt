@@ -1,0 +1,31 @@
+# video_01 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 45.10s | Words: 165 | WPM: 219.5
+# Loudness: -15.1 LUFS | LRA: 2.3 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator-only, single voice)
+[00:00.00 - 00:04.48] [NARRATOR] A blacksmith sold a spear that could pierce anything to one king, and a shield that nothing
+[00:04.48 - 00:06.04] [NARRATOR] could pierce to his worst enemy.
+[00:06.26 - 00:11.00] [NARRATOR] The two kingdoms had been at war for a hundred years, and now each king finally had the weapon
+[00:11.00 - 00:11.64] [NARRATOR] to end it.
+[00:11.80 - 00:15.90] [NARRATOR] So both armies marched to the same field, the spear at the front of one, and the shield
+[00:15.90 - 00:16.82] [NARRATOR] at the front of the other.
+[00:17.06 - 00:18.44] [NARRATOR] Then nobody moved.
+[00:18.70 - 00:23.48] [NARRATOR] A whole week went by, with 10,000 soldiers just staring at two pieces of metal.
+[00:23.70 - 00:27.80] [NARRATOR] One night, each king secretly sent a messenger to the blacksmith with the same question.
+[00:27.80 - 00:28.88] [NARRATOR] Which one is real?
+[00:29.20 - 00:32.66] [NARRATOR] And to both of them, he gave the same answer, attack and find out.
+[00:32.96 - 00:37.64] [NARRATOR] You see, a spear that pierces anything and a shield nothing can pierce can't both exist,
+[00:37.94 - 00:42.18] [NARRATOR] so the blacksmith made both out of plain old iron, knowing neither king would dare be
+[00:42.18 - 00:44.82] [NARRATOR] the first to find out, and that's how he ended the war.
+
+## Verified Audio Events & Pauses
+- [00:00.00 - 00:45.10] Continuous orchestral/cinematic adventure score (strings + light percussion), building gently toward the twist/payoff at 0:38–0:44.
+- [00:01.0 - 00:03.5] Subtle metallic glint/chime SFX on spear and shield presentation.
+- [00:07.0 - 00:08.5] Mechanical flip-board clack as "YEARS AT WAR" flips from 099 to 100.
+- [00:16.8 - 00:17.1] Brief dramatic music dip / beat before "Then nobody moved."
+- [00:19.0 - 00:20.0] Subtle night/cricket ambience during the time-lapse night beat.
+- [00:27.8 - 00:28.9] Slight vocal drop/emphasis on "Which one is real?"
+- [00:36.5 - 00:37.5] Paper/blueprint rip SFX when the blueprint tears in half ("can't both exist").
+- [00:38.0 - 00:40.0] Forge clang / metal ring + "$1" tag pop SFX.
+- [00:44.0 - 00:45.0] Bright resolution chord + flip-board clack on "DAYS OF PEACE 001".

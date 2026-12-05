@@ -1,0 +1,36 @@
+{
+  "line": "A night-shift guard was the only person inside an abandoned research facility. Until he noticed the clock. At midnight, it didn't reset. It kept counting.",
+  "model": "sonic-3",
+  "voices": {
+    "adrian_explorer": {
+      "voice_id": "e2d48e7b-cd73-4c4c-bc1e-f232580e8709",
+      "file": "adrian_explorer.wav",
+      "duration": 11.15,
+      "wpm": 134.6
+    },
+    "wade2_storyteller": {
+      "voice_id": "fbf7d2ec-ebea-49f2-8889-a482b9b0a7ed",
+      "file": "wade2_storyteller.wav",
+      "duration": 7.76,
+      "wpm": 193.4
+    },
+    "steve_curious_baritone": {
+      "voice_id": "c1c65fc2-528a-4dde-a2c4-f822785c2704",
+      "file": "steve_curious_baritone.wav",
+      "duration": 8.59,
+      "wpm": 174.6
+    },
+    "allen_modern": {
+      "voice_id": "9287676d-f0cc-423f-ac03-3b3c7242f091",
+      "file": "allen_modern.wav",
+      "duration": 8.5,
+      "wpm": 176.5
+    },
+    "darius_engaging": {
+      "voice_id": "23112795-d54e-4560-9568-791a87c30201",
+      "file": "darius_engaging.wav",
+      "duration": 11.94,
+      "wpm": 125.7
+    }
+  }
+}

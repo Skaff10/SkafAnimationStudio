@@ -1,0 +1,39 @@
+{
+  "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "audition_text": "Gravity just turned off for five seconds. At first? Honestly, pretty cool. Your coffee floats, your chair floats\u2014you're basically an astronaut. Yeah, give it one second. Because Earth is still spinning at a thousand miles an hour, and the second gravity snaps back, the whole neighborhood drops straight down.",
+  "versions": [
+    {
+      "id": "bob_narrator_v1",
+      "label": "Warm Fireside Storyteller",
+      "seed": 4101,
+      "instruct": "A distinctive male narrator in his late 30s to early 40s with a neutral American accent. Naturally warm, rounded, full-bodied medium-low voice with gentle chest resonance, soft vocal edges, and a touch of mild husky breathiness. Relaxed, approachable, and substantial, like a big friendly guy casually telling an absurd story with a straight face. Confident conversational storytelling, smooth connected speech, clear articulation, subtle dry humor, gentle natural intonation shifts for comedic turns, and moderately fast YouTube Shorts pacing. Natural and human\u2014not deep movie-trailer bass, not cartoonish, not forced raspy, and not overly energetic.",
+      "wav": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v1.wav",
+      "mp3": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v1.mp3",
+      "duration_sec": 19.365,
+      "sample_rate": 24000,
+      "rms": 0.1334
+    },
+    {
+      "id": "bob_narrator_v2",
+      "label": "Deadpan Dry-Wit Buddy",
+      "seed": 4202,
+      "instruct": "A friendly, slightly husky male voice in his early 40s with a natural neutral American accent. Full-bodied, warm medium-low register with gentle chest resonance, mildly breathy soft edges, and an effortlessly relaxed, substantial presence. Speaks in a confident, straight-faced conversational storytelling style with sharp dry humor and subtle, natural pitch shifts that highlight absurd situations and punchlines without ever breaking character. Clear articulation, smooth connected speech, and moderately fast pacing suited for short-form narration. Believable and grounded\u2014avoid movie-trailer depth, cartoon exaggeration, forced rasp, or hyped presenter energy.",
+      "wav": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v2.wav",
+      "mp3": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v2.mp3",
+      "duration_sec": 20.686,
+      "sample_rate": 24000,
+      "rms": 0.1514
+    },
+    {
+      "id": "bob_narrator_v3",
+      "label": "Lively Conversational Raconteur",
+      "seed": 4303,
+      "instruct": "A warm, approachable male narrator in his late 30s with a neutral American accent, sounding like a friendly, slightly chubby guy who loves sharing ridiculous stories with a straight face. Rounded, full-bodied medium-low timbre with gentle chest resonance, slight natural huskiness, mildly breathy softness, and clear, easy articulation. Confident, naturally expressive conversational delivery with subtle dry wit, nimble intonation changes on surprising beats and punchlines, smooth connected flow, and brisk, engaging YouTube Shorts pacing. Authentically human and relaxed\u2014no artificial bass, no forced raspiness, no exaggerated cartoon voice, and no loud announcer hype.",
+      "wav": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v3.wav",
+      "mp3": "D:\\SkafAnimationStudio\\channels\\bobsaysso\\assets\\audio\\voice_auditions\\bob_narrator_v3.mp3",
+      "duration_sec": 19.726,
+      "sample_rate": 24000,
+      "rms": 0.1318
+    }
+  ]
+}

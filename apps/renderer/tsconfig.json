@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@skaf/studio": ["./src/studio/index.ts"],
+      "@channel/bobsaysso/*": ["../../channels/bobsaysso/*"],
+      "three": ["./node_modules/@types/three/index.d.ts"]
+    },
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*",
+    "remotion.config.ts",
+    "../../channels/bobsaysso/characters/**/*.ts",
+    "../../channels/bobsaysso/environments/**/*.ts",
+    "../../channels/bobsaysso/props/**/*.ts",
+    "../../channels/bobsaysso/lighting/**/*.ts"
+  ],
+  "exclude": ["node_modules", "../../upstream", "../../renders", "../../.temp", "../../.venv"]
+}

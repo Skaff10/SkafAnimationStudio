@@ -1,0 +1,1860 @@
+{
+  "video_id": "video_03",
+  "model": "small",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "en",
+  "language_probability": 0.9994,
+  "duration_sec": 66.93,
+  "word_count": 235,
+  "wpm": 210.7,
+  "audio_stats": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 2.9,
+    "true_peak_dbfs": null,
+    "silences_35db_030s": []
+  },
+  "pauses_ge_035s": [],
+  "rms_envelope_per_sec": [
+    {
+      "second": 0,
+      "rms_dbfs": -18.96
+    },
+    {
+      "second": 1,
+      "rms_dbfs": -15.27
+    },
+    {
+      "second": 2,
+      "rms_dbfs": -18.98
+    },
+    {
+      "second": 3,
+      "rms_dbfs": -16.54
+    },
+    {
+      "second": 4,
+      "rms_dbfs": -18.79
+    },
+    {
+      "second": 5,
+      "rms_dbfs": -18.21
+    },
+    {
+      "second": 6,
+      "rms_dbfs": -18.95
+    },
+    {
+      "second": 7,
+      "rms_dbfs": -20.54
+    },
+    {
+      "second": 8,
+      "rms_dbfs": -19.2
+    },
+    {
+      "second": 9,
+      "rms_dbfs": -17.19
+    },
+    {
+      "second": 10,
+      "rms_dbfs": -22.04
+    },
+    {
+      "second": 11,
+      "rms_dbfs": -19.71
+    },
+    {
+      "second": 12,
+      "rms_dbfs": -17.74
+    },
+    {
+      "second": 13,
+      "rms_dbfs": -18.6
+    },
+    {
+      "second": 14,
+      "rms_dbfs": -16.26
+    },
+    {
+      "second": 15,
+      "rms_dbfs": -18.43
+    },
+    {
+      "second": 16,
+      "rms_dbfs": -17.6
+    },
+    {
+      "second": 17,
+      "rms_dbfs": -16.87
+    },
+    {
+      "second": 18,
+      "rms_dbfs": -18.34
+    },
+    {
+      "second": 19,
+      "rms_dbfs": -19.27
+    },
+    {
+      "second": 20,
+      "rms_dbfs": -16.9
+    },
+    {
+      "second": 21,
+      "rms_dbfs": -18.01
+    },
+    {
+      "second": 22,
+      "rms_dbfs": -13.89
+    },
+    {
+      "second": 23,
+      "rms_dbfs": -17.09
+    },
+    {
+      "second": 24,
+      "rms_dbfs": -16.97
+    },
+    {
+      "second": 25,
+      "rms_dbfs": -15.85
+    },
+    {
+      "second": 26,
+      "rms_dbfs": -15.35
+    },
+    {
+      "second": 27,
+      "rms_dbfs": -17.95
+    },
+    {
+      "second": 28,
+      "rms_dbfs": -18.08
+    },
+    {
+      "second": 29,
+      "rms_dbfs": -20.13
+    },
+    {
+      "second": 30,
+      "rms_dbfs": -17.67
+    },
+    {
+      "second": 31,
+      "rms_dbfs": -18.66
+    },
+    {
+      "second": 32,
+      "rms_dbfs": -18.84
+    },
+    {
+      "second": 33,
+      "rms_dbfs": -16.99
+    },
+    {
+      "second": 34,
+      "rms_dbfs": -16.37
+    },
+    {
+      "second": 35,
+      "rms_dbfs": -17.45
+    },
+    {
+      "second": 36,
+      "rms_dbfs": -16.87
+    },
+    {
+      "second": 37,
+      "rms_dbfs": -19.22
+    },
+    {
+      "second": 38,
+      "rms_dbfs": -16.73
+    },
+    {
+      "second": 39,
+      "rms_dbfs": -15.19
+    },
+    {
+      "second": 40,
+      "rms_dbfs": -18.26
+    },
+    {
+      "second": 41,
+      "rms_dbfs": -14.83
+    },
+    {
+      "second": 42,
+      "rms_dbfs": -21.57
+    },
+    {
+      "second": 43,
+      "rms_dbfs": -18.03
+    },
+    {
+      "second": 44,
+      "rms_dbfs": -16.88
+    },
+    {
+      "second": 45,
+      "rms_dbfs": -18.24
+    },
+    {
+      "second": 46,
+      "rms_dbfs": -17.0
+    },
+    {
+      "second": 47,
+      "rms_dbfs": -17.53
+    },
+    {
+      "second": 48,
+      "rms_dbfs": -17.49
+    },
+    {
+      "second": 49,
+      "rms_dbfs": -16.53
+    },
+    {
+      "second": 50,
+      "rms_dbfs": -18.34
+    },
+    {
+      "second": 51,
+      "rms_dbfs": -17.66
+    },
+    {
+      "second": 52,
+      "rms_dbfs": -17.88
+    },
+    {
+      "second": 53,
+      "rms_dbfs": -16.8
+    },
+    {
+      "second": 54,
+      "rms_dbfs": -18.85
+    },
+    {
+      "second": 55,
+      "rms_dbfs": -16.93
+    },
+    {
+      "second": 56,
+      "rms_dbfs": -17.9
+    },
+    {
+      "second": 57,
+      "rms_dbfs": -17.65
+    },
+    {
+      "second": 58,
+      "rms_dbfs": -15.46
+    },
+    {
+      "second": 59,
+      "rms_dbfs": -16.44
+    },
+    {
+      "second": 60,
+      "rms_dbfs": -15.38
+    },
+    {
+      "second": 61,
+      "rms_dbfs": -16.41
+    },
+    {
+      "second": 62,
+      "rms_dbfs": -17.73
+    },
+    {
+      "second": 63,
+      "rms_dbfs": -18.52
+    },
+    {
+      "second": 64,
+      "rms_dbfs": -17.54
+    },
+    {
+      "second": 65,
+      "rms_dbfs": -15.59
+    },
+    {
+      "second": 66,
+      "rms_dbfs": -15.53
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.54,
+      "text": "He drilled 82 holes into the wood because down the hill an army is marching straight for his fort",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.2,
+          "word": " He",
+          "probability": 0.877
+        },
+        {
+          "start": 0.2,
+          "end": 0.44,
+          "word": " drilled",
+          "probability": 0.967
+        },
+        {
+          "start": 0.44,
+          "end": 1.0,
+          "word": " 82",
+          "probability": 0.887
+        },
+        {
+          "start": 1.0,
+          "end": 1.46,
+          "word": " holes",
+          "probability": 0.996
+        },
+        {
+          "start": 1.46,
+          "end": 1.78,
+          "word": " into",
+          "probability": 0.968
+        },
+        {
+          "start": 1.78,
+          "end": 1.96,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 1.96,
+          "end": 2.2,
+          "word": " wood",
+          "probability": 0.988
+        },
+        {
+          "start": 2.2,
+          "end": 2.58,
+          "word": " because",
+          "probability": 0.305
+        },
+        {
+          "start": 2.58,
+          "end": 2.86,
+          "word": " down",
+          "probability": 0.951
+        },
+        {
+          "start": 2.86,
+          "end": 3.06,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 3.06,
+          "end": 3.3,
+          "word": " hill",
+          "probability": 0.988
+        },
+        {
+          "start": 3.3,
+          "end": 3.6,
+          "word": " an",
+          "probability": 0.606
+        },
+        {
+          "start": 3.6,
+          "end": 3.96,
+          "word": " army",
+          "probability": 0.958
+        },
+        {
+          "start": 3.96,
+          "end": 4.16,
+          "word": " is",
+          "probability": 0.989
+        },
+        {
+          "start": 4.16,
+          "end": 4.38,
+          "word": " marching",
+          "probability": 0.992
+        },
+        {
+          "start": 4.38,
+          "end": 4.88,
+          "word": " straight",
+          "probability": 0.98
+        },
+        {
+          "start": 4.88,
+          "end": 5.1,
+          "word": " for",
+          "probability": 0.993
+        },
+        {
+          "start": 5.1,
+          "end": 5.28,
+          "word": " his",
+          "probability": 0.994
+        },
+        {
+          "start": 5.28,
+          "end": 5.54,
+          "word": " fort",
+          "probability": 0.983
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.54,
+      "end": 9.28,
+      "text": "and while everyone else sharpened swords, he's in the corner still drilling.",
+      "words": [
+        {
+          "start": 5.54,
+          "end": 5.78,
+          "word": " and",
+          "probability": 0.57
+        },
+        {
+          "start": 5.78,
+          "end": 5.94,
+          "word": " while",
+          "probability": 0.978
+        },
+        {
+          "start": 5.94,
+          "end": 6.34,
+          "word": " everyone",
+          "probability": 0.982
+        },
+        {
+          "start": 6.34,
+          "end": 6.5,
+          "word": " else",
+          "probability": 0.988
+        },
+        {
+          "start": 6.5,
+          "end": 7.02,
+          "word": " sharpened",
+          "probability": 0.819
+        },
+        {
+          "start": 7.02,
+          "end": 7.34,
+          "word": " swords,",
+          "probability": 0.941
+        },
+        {
+          "start": 7.56,
+          "end": 7.82,
+          "word": " he's",
+          "probability": 0.895
+        },
+        {
+          "start": 7.82,
+          "end": 7.92,
+          "word": " in",
+          "probability": 0.979
+        },
+        {
+          "start": 7.92,
+          "end": 8.02,
+          "word": " the",
+          "probability": 0.992
+        },
+        {
+          "start": 8.02,
+          "end": 8.32,
+          "word": " corner",
+          "probability": 0.982
+        },
+        {
+          "start": 8.32,
+          "end": 8.8,
+          "word": " still",
+          "probability": 0.882
+        },
+        {
+          "start": 8.8,
+          "end": 9.28,
+          "word": " drilling.",
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.46,
+      "end": 12.44,
+      "text": "His commander asks, are we fighting them or grating cheese?",
+      "words": [
+        {
+          "start": 9.46,
+          "end": 9.56,
+          "word": " His",
+          "probability": 0.982
+        },
+        {
+          "start": 9.56,
+          "end": 9.88,
+          "word": " commander",
+          "probability": 0.975
+        },
+        {
+          "start": 9.88,
+          "end": 10.3,
+          "word": " asks,",
+          "probability": 0.991
+        },
+        {
+          "start": 10.52,
+          "end": 10.6,
+          "word": " are",
+          "probability": 0.078
+        },
+        {
+          "start": 10.6,
+          "end": 10.74,
+          "word": " we",
+          "probability": 0.996
+        },
+        {
+          "start": 10.74,
+          "end": 11.1,
+          "word": " fighting",
+          "probability": 0.985
+        },
+        {
+          "start": 11.1,
+          "end": 11.36,
+          "word": " them",
+          "probability": 0.991
+        },
+        {
+          "start": 11.36,
+          "end": 11.6,
+          "word": " or",
+          "probability": 0.726
+        },
+        {
+          "start": 11.6,
+          "end": 11.96,
+          "word": " grating",
+          "probability": 0.901
+        },
+        {
+          "start": 11.96,
+          "end": 12.44,
+          "word": " cheese?",
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.74,
+      "end": 13.82,
+      "text": "But it gets weirder.",
+      "words": [
+        {
+          "start": 12.74,
+          "end": 12.98,
+          "word": " But",
+          "probability": 0.958
+        },
+        {
+          "start": 12.98,
+          "end": 13.1,
+          "word": " it",
+          "probability": 0.966
+        },
+        {
+          "start": 13.1,
+          "end": 13.32,
+          "word": " gets",
+          "probability": 0.99
+        },
+        {
+          "start": 13.32,
+          "end": 13.82,
+          "word": " weirder.",
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.04,
+      "end": 18.16,
+      "text": "He bolts the wood onto a cart and into every hole goes something long and thin,",
+      "words": [
+        {
+          "start": 14.04,
+          "end": 14.14,
+          "word": " He",
+          "probability": 0.989
+        },
+        {
+          "start": 14.14,
+          "end": 14.38,
+          "word": " bolts",
+          "probability": 0.983
+        },
+        {
+          "start": 14.38,
+          "end": 14.6,
+          "word": " the",
+          "probability": 0.995
+        },
+        {
+          "start": 14.6,
+          "end": 14.8,
+          "word": " wood",
+          "probability": 0.996
+        },
+        {
+          "start": 14.8,
+          "end": 15.02,
+          "word": " onto",
+          "probability": 0.907
+        },
+        {
+          "start": 15.02,
+          "end": 15.24,
+          "word": " a",
+          "probability": 0.988
+        },
+        {
+          "start": 15.24,
+          "end": 15.46,
+          "word": " cart",
+          "probability": 0.988
+        },
+        {
+          "start": 15.46,
+          "end": 15.72,
+          "word": " and",
+          "probability": 0.897
+        },
+        {
+          "start": 15.72,
+          "end": 15.92,
+          "word": " into",
+          "probability": 0.983
+        },
+        {
+          "start": 15.92,
+          "end": 16.34,
+          "word": " every",
+          "probability": 0.995
+        },
+        {
+          "start": 16.34,
+          "end": 16.64,
+          "word": " hole",
+          "probability": 0.997
+        },
+        {
+          "start": 16.64,
+          "end": 16.84,
+          "word": " goes",
+          "probability": 0.964
+        },
+        {
+          "start": 16.84,
+          "end": 17.16,
+          "word": " something",
+          "probability": 0.997
+        },
+        {
+          "start": 17.16,
+          "end": 17.58,
+          "word": " long",
+          "probability": 0.997
+        },
+        {
+          "start": 17.58,
+          "end": 17.86,
+          "word": " and",
+          "probability": 0.997
+        },
+        {
+          "start": 17.86,
+          "end": 18.16,
+          "word": " thin,",
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 18.38,
+      "end": 20.08,
+      "text": "wrapped in paper, each with a string.",
+      "words": [
+        {
+          "start": 18.38,
+          "end": 18.56,
+          "word": " wrapped",
+          "probability": 0.998
+        },
+        {
+          "start": 18.56,
+          "end": 18.76,
+          "word": " in",
+          "probability": 0.997
+        },
+        {
+          "start": 18.76,
+          "end": 19.1,
+          "word": " paper,",
+          "probability": 0.994
+        },
+        {
+          "start": 19.28,
+          "end": 19.46,
+          "word": " each",
+          "probability": 0.999
+        },
+        {
+          "start": 19.46,
+          "end": 19.66,
+          "word": " with",
+          "probability": 0.998
+        },
+        {
+          "start": 19.66,
+          "end": 19.78,
+          "word": " a",
+          "probability": 0.995
+        },
+        {
+          "start": 19.78,
+          "end": 20.08,
+          "word": " string.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 20.32,
+      "end": 24.1,
+      "text": "Then he twists all the strings into one rope nobody's allowed to touch.",
+      "words": [
+        {
+          "start": 20.32,
+          "end": 20.56,
+          "word": " Then",
+          "probability": 0.994
+        },
+        {
+          "start": 20.56,
+          "end": 20.76,
+          "word": " he",
+          "probability": 0.86
+        },
+        {
+          "start": 20.76,
+          "end": 21.04,
+          "word": " twists",
+          "probability": 0.989
+        },
+        {
+          "start": 21.04,
+          "end": 21.42,
+          "word": " all",
+          "probability": 0.995
+        },
+        {
+          "start": 21.42,
+          "end": 21.56,
+          "word": " the",
+          "probability": 0.959
+        },
+        {
+          "start": 21.56,
+          "end": 21.84,
+          "word": " strings",
+          "probability": 0.987
+        },
+        {
+          "start": 21.84,
+          "end": 22.12,
+          "word": " into",
+          "probability": 0.99
+        },
+        {
+          "start": 22.12,
+          "end": 22.44,
+          "word": " one",
+          "probability": 0.984
+        },
+        {
+          "start": 22.44,
+          "end": 22.74,
+          "word": " rope",
+          "probability": 0.999
+        },
+        {
+          "start": 22.74,
+          "end": 23.4,
+          "word": " nobody's",
+          "probability": 0.852
+        },
+        {
+          "start": 23.4,
+          "end": 23.6,
+          "word": " allowed",
+          "probability": 0.996
+        },
+        {
+          "start": 23.6,
+          "end": 23.76,
+          "word": " to",
+          "probability": 0.998
+        },
+        {
+          "start": 23.76,
+          "end": 24.1,
+          "word": " touch.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 24.24,
+      "end": 28.48,
+      "text": "One soldier reaches for it and he slaps his hand so hard the whole fort hears it.",
+      "words": [
+        {
+          "start": 24.24,
+          "end": 24.4,
+          "word": " One",
+          "probability": 0.992
+        },
+        {
+          "start": 24.4,
+          "end": 24.68,
+          "word": " soldier",
+          "probability": 0.986
+        },
+        {
+          "start": 24.68,
+          "end": 25.02,
+          "word": " reaches",
+          "probability": 0.999
+        },
+        {
+          "start": 25.02,
+          "end": 25.36,
+          "word": " for",
+          "probability": 0.995
+        },
+        {
+          "start": 25.36,
+          "end": 25.52,
+          "word": " it",
+          "probability": 0.996
+        },
+        {
+          "start": 25.52,
+          "end": 25.64,
+          "word": " and",
+          "probability": 0.855
+        },
+        {
+          "start": 25.64,
+          "end": 25.72,
+          "word": " he",
+          "probability": 0.964
+        },
+        {
+          "start": 25.72,
+          "end": 26.1,
+          "word": " slaps",
+          "probability": 0.963
+        },
+        {
+          "start": 26.1,
+          "end": 26.3,
+          "word": " his",
+          "probability": 0.995
+        },
+        {
+          "start": 26.3,
+          "end": 26.48,
+          "word": " hand",
+          "probability": 0.524
+        },
+        {
+          "start": 26.48,
+          "end": 26.8,
+          "word": " so",
+          "probability": 0.99
+        },
+        {
+          "start": 26.8,
+          "end": 27.14,
+          "word": " hard",
+          "probability": 0.999
+        },
+        {
+          "start": 27.14,
+          "end": 27.3,
+          "word": " the",
+          "probability": 0.801
+        },
+        {
+          "start": 27.3,
+          "end": 27.58,
+          "word": " whole",
+          "probability": 0.983
+        },
+        {
+          "start": 27.58,
+          "end": 27.96,
+          "word": " fort",
+          "probability": 0.99
+        },
+        {
+          "start": 27.96,
+          "end": 28.24,
+          "word": " hears",
+          "probability": 0.999
+        },
+        {
+          "start": 28.24,
+          "end": 28.48,
+          "word": " it.",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 28.48,
+      "end": 30.06,
+      "text": "That night, it pours.",
+      "words": [
+        {
+          "start": 28.48,
+          "end": 28.76,
+          "word": " That",
+          "probability": 0.699
+        },
+        {
+          "start": 28.76,
+          "end": 29.0,
+          "word": " night,",
+          "probability": 0.986
+        },
+        {
+          "start": 29.28,
+          "end": 29.4,
+          "word": " it",
+          "probability": 0.972
+        },
+        {
+          "start": 29.4,
+          "end": 30.06,
+          "word": " pours.",
+          "probability": 0.945
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 30.18,
+      "end": 33.88,
+      "text": "So he throws his coat over the cart and lies on top of it like a human umbrella.",
+      "words": [
+        {
+          "start": 30.18,
+          "end": 30.24,
+          "word": " So",
+          "probability": 0.973
+        },
+        {
+          "start": 30.24,
+          "end": 30.38,
+          "word": " he",
+          "probability": 0.801
+        },
+        {
+          "start": 30.38,
+          "end": 30.62,
+          "word": " throws",
+          "probability": 0.994
+        },
+        {
+          "start": 30.62,
+          "end": 30.84,
+          "word": " his",
+          "probability": 0.986
+        },
+        {
+          "start": 30.84,
+          "end": 31.0,
+          "word": " coat",
+          "probability": 0.994
+        },
+        {
+          "start": 31.0,
+          "end": 31.3,
+          "word": " over",
+          "probability": 0.997
+        },
+        {
+          "start": 31.3,
+          "end": 31.46,
+          "word": " the",
+          "probability": 0.995
+        },
+        {
+          "start": 31.46,
+          "end": 31.7,
+          "word": " cart",
+          "probability": 0.991
+        },
+        {
+          "start": 31.7,
+          "end": 31.96,
+          "word": " and",
+          "probability": 0.744
+        },
+        {
+          "start": 31.96,
+          "end": 32.22,
+          "word": " lies",
+          "probability": 0.963
+        },
+        {
+          "start": 32.22,
+          "end": 32.44,
+          "word": " on",
+          "probability": 0.994
+        },
+        {
+          "start": 32.44,
+          "end": 32.7,
+          "word": " top",
+          "probability": 0.991
+        },
+        {
+          "start": 32.7,
+          "end": 32.84,
+          "word": " of",
+          "probability": 0.993
+        },
+        {
+          "start": 32.84,
+          "end": 32.92,
+          "word": " it",
+          "probability": 0.996
+        },
+        {
+          "start": 32.92,
+          "end": 33.08,
+          "word": " like",
+          "probability": 0.968
+        },
+        {
+          "start": 33.08,
+          "end": 33.18,
+          "word": " a",
+          "probability": 0.989
+        },
+        {
+          "start": 33.18,
+          "end": 33.46,
+          "word": " human",
+          "probability": 0.998
+        },
+        {
+          "start": 33.46,
+          "end": 33.88,
+          "word": " umbrella.",
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 34.14,
+      "end": 36.3,
+      "text": "One drop gets in there and we're all dead.",
+      "words": [
+        {
+          "start": 34.14,
+          "end": 34.32,
+          "word": " One",
+          "probability": 0.989
+        },
+        {
+          "start": 34.32,
+          "end": 34.52,
+          "word": " drop",
+          "probability": 0.996
+        },
+        {
+          "start": 34.52,
+          "end": 34.76,
+          "word": " gets",
+          "probability": 0.99
+        },
+        {
+          "start": 34.76,
+          "end": 34.96,
+          "word": " in",
+          "probability": 0.985
+        },
+        {
+          "start": 34.96,
+          "end": 35.16,
+          "word": " there",
+          "probability": 0.99
+        },
+        {
+          "start": 35.16,
+          "end": 35.44,
+          "word": " and",
+          "probability": 0.474
+        },
+        {
+          "start": 35.44,
+          "end": 35.72,
+          "word": " we're",
+          "probability": 0.978
+        },
+        {
+          "start": 35.72,
+          "end": 35.98,
+          "word": " all",
+          "probability": 0.993
+        },
+        {
+          "start": 35.98,
+          "end": 36.3,
+          "word": " dead.",
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 36.54,
+      "end": 39.92,
+      "text": "The next morning, ladders slam against the walls and the army charges.",
+      "words": [
+        {
+          "start": 36.54,
+          "end": 36.62,
+          "word": " The",
+          "probability": 0.991
+        },
+        {
+          "start": 36.62,
+          "end": 36.78,
+          "word": " next",
+          "probability": 0.999
+        },
+        {
+          "start": 36.78,
+          "end": 37.14,
+          "word": " morning,",
+          "probability": 0.999
+        },
+        {
+          "start": 37.44,
+          "end": 37.72,
+          "word": " ladders",
+          "probability": 0.974
+        },
+        {
+          "start": 37.72,
+          "end": 38.1,
+          "word": " slam",
+          "probability": 0.996
+        },
+        {
+          "start": 38.1,
+          "end": 38.4,
+          "word": " against",
+          "probability": 0.996
+        },
+        {
+          "start": 38.4,
+          "end": 38.6,
+          "word": " the",
+          "probability": 0.995
+        },
+        {
+          "start": 38.6,
+          "end": 38.82,
+          "word": " walls",
+          "probability": 0.986
+        },
+        {
+          "start": 38.82,
+          "end": 39.06,
+          "word": " and",
+          "probability": 0.94
+        },
+        {
+          "start": 39.06,
+          "end": 39.16,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 39.16,
+          "end": 39.46,
+          "word": " army",
+          "probability": 0.898
+        },
+        {
+          "start": 39.46,
+          "end": 39.92,
+          "word": " charges.",
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 40.26,
+      "end": 44.64,
+      "text": "Everyone screams at him to do something, but he just watches them get closer and closer",
+      "words": [
+        {
+          "start": 40.26,
+          "end": 40.54,
+          "word": " Everyone",
+          "probability": 0.99
+        },
+        {
+          "start": 40.54,
+          "end": 41.04,
+          "word": " screams",
+          "probability": 0.993
+        },
+        {
+          "start": 41.04,
+          "end": 41.26,
+          "word": " at",
+          "probability": 0.998
+        },
+        {
+          "start": 41.26,
+          "end": 41.36,
+          "word": " him",
+          "probability": 0.998
+        },
+        {
+          "start": 41.36,
+          "end": 41.48,
+          "word": " to",
+          "probability": 0.997
+        },
+        {
+          "start": 41.48,
+          "end": 41.76,
+          "word": " do",
+          "probability": 0.984
+        },
+        {
+          "start": 41.76,
+          "end": 42.16,
+          "word": " something,",
+          "probability": 0.998
+        },
+        {
+          "start": 42.34,
+          "end": 42.44,
+          "word": " but",
+          "probability": 0.989
+        },
+        {
+          "start": 42.44,
+          "end": 42.58,
+          "word": " he",
+          "probability": 0.997
+        },
+        {
+          "start": 42.58,
+          "end": 42.74,
+          "word": " just",
+          "probability": 0.994
+        },
+        {
+          "start": 42.74,
+          "end": 43.14,
+          "word": " watches",
+          "probability": 0.992
+        },
+        {
+          "start": 43.14,
+          "end": 43.34,
+          "word": " them",
+          "probability": 0.998
+        },
+        {
+          "start": 43.34,
+          "end": 43.5,
+          "word": " get",
+          "probability": 0.997
+        },
+        {
+          "start": 43.5,
+          "end": 43.94,
+          "word": " closer",
+          "probability": 0.997
+        },
+        {
+          "start": 43.94,
+          "end": 44.22,
+          "word": " and",
+          "probability": 0.996
+        },
+        {
+          "start": 44.22,
+          "end": 44.64,
+          "word": " closer",
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 44.64,
+      "end": 47.82,
+      "text": "until they're packed shoulder to shoulder close enough to see their teeth.",
+      "words": [
+        {
+          "start": 44.64,
+          "end": 44.98,
+          "word": " until",
+          "probability": 0.419
+        },
+        {
+          "start": 44.98,
+          "end": 45.22,
+          "word": " they're",
+          "probability": 0.918
+        },
+        {
+          "start": 45.22,
+          "end": 45.42,
+          "word": " packed",
+          "probability": 0.978
+        },
+        {
+          "start": 45.42,
+          "end": 45.86,
+          "word": " shoulder",
+          "probability": 0.957
+        },
+        {
+          "start": 45.86,
+          "end": 46.06,
+          "word": " to",
+          "probability": 0.94
+        },
+        {
+          "start": 46.06,
+          "end": 46.42,
+          "word": " shoulder",
+          "probability": 1.0
+        },
+        {
+          "start": 46.42,
+          "end": 46.74,
+          "word": " close",
+          "probability": 0.24
+        },
+        {
+          "start": 46.74,
+          "end": 47.04,
+          "word": " enough",
+          "probability": 0.997
+        },
+        {
+          "start": 47.04,
+          "end": 47.2,
+          "word": " to",
+          "probability": 0.999
+        },
+        {
+          "start": 47.2,
+          "end": 47.36,
+          "word": " see",
+          "probability": 0.996
+        },
+        {
+          "start": 47.36,
+          "end": 47.54,
+          "word": " their",
+          "probability": 0.997
+        },
+        {
+          "start": 47.54,
+          "end": 47.82,
+          "word": " teeth.",
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 48.06,
+      "end": 50.4,
+      "text": "That's when he rips off the coat and lights the rope.",
+      "words": [
+        {
+          "start": 48.06,
+          "end": 48.44,
+          "word": " That's",
+          "probability": 0.995
+        },
+        {
+          "start": 48.44,
+          "end": 48.52,
+          "word": " when",
+          "probability": 0.997
+        },
+        {
+          "start": 48.52,
+          "end": 48.62,
+          "word": " he",
+          "probability": 0.995
+        },
+        {
+          "start": 48.62,
+          "end": 48.9,
+          "word": " rips",
+          "probability": 0.991
+        },
+        {
+          "start": 48.9,
+          "end": 49.12,
+          "word": " off",
+          "probability": 0.989
+        },
+        {
+          "start": 49.12,
+          "end": 49.24,
+          "word": " the",
+          "probability": 0.99
+        },
+        {
+          "start": 49.24,
+          "end": 49.48,
+          "word": " coat",
+          "probability": 0.998
+        },
+        {
+          "start": 49.48,
+          "end": 49.7,
+          "word": " and",
+          "probability": 0.986
+        },
+        {
+          "start": 49.7,
+          "end": 49.98,
+          "word": " lights",
+          "probability": 0.993
+        },
+        {
+          "start": 49.98,
+          "end": 50.22,
+          "word": " the",
+          "probability": 0.995
+        },
+        {
+          "start": 50.22,
+          "end": 50.4,
+          "word": " rope.",
+          "probability": 0.962
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 50.62,
+      "end": 54.28,
+      "text": "The spark races down it and splits into 82 tiny flames",
+      "words": [
+        {
+          "start": 50.62,
+          "end": 50.7,
+          "word": " The",
+          "probability": 0.994
+        },
+        {
+          "start": 50.7,
+          "end": 51.02,
+          "word": " spark",
+          "probability": 0.984
+        },
+        {
+          "start": 51.02,
+          "end": 51.52,
+          "word": " races",
+          "probability": 0.88
+        },
+        {
+          "start": 51.52,
+          "end": 51.8,
+          "word": " down",
+          "probability": 0.995
+        },
+        {
+          "start": 51.8,
+          "end": 51.96,
+          "word": " it",
+          "probability": 0.977
+        },
+        {
+          "start": 51.96,
+          "end": 52.1,
+          "word": " and",
+          "probability": 0.98
+        },
+        {
+          "start": 52.1,
+          "end": 52.42,
+          "word": " splits",
+          "probability": 0.995
+        },
+        {
+          "start": 52.42,
+          "end": 52.68,
+          "word": " into",
+          "probability": 0.992
+        },
+        {
+          "start": 52.68,
+          "end": 53.26,
+          "word": " 82",
+          "probability": 0.925
+        },
+        {
+          "start": 53.26,
+          "end": 53.78,
+          "word": " tiny",
+          "probability": 0.959
+        },
+        {
+          "start": 53.78,
+          "end": 54.28,
+          "word": " flames",
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 54.28,
+      "end": 57.34,
+      "text": "and each one hits a tube of gunpowder strapped to an arrow,",
+      "words": [
+        {
+          "start": 54.28,
+          "end": 54.56,
+          "word": " and",
+          "probability": 0.671
+        },
+        {
+          "start": 54.56,
+          "end": 54.86,
+          "word": " each",
+          "probability": 0.998
+        },
+        {
+          "start": 54.86,
+          "end": 55.12,
+          "word": " one",
+          "probability": 0.989
+        },
+        {
+          "start": 55.12,
+          "end": 55.3,
+          "word": " hits",
+          "probability": 0.986
+        },
+        {
+          "start": 55.3,
+          "end": 55.46,
+          "word": " a",
+          "probability": 0.995
+        },
+        {
+          "start": 55.46,
+          "end": 55.68,
+          "word": " tube",
+          "probability": 0.996
+        },
+        {
+          "start": 55.68,
+          "end": 55.84,
+          "word": " of",
+          "probability": 0.994
+        },
+        {
+          "start": 55.84,
+          "end": 56.4,
+          "word": " gunpowder",
+          "probability": 0.961
+        },
+        {
+          "start": 56.4,
+          "end": 56.8,
+          "word": " strapped",
+          "probability": 0.989
+        },
+        {
+          "start": 56.8,
+          "end": 56.96,
+          "word": " to",
+          "probability": 0.998
+        },
+        {
+          "start": 56.96,
+          "end": 57.06,
+          "word": " an",
+          "probability": 0.993
+        },
+        {
+          "start": 57.06,
+          "end": 57.34,
+          "word": " arrow,",
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 57.52,
+      "end": 59.54,
+      "text": "turning every one of them into a rocket.",
+      "words": [
+        {
+          "start": 57.52,
+          "end": 57.76,
+          "word": " turning",
+          "probability": 0.996
+        },
+        {
+          "start": 57.76,
+          "end": 58.18,
+          "word": " every",
+          "probability": 0.967
+        },
+        {
+          "start": 58.18,
+          "end": 58.46,
+          "word": " one",
+          "probability": 0.991
+        },
+        {
+          "start": 58.46,
+          "end": 58.56,
+          "word": " of",
+          "probability": 0.996
+        },
+        {
+          "start": 58.56,
+          "end": 58.74,
+          "word": " them",
+          "probability": 0.997
+        },
+        {
+          "start": 58.74,
+          "end": 58.98,
+          "word": " into",
+          "probability": 0.995
+        },
+        {
+          "start": 58.98,
+          "end": 59.16,
+          "word": " a",
+          "probability": 0.996
+        },
+        {
+          "start": 59.16,
+          "end": 59.54,
+          "word": " rocket.",
+          "probability": 0.937
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 59.78,
+      "end": 63.26,
+      "text": "All 82 blast off the cart at once, flying every which way,",
+      "words": [
+        {
+          "start": 59.78,
+          "end": 60.0,
+          "word": " All",
+          "probability": 0.98
+        },
+        {
+          "start": 60.0,
+          "end": 60.38,
+          "word": " 82",
+          "probability": 0.968
+        },
+        {
+          "start": 60.38,
+          "end": 60.86,
+          "word": " blast",
+          "probability": 0.994
+        },
+        {
+          "start": 60.86,
+          "end": 61.16,
+          "word": " off",
+          "probability": 0.896
+        },
+        {
+          "start": 61.16,
+          "end": 61.3,
+          "word": " the",
+          "probability": 0.991
+        },
+        {
+          "start": 61.3,
+          "end": 61.5,
+          "word": " cart",
+          "probability": 0.757
+        },
+        {
+          "start": 61.5,
+          "end": 61.6,
+          "word": " at",
+          "probability": 0.987
+        },
+        {
+          "start": 61.6,
+          "end": 61.9,
+          "word": " once,",
+          "probability": 0.999
+        },
+        {
+          "start": 62.08,
+          "end": 62.3,
+          "word": " flying",
+          "probability": 0.996
+        },
+        {
+          "start": 62.3,
+          "end": 62.74,
+          "word": " every",
+          "probability": 0.98
+        },
+        {
+          "start": 62.74,
+          "end": 62.96,
+          "word": " which",
+          "probability": 0.964
+        },
+        {
+          "start": 62.96,
+          "end": 63.26,
+          "word": " way,",
+          "probability": 0.985
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 63.44,
+      "end": 66.52,
+      "text": "but with the army packed that tight, not a single one misses.",
+      "words": [
+        {
+          "start": 63.44,
+          "end": 63.5,
+          "word": " but",
+          "probability": 0.988
+        },
+        {
+          "start": 63.5,
+          "end": 63.62,
+          "word": " with",
+          "probability": 0.995
+        },
+        {
+          "start": 63.62,
+          "end": 63.72,
+          "word": " the",
+          "probability": 0.993
+        },
+        {
+          "start": 63.72,
+          "end": 63.96,
+          "word": " army",
+          "probability": 0.624
+        },
+        {
+          "start": 63.96,
+          "end": 64.32,
+          "word": " packed",
+          "probability": 0.987
+        },
+        {
+          "start": 64.32,
+          "end": 64.6,
+          "word": " that",
+          "probability": 0.981
+        },
+        {
+          "start": 64.6,
+          "end": 64.92,
+          "word": " tight,",
+          "probability": 0.999
+        },
+        {
+          "start": 65.1,
+          "end": 65.26,
+          "word": " not",
+          "probability": 0.996
+        },
+        {
+          "start": 65.26,
+          "end": 65.4,
+          "word": " a",
+          "probability": 0.997
+        },
+        {
+          "start": 65.4,
+          "end": 65.78,
+          "word": " single",
+          "probability": 0.999
+        },
+        {
+          "start": 65.78,
+          "end": 66.16,
+          "word": " one",
+          "probability": 0.99
+        },
+        {
+          "start": 66.16,
+          "end": 66.52,
+          "word": " misses.",
+          "probability": 0.984
+        }
+      ]
+    }
+  ]
+}

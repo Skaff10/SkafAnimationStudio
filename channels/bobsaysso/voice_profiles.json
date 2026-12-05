@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0.0",
+  "channel": "bobsaysso",
+  "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "profiles": {
+    "narrator": {
+      "mode": "voice_clone",
+      "model_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "ref_audio": "assets/audio/voices/narrator_ref.wav",
+      "ref_text": "Gravity just turned off for five seconds. At first? Honestly, pretty cool. Your coffee floats, your chair floats\u2014you're basically an astronaut. Yeah, give it one second. Because Earth is still spinning at a thousand miles an hour, and the second gravity snaps back, the whole neighborhood drops straight down.",
+      "language": "English",
+      "seed": 4101,
+      "locked": true,
+      "source_audition": "bob_narrator_v1",
+      "notes": "PERMANENT LOCKED Bob Says So narrator voice (Warm Fireside Storyteller, cloned from bob_narrator_v1).",
+      "cartesia": {
+        "voice_id": "fbf7d2ec-ebea-49f2-8889-a482b9b0a7ed",
+        "name": "Wade 2.0 - Storytelling Host",
+        "model_id": "sonic-3",
+        "speed": 1.18
+      }
+    },
+    "barista": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 202,
+      "instruct": "Cheerful, upbeat, expressive, slightly clueless young male cafe worker, bright and excited.",
+      "notes": "Skeptic/bystander upbeat male voice."
+    },
+    "gary": {
+      "mode": "custom_voice",
+      "speaker": "eric",
+      "language": "English",
+      "seed": 303,
+      "instruct": "Dry, deadpan, understated, low-energy, resigned flat male reaction.",
+      "notes": "Deadpan unlucky commuter voice."
+    },
+    "swat": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 505,
+      "instruct": "Quiet, hushed, baffled young American male SWAT officer whispering in disbelief.",
+      "notes": "Episodic SWAT officer reaction line (episode-002)."
+    },
+    "marguerite": {
+      "mode": "custom_voice",
+      "speaker": "serena",
+      "language": "English",
+      "seed": 606,
+      "instruct": "Calm, authoritative, dead-serious veteran female FBI negotiator speaking firmly and crisply with zero panic.",
+      "notes": "Episodic retired FBI negotiator Marguerite (episode-002)."
+    },
+    "hr_manager": {
+      "mode": "custom_voice",
+      "speaker": "serena",
+      "language": "English",
+      "seed": 707,
+      "instruct": "Polite, strained, corporate HR manager trying desperately to stay calm and professional.",
+      "notes": "Episodic corporate HR manager (episode-003)."
+    },
+    "coworker": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 808,
+      "instruct": "Shocked, exasperated young American male office coworker reacting in sudden disbelief.",
+      "notes": "Episodic shocked office coworker (episode-003)."
+    },
+    "astronomer": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 909,
+      "instruct": "Shocked, breathless young male astronomer staring through a telescope in utter disbelief.",
+      "notes": "Episodic shocked astronomer (episode-004)."
+    },
+    "news_anchor": {
+      "mode": "custom_voice",
+      "speaker": "serena",
+      "language": "English",
+      "seed": 1010,
+      "instruct": "Crisp, urgent, authoritative female TV breaking-news anchor broadcasting live.",
+      "notes": "Episodic live TV news anchor (episode-004)."
+    },
+    "commuter": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 1111,
+      "instruct": "Casual, amused young American male commuter chuckling skeptically at his phone.",
+      "notes": "Episodic skeptical commuter reaction (episode-005)."
+    },
+    "scientist": {
+      "mode": "custom_voice",
+      "speaker": "eric",
+      "language": "English",
+      "seed": 1212,
+      "instruct": "Breathless, panicked intelligent male scientist realizing a terrifying mistake, urgent and trembling.",
+      "notes": "Episodic panicked scientist reaction (episode-006)."
+    },
+    "guard": {
+      "mode": "cartesia",
+      "language": "English",
+      "cartesia": {
+        "voice_id": "87286a8d-7ea7-4235-a41a-dd9fa6630feb",
+        "name": "Henry - Plainspoken Guy",
+        "model_id": "sonic-3",
+        "speed": 1.05
+      },
+      "notes": "Tired night-shift security guard skeptic line (episode-007)."
+    },
+    "watcher": {
+      "mode": "cartesia",
+      "language": "English",
+      "cartesia": {
+        "voice_id": "f688c0a6-dddd-48ba-8246-c099d494a162",
+        "name": "Romeo - Calm Narrator",
+        "model_id": "sonic-3",
+        "speed": 1.0
+      },
+      "notes": "Calm, low, partially hidden inhabitant of the 25th hour (episode-007)."
+    },
+    "bob_aiden": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 1201,
+      "instruct": "Cheeky, confident, fast-talking grifter; bright young male, playful smirk in the voice.",
+      "notes": "AUDITION candidate for Bob (episode-012)."
+    },
+    "bob_ryan": {
+      "mode": "custom_voice",
+      "speaker": "ryan",
+      "language": "English",
+      "seed": 1202,
+      "instruct": "Warm, smooth, charming hustler; mid-low male, relaxed and sly.",
+      "notes": "AUDITION candidate for Bob (episode-012)."
+    },
+    "jack_ryan": {
+      "mode": "custom_voice",
+      "speaker": "ryan",
+      "language": "English",
+      "seed": 1203,
+      "instruct": "Clipped, dry Treasury investigator; authoritative mid male, skeptical and unimpressed.",
+      "notes": "AUDITION candidate for Jack (episode-012)."
+    },
+    "jack_eric": {
+      "mode": "custom_voice",
+      "speaker": "eric",
+      "language": "English",
+      "seed": 1204,
+      "instruct": "Deadpan bureaucratic agent; flat low male, slow, skeptical, unimpressed.",
+      "notes": "AUDITION candidate for Jack (episode-012)."
+    },
+    "cal_uncle_fu": {
+      "mode": "custom_voice",
+      "speaker": "uncle_fu",
+      "language": "English",
+      "seed": 1205,
+      "instruct": "Deep, slow, unimpressed auditor; mature male, dry comic timing.",
+      "notes": "AUDITION candidate for Cal (episode-012)."
+    },
+    "cal_dylan": {
+      "mode": "custom_voice",
+      "speaker": "dylan",
+      "language": "English",
+      "seed": 1206,
+      "instruct": "Laconic young auditor; low male, deadpan and bored.",
+      "notes": "AUDITION candidate for Cal (episode-012)."
+    },
+    "bob": {
+      "mode": "custom_voice",
+      "speaker": "ryan",
+      "language": "English",
+      "seed": 5101,
+      "locked": true,
+      "instruct": "Warm, boisterous, overconfident, theatrical comedic male friend speaking with dramatic self-importance and lively sitcom timing.",
+      "notes": "PERMANENT main cast voice for Bob (chubby, overconfident, dramatic)."
+    },
+    "cal": {
+      "mode": "custom_voice",
+      "speaker": "eric",
+      "language": "English",
+      "seed": 5202,
+      "locked": true,
+      "instruct": "Dry, deadpan, intelligent, sarcastic male roommate speaking calmly with subtle exasperation and crisp sitcom timing.",
+      "notes": "PERMANENT main cast voice for Cal (logical, sarcastic, easily annoyed)."
+    },
+    "jack": {
+      "mode": "custom_voice",
+      "speaker": "aiden",
+      "language": "English",
+      "seed": 5303,
+      "locked": true,
+      "instruct": "High-energy, expressive, nervous, impulsive young male roommate who gets flustered and excited easily.",
+      "notes": "PERMANENT main cast voice for Jack (nervous, impulsive, easily frightened)."
+    },
+    "cashier": {
+      "mode": "custom_voice",
+      "speaker": "dylan",
+      "language": "English",
+      "seed": 5404,
+      "locked": true,
+      "instruct": "Bright, chirpy, high-energy young male fast-food cashier with customer-service pep, slightly clueless and relentlessly cheerful.",
+      "notes": "PERMANENT limited guest voice for the episode-014 fast-food cashier."
+    }
+  }
+}

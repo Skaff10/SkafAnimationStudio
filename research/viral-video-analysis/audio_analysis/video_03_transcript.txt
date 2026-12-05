@@ -1,0 +1,36 @@
+# video_03 — Verified Transcript & Audio Notes
+# Model: faster-whisper small | device=cpu, compute_type=int8 (CUDA failed: cublas64_12.dll missing)
+# Language: en (p=0.999) | Duration: 66.93s | Words: 235 | WPM: 210.7
+# Loudness: -14.1 LUFS | LRA: 2.9 LU | Audio: AAC 44.1 kHz stereo
+
+## Verified Transcript (Narrator + Character Voices)
+[00:00.00 - 00:05.54] [NARRATOR] He drilled 82 holes into the wood because down the hill an army is marching straight for his fort
+[00:05.54 - 00:09.28] [NARRATOR] and while everyone else sharpened swords, he's in the corner still drilling.
+[00:09.46 - 00:12.44] [NARRATOR] His commander asks, [COMMANDER] "Are we fighting them or grating cheese?"
+[00:12.74 - 00:13.82] [NARRATOR] But it gets weirder.
+[00:14.04 - 00:18.16] [NARRATOR] He bolts the wood onto a cart and into every hole goes something long and thin,
+[00:18.38 - 00:20.08] [NARRATOR] wrapped in paper, each with a string.
+[00:20.32 - 00:24.10] [NARRATOR] Then he twists all the strings into one rope nobody's allowed to touch.
+[00:24.24 - 00:28.48] [NARRATOR] One soldier reaches for it and he slaps his hand so hard the whole fort hears it.
+[00:28.48 - 00:30.06] [NARRATOR] That night, it pours.
+[00:30.18 - 00:33.88] [NARRATOR] So he throws his coat over the cart and lies on top of it like a human umbrella.
+[00:34.14 - 00:36.30] [INVENTOR] "One drop gets in there and we're all dead."
+[00:36.54 - 00:39.92] [NARRATOR] The next morning, ladders slam against the walls and the army charges.
+[00:40.26 - 00:44.64] [NARRATOR] Everyone screams at him to do something, but he just watches them get closer and closer
+[00:44.64 - 00:47.82] [NARRATOR] until they're packed shoulder to shoulder close enough to see their teeth.
+[00:48.06 - 00:50.40] [NARRATOR] That's when he rips off the coat and lights the rope.
+[00:50.62 - 00:54.28] [NARRATOR] The spark races down it and splits into 82 tiny flames
+[00:54.28 - 00:57.34] [NARRATOR] and each one hits a tube of gunpowder strapped to an arrow,
+[00:57.52 - 00:59.54] [NARRATOR] turning every one of them into a rocket.
+[00:59.78 - 01:03.26] [NARRATOR] All 82 blast off the cart at once, flying every which way,
+[01:03.44 - 01:06.52] [NARRATOR] but with the army packed that tight, not a single one misses.
+
+## Verified Audio Events & Pauses
+- [00:00.0 - 01:06.9] Dramatic epic/orchestral tension score with war drums building from 0:36 to 1:06.
+- [00:00.0 - 00:02.0] Hand-crank wood drill sound.
+- [00:06.0 - 00:07.5] Sword sharpening whetstone scrape.
+- [00:25.0 - 00:27.0] Loud echoing slap SFX ("slaps his hand so hard").
+- [00:28.5 - 00:36.3] Heavy rain + thunder ambience during night watch.
+- [00:36.5 - 00:39.0] Siege ladder thud + distant battle cries.
+- [00:49.5 - 00:54.0] Torch/match ignition + sizzling fuse race.
+- [00:59.7 - 01:06.5] Massive multi-rocket whoosh salvo + whistling arrows + rolling explosions.
