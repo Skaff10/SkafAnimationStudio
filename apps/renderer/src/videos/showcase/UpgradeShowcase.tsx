@@ -26,6 +26,7 @@ import {
   springPush,
   drawBobCharacter,
   springStep,
+  animateArm,
   squashImpulse,
   blinkOnBeats,
   SparkEmitter,
@@ -302,14 +303,18 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
   // Bob reaches out mischievously (f 45..135), then recoils at f 255
   const reachU = springStep(f, 48, 20, 0.1);
   const recoilU = springStep(f, 255, 12, 0.15);
-  const bobArmR = q1(12 + 78 * reachU - 35 * recoilU);
+  const bobArmRActing = animateArm(f, [{ f: 0, angle: 12, bend: 16, grip: "relaxed" }, { f: 68, angle: 90, bend: 14, grip: "open", dur: 22 }, { f: 138, angle: 96, bend: 8, grip: "pinch", dur: 16 }, { f: 266, angle: 56, bend: 30, grip: "spread", dur: 11, overshoot: 0.22 }], { seed: 1 });
+  const bobArmLActing = animateArm(f, [{ f: 0, angle: 12, bend: 18, grip: "relaxed" }, { f: 266, angle: 38, bend: 24, grip: "fist", dur: 12 }], { seed: 2 });
+  const bobArmR = bobArmRActing.angle;
   const bobLean = q1(8 * reachU - 14 * recoilU);
   const bobSq = q05(squashImpulse(f, 135, 0.11, 14) + squashImpulse(f, 255, 0.14, 16));
   const bobBounce = q1(Math.max(0, Math.sin(clamp01((f - 255) / 10) * Math.PI)) * 26);
 
   // Maya warns him (arm raised pointing), then reacts in shock
   const warnU = springStep(f, 68, 16, 0.12);
-  const mayaArmL = q1(16 + 88 * warnU + 28 * recoilU);
+  const mayaArmLActing = animateArm(f, [{ f: 0, angle: 16, bend: 20, grip: "relaxed" }, { f: 84, angle: 104, bend: 12, grip: "point", dur: 18, overshoot: 0.2 }, { f: 190, angle: 94, bend: 14, grip: "flat", dur: 20 }, { f: 266, angle: 132, bend: 16, grip: "spread", dur: 11, overshoot: 0.25 }], { seed: 3 });
+  const mayaArmRActing = animateArm(f, [{ f: 0, angle: 14, bend: 22, grip: "relaxed" }, { f: 266, angle: 44, bend: 26, grip: "fist", dur: 12 }], { seed: 4 });
+  const mayaArmL = mayaArmLActing.angle;
   const mayaSq = q05(squashImpulse(f, 70, 0.09, 12) + squashImpulse(f, 255, 0.13, 15));
 
   const bobExpr =
@@ -325,7 +330,7 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
 
   const places: StudioActorPlacement[] = [
     {
-      key: `upgBob|${bobExpr}|${bobReaction}|${rPhase}|${bobBlink}|${bobArmR}|${bobLean}|${bobSq}|${bobBounce}`,
+      key: `upgBob|${bobExpr}|${bobReaction}|${rPhase}|${bobBlink}|${JSON.stringify(bobArmRActing)}|${JSON.stringify(bobArmLActing)}|${bobLean}|${bobSq}|${bobBounce}`,
       x: -0.85,
       y: 0.14,
       z: -1.1,
@@ -344,8 +349,8 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
             hatTilt: q1(-bobLean * 0.65),
             squash: bobSq,
             bounce: bobBounce,
-            armL: { angle: 12 + 24 * recoilU, bend: 18 },
-            armR: { angle: bobArmR, bend: 14, front: true },
+            armL: bobArmLActing,
+            armR: { ...bobArmRActing, front: true },
             reaction: bobReaction,
             reactionPhase: rPhase,
             light,
@@ -354,7 +359,7 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
         ),
     },
     {
-      key: `upgMaya|${mayaExpr}|${mayaReaction}|${rPhase}|${mayaBlink}|${mayaArmL}|${mayaSq}`,
+      key: `upgMaya|${mayaExpr}|${mayaReaction}|${rPhase}|${mayaBlink}|${JSON.stringify(mayaArmLActing)}|${JSON.stringify(mayaArmRActing)}|${mayaSq}`,
       x: 0.85,
       y: 0.14,
       z: -1.15,
@@ -371,8 +376,8 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
             lean: q1(-5 * warnU + 8 * recoilU),
             hatTilt: q1(4 * warnU),
             squash: mayaSq,
-            armL: { angle: mayaArmL, bend: 20, front: true },
-            armR: { angle: 14 + 30 * recoilU, bend: 22 },
+            armL: { ...mayaArmLActing, front: true },
+            armR: mayaArmRActing,
             reaction: mayaReaction,
             reactionPhase: rPhase,
             light,

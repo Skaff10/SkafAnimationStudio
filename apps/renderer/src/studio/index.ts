@@ -51,6 +51,11 @@ export {
   squashImpulse,
   blinkOnBeats,
   lipSyncFromWords,
+  animateArm,
+  idleArm,
+  gestureFromWords,
+  type ArmKey,
+  type ArmActing,
   type MouthShape,
 } from "./StudioActing";
 export {
@@ -70,3 +75,5 @@ export {
   type WordTimingItem,
   type StudioCalloutItem,
 } from "./StudioCaptionsOverlay";
+
+export { drawArmLimb, drawHand, type HandShape, type DrawArmLimbOpts } from "./StudioHands";

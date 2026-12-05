@@ -12,6 +12,8 @@ import {
   type BobExpr,
   type BobPose,
   type BobReaction,
+  drawArmLimb,
+  type HandShape,
 } from "../../../apps/renderer/src/studio";
 
 type P2 = [number, number];
@@ -685,20 +687,39 @@ function drawCastMember(p: Pen, spec: CastSpec, opts: MainCastOpts = {}): void {
 
   const arms = [makeArm(-1, false), makeArm(1, pose === "point" || pose === "think")];
   const drawArm = (a: { pts: [P2, P2, P2] }, isLeft: boolean) => {
-    p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), (spec.limbW - 0.5) * u, armCol);
+    const s: 1 | -1 = isLeft ? -1 : 1;
+    const custom = isLeft ? armL : armR;
+    const raised = a.pts[2][1] < a.pts[0][1] - 0.1 * HH;
+    let grip: HandShape = "relaxed";
+    if (custom?.grip) grip = custom.grip;
+    else if (s > 0 && pose === "point") grip = "point";
+    else if (s > 0 && pose === "wave") grip = "spread";
+    else if (pose === "panic") grip = "spread";
+    else if (s > 0 && pose === "think") grip = "fist";
+    else if (raised) grip = "open";
+    const cuff =
+      spec.id === "bob" ? mix(spec.topColor, "#F6EFE2", 0.28) : spec.id === "jack" ? "#28242E" : shade(spec.topColor, 0.72);
+    drawArmLimb(p, a.pts, {
+      u,
+      limbW: spec.limbW + 0.2,
+      sleeve: armCol,
+      skin: spec.skin,
+      side: s,
+      hand: grip,
+      wristBend: custom?.wristBend,
+      flutter: custom?.flutter ?? (grip === "spread" ? 0.5 * Math.sin(phase * two * 3) : 0),
+      cuff,
+    });
     // Cal's wristwatch on left wrist
     if (spec.id === "cal" && isLeft) {
       const [hx, hy] = a.pts[2];
       const [ex, ey] = a.pts[1];
-      const wx = hx + (ex - hx) * 0.16;
-      const wy = hy + (ey - hy) * 0.16;
-      p.dot(wx, wy, 4.2 * u, "#241726");
-      p.dot(wx, wy, 2.2 * u, "#d4a84f");
+      const wx = hx + (ex - hx) * 0.24;
+      const wy = hy + (ey - hy) * 0.24;
+      p.dot(wx, wy, 4.6 * u, "#241726");
+      p.dot(wx, wy, 2.6 * u, "#d4a84f");
     }
-    p.dot(a.pts[2][0], a.pts[2][1], 5.3 * u, spec.skin);
-    p.arc(a.pts[2][0], a.pts[2][1], 5.3 * u, 5.3 * u, 0, 360, 1.8 * u, INK);
   };
-
   for (let i = 0; i < arms.length; i++) if (!arms[i].front) drawArm(arms[i], i === 0);
 
   // ---- Layered Torso Outfit Details ----

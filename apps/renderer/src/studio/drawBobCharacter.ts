@@ -11,6 +11,7 @@ import {
   type Blob,
   type Build,
 } from "./rendering";
+import { drawArmLimb, type HandShape } from "./StudioHands";
 
 type P2 = [number, number];
 type C3 = [number, number, number];
@@ -103,6 +104,12 @@ export interface BobArmPose {
   bend?: number;
   /** Draw arm in front of torso. */
   front?: boolean;
+  /** Hand shape (default is inferred from pose / raise angle). */
+  grip?: HandShape;
+  /** Wrist drag / follow-through in degrees (see StudioActing.animateArm). */
+  wristBend?: number;
+  /** -1..1 finger flutter for open/wave hands. */
+  flutter?: number;
 }
 
 export interface BobOutfit {
@@ -674,9 +681,27 @@ export function drawBobCharacter(p: Pen, outfit: BobOutfit, opts: BobCharOpts = 
 
   const arms = [makeArm(-1, false), makeArm(1, pose === "hold" || pose === "point" || pose === "think" || prop !== "none")];
   const drawArm = (a: { pts: [P2, P2, P2] }) => {
-    p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), 5.2 * u, armCol);
-    p.dot(a.pts[2][0], a.pts[2][1], 5.5 * u, skin);
-    p.arc(a.pts[2][0], a.pts[2][1], 5.5 * u, 5.5 * u, 0, 360, 1.8 * u, INK);
+    const s: 1 | -1 = a === arms[0] ? -1 : 1;
+    const custom = s < 0 ? armL : armR;
+    const raised = a.pts[2][1] < a.pts[0][1] - 0.1 * HH;
+    let grip: HandShape = "relaxed";
+    if (custom?.grip) grip = custom.grip;
+    else if (s > 0 && pose === "point") grip = "point";
+    else if (s > 0 && pose === "wave") grip = "spread";
+    else if (pose === "panic") grip = "spread";
+    else if (s > 0 && (pose === "hold" || prop !== "none")) grip = "grip";
+    else if (s > 0 && pose === "think") grip = "fist";
+    else if (raised) grip = "open";
+    drawArmLimb(p, a.pts, {
+      u,
+      limbW: 5.3,
+      sleeve: armCol,
+      skin,
+      side: s,
+      hand: grip,
+      wristBend: custom?.wristBend,
+      flutter: custom?.flutter ?? (grip === "spread" ? 0.5 * Math.sin(phase * two * 3) : 0),
+    });
   };
 
   for (const a of arms) if (!a.front) drawArm(a);
