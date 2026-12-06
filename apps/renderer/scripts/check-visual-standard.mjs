@@ -173,8 +173,8 @@ for (const file of files) {
     if (!/<StudioPostPipeline\b/.test(text)) {
       issues.push(`${rel}:1 — Composition does not mount <StudioPostPipeline>.`);
     }
-    if (!/\bStudioCastStage\b/.test(text)) {
-      issues.push(`${rel}:1 — Composition does not use StudioCastStage; characters must not float.`);
+    if (!/\b(StudioCastStage|Studio3DCharacter)\b/.test(text)) {
+      issues.push(`${rel}:1 — Composition does not use StudioCastStage or Studio3DCharacter; characters must not float.`);
     }
     if (!/\bapplyCamera\b/.test(text) || !/\bDOF_PRESETS\b/.test(text)) {
       issues.push(`${rel}:1 — Composition must use applyCamera and DOF_PRESETS from StudioCamera.`);
@@ -182,7 +182,7 @@ for (const file of files) {
     if (
       (/\bStudioActorPlacement\b/.test(text) || /\.stage\.update\b/.test(text)) &&
       !(
-        /\b(drawBobCharacter|drawBob|drawJack|drawCal|renderBob)\b/.test(text) ||
+        /\b(drawBobCharacter|drawBob|drawJack|drawCal|renderBob|createCharacterBlueprint|Studio3DCharacter)\b/.test(text) ||
         (/\bshadedFill\b/.test(text) && /\binkRing\b/.test(text))
       )
     ) {
@@ -224,7 +224,7 @@ for (const charFile of discoveredChannelChars) {
   const rel = relOf(charFile);
   if (
     !(
-      /\b(drawBobCharacter|drawBob|drawJack|drawCal|renderBob)\b/.test(text) ||
+      /\b(drawBobCharacter|drawBob|drawJack|drawCal|renderBob|createCharacterBlueprint|Studio3DCharacter)\b/.test(text) ||
       (/\bshadedFill\b/.test(text) && /\binkRing\b/.test(text))
     )
   ) {

@@ -26,6 +26,12 @@ export interface StudioCaptionsOverlayProps {
   speakerColors?: Record<string, string>;
   callouts?: readonly StudioCalloutItem[];
   topPercent?: number;
+  /** Max words shown per caption pop. Default 3. Use 1 for one-word-at-a-time captions. */
+  wordsPerChunk?: number;
+  /** Render caption words in lowercase. Default false. */
+  lowercase?: boolean;
+  /** Caption font size in px at 1080x1920. Default 58. */
+  fontSize?: number;
 }
 
 interface CaptionChunk {
@@ -35,17 +41,22 @@ interface CaptionChunk {
   endFrame: number;
 }
 
-function buildChunks(wordTimings: readonly WordTimingItem[]): CaptionChunk[] {
+function buildChunks(
+  wordTimings: readonly WordTimingItem[],
+  wordsPerChunk = 3,
+  lowercaseWords = false
+): CaptionChunk[] {
   const out: CaptionChunk[] = [];
   let cur: CaptionChunk | null = null;
   for (const w of wordTimings) {
-    const clean = w.word.trim();
-    if (!clean) continue;
+    const raw = w.word.trim();
+    if (!raw) continue;
+    const clean = lowercaseWords ? raw.toLowerCase() : raw;
     const endsSentence = /[.!?—]$/.test(clean);
     if (
       !cur ||
       cur.speaker !== w.speaker ||
-      cur.words.length >= 3 ||
+      cur.words.length >= wordsPerChunk ||
       w.startFrame - cur.endFrame > 6
     ) {
       cur = {
@@ -75,9 +86,15 @@ export const StudioCaptionsOverlay: React.FC<StudioCaptionsOverlayProps> = ({
   speakerColors = {},
   callouts = [],
   topPercent = 68,
+  wordsPerChunk = 3,
+  lowercase = false,
+  fontSize = 58,
 }) => {
   const f = useCurrentFrame();
-  const chunks = useMemo(() => buildChunks(wordTimings), [wordTimings]);
+  const chunks = useMemo(
+    () => buildChunks(wordTimings, wordsPerChunk, lowercase),
+    [wordTimings, wordsPerChunk, lowercase]
+  );
   const active = chunks.find((c) => f >= c.startFrame && f <= c.endFrame + 2);
 
   const popScale = active
@@ -186,7 +203,7 @@ export const StudioCaptionsOverlay: React.FC<StudioCaptionsOverlayProps> = ({
             style={{
               fontFamily: "'Arial Black', 'Segoe UI', Impact, sans-serif",
               fontWeight: 900,
-              fontSize: 58,
+              fontSize,
               lineHeight: 1.12,
               textAlign: "center",
               color: textColor,

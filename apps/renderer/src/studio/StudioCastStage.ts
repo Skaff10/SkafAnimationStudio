@@ -10,6 +10,7 @@ import {
   type FxPlace,
   type StudioGradeMode,
 } from "./rendering";
+import { computeActorRelight, relightActorCanvas, type StageLighting } from "./StudioRelight";
 
 /** Reference distance-tiered canvas resolution [width, height, scale from 600x1000]. */
 export function tierForDistance(d: number): [number, number, number] {
@@ -62,6 +63,8 @@ export interface StudioCastStageUpdateOpts {
   lightMode?: StudioGradeMode;
   extraFx?: FxPlace[];
   frustumCull?: boolean;
+  /** Real scene lights (rig.stageLighting()): gives actors directional colour wash, rim light and practical-light shadows. */
+  lighting?: StageLighting;
 }
 
 /**
@@ -103,6 +106,7 @@ export class StudioCastStage {
       lightMode = "day",
       extraFx = [],
       frustumCull = false,
+      lighting,
     } = opts;
 
     this.camRight.setFromMatrixColumn(cam.matrixWorld, 0);
@@ -137,10 +141,15 @@ export class StudioCastStage {
       const sy = -sunDir.y;
       const lightAngle = Math.round(Math.atan2(sy, sx) / (Math.PI / 4)) * (Math.PI / 4);
 
+      const rl = lighting
+        ? computeActorRelight(lighting, this.v.set(p.x, p.y + 0.9 * sc, p.z), cam, sunDir, !!p.mirror)
+        : null;
+
       const a = this.actor(ai++);
-      a.r = this.pool.req(`${p.key}|L${Math.round(lightAngle * 100)}`, w, h, k, (pen) =>
-        p.draw(pen, lightAngle)
-      );
+      a.r = this.pool.req(`${p.key}|L${Math.round(lightAngle * 100)}${rl ? `|R${rl.sig}` : ""}`, w, h, k, (pen) => {
+        p.draw(pen, lightAngle);
+        if (rl) relightActorCanvas(pen.g, k, rl);
+      });
       a.mesh.visible = true;
       a.mesh.position.set(p.x, p.y, p.z);
       a.mesh.rotation.set(
@@ -174,6 +183,39 @@ export class StudioCastStage {
           });
         }
         const cc = hexOf(CONTACT[lightMode], sK);
+        // Practical light shadow: the strongest nearby lamp throws its own shadow away from it
+        if (!actorShadow && lighting) {
+          let best: { dx: number; dz: number; k: number; el: number } | null = null;
+          for (const s of lighting.sources) {
+            const dx = p.x - s.pos[0];
+            const dz = p.z - s.pos[2];
+            const dh = Math.hypot(dx, dz) || 0.01;
+            const q = dh / Math.max(0.1, s.radius);
+            const k2 = Math.min(1, (s.intensity * 1.1) / (1 + q * q));
+            if (k2 > 0.3 && (!best || k2 > best.k)) {
+              best = { dx: dx / dh, dz: dz / dh, k: k2, el: Math.atan2(Math.max(0.2, s.pos[1] - p.y), dh) };
+            }
+          }
+          if (best) {
+            const len2 = Math.min(2.0, Math.max(0.5, 1.5 / Math.tan(best.el))) * sc;
+            const shH2 = len2 + 0.5 * sc;
+            const c2 = 0.3 * shH2;
+            const tc2 = hexOf(TAIL, sK * best.k * 0.8);
+            fxQueue.push({
+              key: `blob|shadowP|${tc2}`,
+              cw: 128,
+              ch: 256,
+              draw: (pen) => fxShadow(pen, tc2),
+              x: p.x + best.dx * c2,
+              y: p.y + 0.02,
+              z: p.z + best.dz * c2,
+              w: 0.66 * sc,
+              h: shH2,
+              flat: true,
+              rot: Math.atan2(-best.dx, -best.dz),
+            });
+          }
+        }
         fxQueue.push({
           key: `blob|contact|${cc}`,
           cw: 128,

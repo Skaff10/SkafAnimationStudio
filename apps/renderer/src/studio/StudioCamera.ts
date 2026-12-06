@@ -310,3 +310,65 @@ export function applyCamera(
   const focusDistance = Math.max(0.3, _fpt.sub(cam.position).dot(_fwd));
   return { focusDistance, target };
 }
+
+// ---------------------------------------------------------------------------
+// P0+ cinematography helpers
+// ---------------------------------------------------------------------------
+
+/** Smooth rack-focus: eased interpolation of focus distance between two subjects. */
+export const rackFocus = (f: number, f0: number, dur: number, from: number, to: number): number =>
+  from + (to - from) * glide((f - f0) / Math.max(1, dur));
+
+/**
+ * Trauma-based shake (squared trauma, layered noise). 	rauma 0..1 decays
+ * naturally if driven by 	raumaDecay. Returns offsets for applyDrift.
+ */
+export function traumaShake(
+  tSec: number,
+  trauma: number,
+  seed = 1,
+  maxPos = 0.06,
+  maxRoll = 0.012
+): { posOffset: V3; lookOffset: V3; rollOffset: number } {
+  const k = Math.max(0, Math.min(1, trauma)) ** 2;
+  if (k <= 0) return { posOffset: [0, 0, 0], lookOffset: [0, 0, 0], rollOffset: 0 };
+  const n = (a: number, b: number) =>
+    Math.sin(tSec * a + seed * b) * 0.6 + Math.sin(tSec * a * 2.37 + seed * b * 1.9) * 0.4;
+  return {
+    posOffset: [n(31, 1.1) * maxPos * k, n(37, 2.3) * maxPos * k * 0.8, n(23, 3.7) * maxPos * k * 0.4],
+    lookOffset: [n(29, 4.1) * maxPos * k * 0.7, n(41, 5.3) * maxPos * k * 0.7, 0],
+    rollOffset: n(27, 6.7) * maxRoll * k,
+  };
+}
+
+/** Trauma value that jumps to peak at 0 and decays exponentially. */
+export const traumaDecay = (f: number, f0: number, peak = 1, halfLife = 9): number =>
+  f < f0 ? 0 : peak * Math.pow(0.5, (f - f0) / Math.max(1, halfLife));
+
+/** Eased dutch-angle roll (radians) that tilts in on 0 and relaxes out at 1. */
+export const dutchRoll = (f: number, f0: number, f1: number, deg: number, ease = 14): number =>
+  (deg * Math.PI / 180) * (glide((f - f0) / ease) - glide((f - f1) / ease));
+
+/** Fast crash-zoom FOV: snaps from ov to ov*k over dur frames with overshoot. */
+export const crashZoom = (f: number, f0: number, fov: number, k: number, dur = 6): number => {
+  const s = springPush(f, f0, dur, 0.1);
+  const target = (360 / Math.PI) * Math.atan(Math.tan((fov * Math.PI) / 360) * k);
+  return fov + (target - fov) * s;
+};
+
+/**
+ * Push-in with a tiny pull-back anticipation before the move (reads as intent).
+ * Returns 0..1 progress that dips slightly negative first.
+ */
+export const anticipatedPush = (f: number, f0: number, dur = 20, windup = 0.07): number => {
+  const pre = 6;
+  const wind = Math.sin(clamp01((f - (f0 - pre)) / pre) * Math.PI) * windup;
+  const move = springPush(f, f0, dur, 0.06);
+  return move - (f < f0 ? wind : 0);
+};
+
+/** Critically-damped chase of a moving look target so framing lags behind motion. */
+export function dampedFollow(prev: V3, target: V3, dtSec: number, halfLifeSec = 0.18): V3 {
+  const k = 1 - Math.pow(0.5, dtSec / Math.max(1e-3, halfLifeSec));
+  return [prev[0] + (target[0] - prev[0]) * k, prev[1] + (target[1] - prev[1]) * k, prev[2] + (target[2] - prev[2]) * k];
+}

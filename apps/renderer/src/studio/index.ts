@@ -31,6 +31,13 @@ export {
   orbitCam,
   springPush,
   handheldDrift,
+  rackFocus,
+  traumaShake,
+  traumaDecay,
+  dutchRoll,
+  crashZoom,
+  anticipatedPush,
+  dampedFollow,
   applyDrift,
   type FrameSubject,
   type FrameSubjectsOpts,
@@ -77,3 +84,8 @@ export {
 } from "./StudioCaptionsOverlay";
 
 export { drawArmLimb, drawHand, type HandShape, type DrawArmLimbOpts } from "./StudioHands";
+export { ImpactBurst, lightFlicker, type ImpactBurstOpts } from "./StudioFx";
+export { computeActorRelight, relightActorCanvas, type StageLighting, type StageLightSource, type ActorRelight } from "./StudioRelight";
+export { enablePracticalLighting } from "./StudioPracticalTone";
+export { evalMotion, type MotionId, type ArmAng } from "./StudioMotions";
+export * from "./character3d";

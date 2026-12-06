@@ -32,6 +32,14 @@ import {
   MAIN_CAST_SHOWCASE_FRAMES,
 } from "./videos/showcase/MainCastShowcase";
 import {
+  BobMainCast3DShowcase,
+  MAIN_CAST_3D_SHOWCASE_FRAMES,
+} from "./videos/showcase/MainCast3DShowcase";
+import {
+  Bob3DDemo30s,
+  BOB_3D_DEMO_30S_FRAMES,
+} from "./videos/showcase/Bob3DDemo30s";
+import {
   BobViralCastShowcase,
   VIRAL_CAST_SHOWCASE_FRAMES,
 } from "./videos/showcase/ViralCastShowcase";
@@ -77,10 +85,36 @@ import {
   FastFoodRestaurantShort,
   FAST_FOOD_FRAMES,
 } from "./videos/fastFoodRestaurant/FastFoodRestaurantShort";
+import {
+  StopTheWeddingPt1Short,
+  STOP_THE_WEDDING_FRAMES,
+} from "./videos/stopTheWeddingPt1/StopTheWeddingPt1Short";
+import {
+  StopTheWeddingPt2Short,
+  STOP_THE_WEDDING_PT2_FRAMES,
+} from "./videos/stopTheWeddingPt2/StopTheWeddingPt2Short";
+import { TomPreview, TOM_PREVIEW_FRAMES } from "./videos/tenGuys/TomPreview";
+import { TenGuysShort, TEN_GUYS_FRAMES } from "./videos/tenGuys/TenGuysShort";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="StopTheWeddingPart1"
+        component={StopTheWeddingPt1Short}
+        durationInFrames={STOP_THE_WEDDING_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="StopTheWeddingPart2"
+        component={StopTheWeddingPt2Short}
+        durationInFrames={STOP_THE_WEDDING_PT2_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="FastFoodRestaurant"
         component={FastFoodRestaurantShort}
@@ -133,6 +167,22 @@ export const RemotionRoot: React.FC = () => {
         id="BobMainCastShowcase"
         component={BobMainCastShowcase}
         durationInFrames={MAIN_CAST_SHOWCASE_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BobMainCast3DShowcase"
+        component={BobMainCast3DShowcase}
+        durationInFrames={MAIN_CAST_3D_SHOWCASE_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Bob3DDemo30s"
+        component={Bob3DDemo30s}
+        durationInFrames={BOB_3D_DEMO_30S_FRAMES}
         fps={30}
         width={1080}
         height={1920}
@@ -325,6 +375,22 @@ export const RemotionRoot: React.FC = () => {
         id="PerfectCounterfeitShort"
         component={PerfectCounterfeitShort}
         durationInFrames={PERFECT_COUNTERFEIT_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TomPreview"
+        component={TomPreview}
+        durationInFrames={TOM_PREVIEW_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TenGuysShort"
+        component={TenGuysShort}
+        durationInFrames={TEN_GUYS_FRAMES}
         fps={30}
         width={1080}
         height={1920}

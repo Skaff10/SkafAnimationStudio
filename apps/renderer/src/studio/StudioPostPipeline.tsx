@@ -2,7 +2,7 @@ import React, { useEffect, useMemo } from "react";
 import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
-import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from "postprocessing";
+import { BlendFunction, BloomEffect, ChromaticAberrationEffect, NoiseEffect, ToneMappingEffect, ToneMappingMode, VignetteEffect } from "postprocessing";
 import { InkPass, LensBlur, GradeEffect, GRADES, GRADE_STRENGTH, studioGradeFor, type StudioGradeMode } from "./rendering";
 
 export interface StudioPostPipelineProps {
@@ -15,6 +15,12 @@ export interface StudioPostPipelineProps {
   enableLens?: boolean;
   enableBloom?: boolean;
   enableGrade?: boolean;
+  /** soft lens vignette darkness 0..1 (default 0.32) */
+  vignette?: number;
+  /** film grain opacity 0..0.2 (default 0.04) */
+  grain?: number;
+  /** chromatic aberration offset, e.g. 0.0035 pulse on impacts (default 0.0006) */
+  aberration?: number;
 }
 
 const makeStudioBloom = (intensity: number) => {
@@ -47,6 +53,9 @@ export const StudioPostPipeline: React.FC<StudioPostPipelineProps> = ({
   enableLens = true,
   enableBloom = true,
   enableGrade = true,
+  vignette = 0.32,
+  grain = 0.04,
+  aberration = 0.0006,
 }) => {
   const { camera, scene } = useThree();
 
@@ -57,6 +66,9 @@ export const StudioPostPipeline: React.FC<StudioPostPipelineProps> = ({
       bloom: makeStudioBloom(bloomIntensity),
       tone: new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }),
       grade: new GradeEffect(GRADES.day, GRADE_STRENGTH.day),
+      vig: new VignetteEffect({ offset: 0.32, darkness: 0.32 }),
+      noise: new NoiseEffect({ blendFunction: BlendFunction.OVERLAY, premultiply: true }),
+      ca: new ChromaticAberrationEffect({ offset: new THREE.Vector2(0.0006, 0.0006), radialModulation: true, modulationOffset: 0.35 }),
     }),
     [camera, scene, maxCoC, bloomIntensity]
   );
@@ -66,6 +78,9 @@ export const StudioPostPipeline: React.FC<StudioPostPipelineProps> = ({
   fx.lens.focus = Math.max(0.3, focus);
   fx.lens.cInf = cInf;
   studioGradeFor(fx.grade, lightMode);
+  fx.vig.darkness = vignette;
+  fx.noise.blendMode.opacity.value = grain;
+  fx.ca.offset.set(aberration, aberration * 0.8);
 
   const effects = useMemo(() => {
     const list: React.ReactElement[] = [];
@@ -77,6 +92,9 @@ export const StudioPostPipeline: React.FC<StudioPostPipelineProps> = ({
     if (enableBloom) list.push(<primitive key="bloom" object={fx.bloom} dispose={null} />);
     list.push(<primitive key="tone" object={fx.tone} dispose={null} />);
     if (enableGrade) list.push(<primitive key="grade" object={fx.grade} dispose={null} />);
+    list.push(<primitive key="ca" object={fx.ca} dispose={null} />);
+    list.push(<primitive key="vig" object={fx.vig} dispose={null} />);
+    list.push(<primitive key="noise" object={fx.noise} dispose={null} />);
     return list;
   }, [fx, enableInk, enableLens, enableBloom, enableGrade]);
 

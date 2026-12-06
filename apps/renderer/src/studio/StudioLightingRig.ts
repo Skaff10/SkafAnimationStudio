@@ -1,4 +1,6 @@
 import * as THREE from "three";
+import { enablePracticalLighting } from "./StudioPracticalTone";
+import type { StageLighting } from "./StudioRelight";
 import {
   LIGHTS,
   LOOK,
@@ -218,6 +220,9 @@ export class StudioLightingRig {
   private bgColor = new THREE.Color();
   private sunDir = new THREE.Vector3(0.5, 0.75, -0.4).normalize();
   private right = new THREE.Vector3();
+  private lastPreset: LightPreset | null = null;
+  private practicals: { h: PracticalLightHandle; color: string; base: number; distance: number }[] = [];
+  private patched = false;
   private minFrustum: number;
   private maxFrustum: number;
   private enableSky: boolean;
@@ -410,6 +415,11 @@ export class StudioLightingRig {
     this.hemi.intensity = L.hemiI;
     this.sun.color.set(L.sunCol);
     this.sun.intensity = L.sunI;
+    this.lastPreset = L;
+    if (!this.patched) {
+      this.patched = true;
+      enablePracticalLighting(scene);
+    }
 
     const dist = cam.position.distanceTo(target);
     let Rr = THREE.MathUtils.clamp(dist * 1.15 + 7, this.minFrustum, this.maxFrustum);
@@ -570,7 +580,7 @@ export class StudioLightingRig {
       group.add(bulb);
     }
 
-    return {
+    const handle: PracticalLightHandle = {
       group,
       pointLight,
       setIntensity: (k: number, flicker = 1) => {
@@ -584,6 +594,42 @@ export class StudioLightingRig {
       setPosition: (pos: [number, number, number]) => {
         group.position.set(...pos);
       },
+    };
+    this.practicals.push({ h: handle, color, base: baseIntensity, distance });
+    enablePracticalLighting(parent);
+    return handle;
+  }
+
+  /** Re-scan a subtree for twoTone materials that should receive practical (point) light. */
+  refreshPracticalLighting(root: THREE.Object3D): number {
+    return enablePracticalLighting(root);
+  }
+
+  /**
+   * Snapshot of the real scene lights for StudioCastStage so characters get the
+   * same sun direction/colour and practical lights (lantern, lamps) as the props.
+   * Pass the result as lighting in StudioCastStage.update(...).
+   */
+  stageLighting(): StageLighting {
+    const L = this.lastPreset ?? STUDIO_LIGHT_PRESETS.day.preset;
+    const sources = this.practicals
+      .filter((p) => p.h.group.visible && p.h.pointLight.intensity > 0.01)
+      .map((p) => {
+        const v = new THREE.Vector3();
+        p.h.group.getWorldPosition(v);
+        return {
+          pos: [v.x, v.y, v.z] as [number, number, number],
+          color: p.color,
+          intensity: Math.min(1.5, p.h.pointLight.intensity / Math.max(0.01, p.base)),
+          radius: Math.max(1.2, p.distance * 0.3),
+        };
+      });
+    return {
+      sunColor: L.sunCol,
+      sunStrength: Math.max(0.35, Math.min(1.3, L.sunI / 3.2)),
+      skyColor: L.sky,
+      groundColor: L.ground,
+      sources,
     };
   }
 

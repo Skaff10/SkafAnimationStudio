@@ -30,6 +30,13 @@ import {
   squashImpulse,
   blinkOnBeats,
   SparkEmitter,
+  ImpactBurst,
+  lightFlicker,
+  traumaShake,
+  traumaDecay,
+  rackFocus,
+  anticipatedPush,
+  crashZoom,
   DustMotes,
   SmokePuffs,
   createDiegeticSign,
@@ -170,7 +177,9 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
       seed: 131,
     });
 
-    return { env, stage, flame, flameMat, lanternLight, sparks, dust, smoke };
+    const burst = new ImpactBurst(env.root, { origin: [0, 1.3, -1.05], radius: 0.95, shards: 24, color: "#ffd9a0", hdr: 2.8, seed: 5 });
+
+    return { env, stage, flame, flameMat, lanternLight, sparks, dust, smoke, burst };
   }, [kit]);
 
   // -------------------------------------------------------------------------
@@ -194,6 +203,7 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
   // -------------------------------------------------------------------------
   let camState: { pos: V3; look: V3; fov: number; roll: number; focusPoint: V3 };
   let cInf: number = DOF_PRESETS.MILD;
+  let focusShift = 0;
 
   if (f < 105) {
     // Act 1 (0..3.5s): Spline crane sweep from elevated town view into auto-framed 2-shot
@@ -234,7 +244,7 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
     cInf = DOF_PRESETS.MEDIUM;
   } else if (f < 255) {
     // Act 3a (7.0..8.5s): Snappy springPush macro insert on glowing brass lantern + sparks + sign
-    const sp = springPush(f, 210, 16, 0.07);
+    const sp = Math.max(-0.05, anticipatedPush(f, 210, 16, 0.07));
     const macroPos: V3 = [0.22, 1.24, 0.35];
     const macroLook: V3 = [0.0, 1.14, -1.15];
     camState = {
@@ -245,11 +255,14 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
       focusPoint: [0.0, 1.06, -1.05],
     };
     cInf = DOF_PRESETS.EXTREME;
+    // Rack focus from the lantern to the sign behind it as the shot settles
+    focusShift = rackFocus(f, 232, 18, 0, 0.45);
   } else {
     // Act 3b (8.5..10.0s): Cut back to 2-shot with handheld drift + impact kick
     const drift = handheldDrift(t, 0.022, 0.0038, 9);
+    const shake = traumaShake(t, traumaDecay(f, 255, 0.9, 8), 4);
     const kicked = applyKick(
-      applyDrift({ pos: twoShot.pos, look: twoShot.look, fov: 38, roll: 0 }, drift),
+      applyDrift(applyDrift({ pos: twoShot.pos, look: twoShot.look, fov: crashZoom(f, 255, 38, 0.93, 5), roll: 0 }, drift), shake),
       kickAt(t, [[255 / 30, 1.25]])
     );
     camState = { ...kicked, focusPoint: twoShot.focusPoint };
@@ -257,7 +270,8 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
   }
 
   const cam = camera as THREE.PerspectiveCamera;
-  const { focusDistance, target } = applyCamera(cam, camState);
+  const { focusDistance: fd0, target } = applyCamera(cam, camState);
+  const focusDistance = fd0 + focusShift;
 
   // -------------------------------------------------------------------------
   // Lighting: Smooth Day -> Golden -> Night blend + Practical Lantern Ignition
@@ -286,13 +300,15 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
 
   // Practical light + VFX ramp up on ignition (f = 135)
   const ignite = springStep(f, 135, 18, 0.14);
-  const flicker = 1 + 0.08 * Math.sin(t * 17.3) + 0.04 * Math.cos(t * 29.1);
+  const flicker = lightFlicker(t, "candle", 2);
   world.lanternLight.setIntensity(ignite, flicker);
   world.flame.visible = ignite > 0.02;
   world.flame.scale.setScalar(Math.max(0.01, ignite * (0.95 + 0.12 * Math.sin(t * 19))));
   world.sparks.update(t, ignite);
   world.smoke.update(t, ignite * 0.9);
   world.dust.update(t, 0.18 + 0.45 * clamp01((f - 110) / 60));
+  world.burst.update(f, 255, camera);
+  const caPulse = 0.0006 + 0.006 * traumaDecay(f, 255, 1, 5);
 
   // -------------------------------------------------------------------------
   // Character Acting: Continuous arm angles, squash/stretch, beat blinks, 2D FX
@@ -387,12 +403,12 @@ const UpgradeShowcaseInner: React.FC<{ kit: Kit }> = ({ kit }) => {
     },
   ];
 
-  world.stage.update(places, cam, sunDir, { actorShadow: preset.actorShadow, lightMode: gradeMode });
+  world.stage.update(places, cam, sunDir, { actorShadow: preset.actorShadow, lightMode: gradeMode, lighting: world.env.rig.stageLighting() });
 
   return (
     <>
       <primitive object={world.env.root} dispose={null} />
-      <StudioPostPipeline focus={focusDistance} cInf={cInf} lightMode={gradeMode} />
+      <StudioPostPipeline focus={focusDistance} cInf={cInf} lightMode={gradeMode} aberration={caPulse} />
     </>
   );
 };

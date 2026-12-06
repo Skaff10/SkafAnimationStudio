@@ -205,6 +205,15 @@
       "locked": true,
       "instruct": "Bright, chirpy, high-energy young male fast-food cashier with customer-service pep, slightly clueless and relentlessly cheerful.",
       "notes": "PERMANENT limited guest voice for the episode-014 fast-food cashier."
+    },
+    "tom": {
+      "mode": "custom_voice",
+      "speaker": "dylan",
+      "language": "English",
+      "seed": 5505,
+      "locked": true,
+      "instruct": "Loud, boastful, overly confident young male friend bragging with theatrical energy that cracks under pressure.",
+      "notes": "Guest voice for Tom (episode-017 Ten Guys)."
     }
   }
 }

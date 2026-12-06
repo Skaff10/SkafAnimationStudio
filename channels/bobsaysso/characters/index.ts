@@ -7,6 +7,12 @@ export {
   MAIN_CAST_SCALES,
   type MainCastOpts,
 } from "./mainCast";
+export {
+  BOB_BLUEPRINT,
+  JACK_BLUEPRINT,
+  CAL_BLUEPRINT,
+  MAIN_CAST_3D,
+} from "./mainCast3D";
 export * from "./bob-anim";
 export * from "../../../apps/renderer/src/videos/gravity/characters";
 export {

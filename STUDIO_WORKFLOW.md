@@ -1,6 +1,6 @@
 # Skaf Animation Studio — Bob Says So Production Loop
 
-This document defines the end-to-end production workflow for **Bob Says So** (`channels/bobsaysso/`), using **Qwen3-TTS** for voices, **Bob / Jack / Cal** (`channels/bobsaysso/characters/mainCast.ts`) as the recurring main cast, and the upgraded **Studio P0–P3** rendering stack (`apps/renderer/src/studio/`).
+This document defines the end-to-end production workflow for **Bob Says So** (`channels/bobsaysso/`), using **Qwen3-TTS** for voices, **Bob / Jack / Cal** (`channels/bobsaysso/characters/mainCast3D.ts`) + `createCharacterBlueprint` on the **3D Procedural Character System** (`apps/renderer/src/studio/character3d/`), and the upgraded **Studio P0–P3** rendering stack (`apps/renderer/src/studio/`).
 
 ---
 
@@ -10,7 +10,8 @@ This document defines the end-to-end production workflow for **Bob Says So** (`c
 | :--- | :--- |
 | **Channel** | **Bob Says So** (`channels/bobsaysso/`) |
 | **Format** | Dialogue-driven & situation-based relatable comedy/storytelling (narration optional) |
-| **Main Cast** | **Bob** (`drawBob`, `1.0`), **Jack** (`drawJack`, `1.0`), **Cal** (`drawCal`, `1.13`) in `channels/bobsaysso/characters/mainCast.ts` |
+| **Main Cast (3D)** | **Bob** (`BOB_BLUEPRINT`), **Jack** (`JACK_BLUEPRINT`), **Cal** (`CAL_BLUEPRINT`) (`MAIN_CAST_3D` in `channels/bobsaysso/characters/mainCast3D.ts`), rendered via `Studio3DCharacter` (`apps/renderer/src/studio/character3d/`) |
+| **Guest Cast (3D)** | Built with `createCharacterBlueprint(...)` (never hand-coded 300-line drawers) |
 | **Voices** | Local **Qwen3-TTS** (`tools/qwen3-tts/`, locked per-character profiles in `channels/bobsaysso/voice_profiles.json`) + `faster-whisper` word alignment |
 | **Target Output** | `45–60 s`, `1080×1920` (`9:16`), `30 fps`, mastered to `-15 LUFS` |
 
@@ -45,14 +46,13 @@ This document defines the end-to-end production workflow for **Bob Says So** (`c
    ```
 
 ### Stage 3 — Upgraded Studio P0–P3 Scene & Character Animation
-1. **Canonical Visual Templates:** Follow `apps/renderer/src/videos/showcase/UpgradeShowcase.tsx` (`BobUpgradeShowcase`, `renders/showcase/bob_upgrade_10s_1080p.mp4`) and `MainCastShowcase.tsx` (`BobMainCastShowcase`). Do **not** use the old `BridgeShort` composition as a template.
+1. **Canonical Visual Templates:** Follow `apps/renderer/src/videos/showcase/Bob3DDemo30s.tsx` (`Bob3DDemo30s`, `renders/showcase/bob_3d_demo_30s_1080p.mp4`), `MainCast3DShowcase.tsx` (`BobMainCast3DShowcase`), and `UpgradeShowcase.tsx` (`BobUpgradeShowcase`, `renders/showcase/bob_upgrade_10s_1080p.mp4`). Do **not** use the old `BridgeShort` composition as a template.
 2. **Camera & 9:16 Framing (P0 — `StudioCamera`):**
    - Use `frameSubjects9x16` so characters and signs stay unclipped and cleanly above the ~68% caption band.
    - Use `splineCam`, `orbitCam`, `springPush`, `handheldDrift`, `applyDrift`, `kickAt`, `applyCamera`, and `DOF_PRESETS` (`0`, `6`, `11`, `14`, `16` — never `cInf` in `0.1–3.9`).
-3. **Characters, Acting & Lip Sync (P1 — `StudioCastStage` + `mainCast.ts` + `StudioActing` + `bob-anim` library):**
-   - Render Bob, Jack, and Cal via `StudioCastStage` using `drawBob`, `drawJack`, `drawCal`, and `MAIN_CAST_SCALES`.
-   - **Bob MUST be animated with the reusable Bob Animation Library** (`channels/bobsaysso/characters/bob-anim/`) — see the mandatory section **"Bob Animation Library (Mandatory for Every Episode)"** below. Never hand-roll Bob poses, walk cycles, sit poses, or prop-holding arms.
-   - Drive expressive acting with `springStep`, `squashImpulse`, `blinkOnBeats`, `lipSyncFromWords(f, WORD_TIMINGS, speaker)`, and 2D comic `reaction` overlays (for Bob these flow through the library's `lipSync` and `expression` layers).
+3. **Characters, Acting & Lip Sync (P1 — `Studio3DCharacter` + `mainCast3D.ts`):**
+   - For **all new episodes**, instantiate `Studio3DCharacter` with `BOB_BLUEPRINT`, `JACK_BLUEPRINT`, `CAL_BLUEPRINT` (`channels/bobsaysso/characters/mainCast3D.ts`) and `createCharacterBlueprint(...)` for guest characters, driving them via `character.animate(...)` (see **"3D Procedural Character System"** below).
+   - Legacy 2D-in-3D episodes use `StudioCastStage` + `mainCast.ts` + `bob-anim/` (documented below for reference).
 4. **Lighting, Practicals & Sets (P2 — `StudioLightingRig` + `Batch` + `paint.ts` + Kenney Kit):**
    - Use `StudioLightingRig` (`4096×4096` shadows, `untone()` sky/fog, `updateBlended` for smooth mood arcs, and `addPracticalLight` for local pools/cones/HDR glow).
    - Use `twoTone(...)` / `lam(...)` on all world meshes (never raw `MeshStandardMaterial`), `paint.ts` HD textures, 3D architectural relief, and `loadKit()` + `prop()` + `kitClone()`.
@@ -63,7 +63,45 @@ This document defines the end-to-end production workflow for **Bob Says So** (`c
 
 ---
 
-## Bob Animation Library (Mandatory for Every Episode)
+## 3D Procedural Character System (Mandatory for All New Episodes)
+
+All new **Bob Says So** episodes must use the 3D procedural character system in `apps/renderer/src/studio/character3d/` (exported from `@skaf/studio`) together with `BOB_BLUEPRINT`, `JACK_BLUEPRINT`, and `CAL_BLUEPRINT` (`MAIN_CAST_3D` in `channels/bobsaysso/characters/mainCast3D.ts`).
+
+### Blueprint Factory for Upcoming / Guest Characters
+Never write 300-line custom 2D `Pen` drawers for new episodic characters. Define every guest character as a ~15-line `createCharacterBlueprint(...)` config:
+- **Body Archetypes (`BodyArchetypeId`, normalized to Head Width `H = 1.0`):** `standard`, `tall`, `short_elderly`, `child`, `wide_chunky`.
+- **Sleek Reference-Matched Hair (`HairArchetypeId`):** `none`, `side_part`, `tufted`, `pompadour`, `bun` (with optional `bunPinColor`), `balding`, `tousled_sweep`, `fade_puffs`, `wavy_undercut`.
+- **Pitched Hats (`HatArchetypeId`, default `-10°` X-pitch):** `none`, `cap`, `beanie`, `chef_toque`, `stetson`, `police_cap`, `helmet`.
+- **1024×512 Outfits (`OutfitPatternId` + `pantsColor` / `beltColor`):** `hoodie_open`, `bomber_jacket`, `utility_overshirt`, `apron`, `dress` (includes 3D flared skirt trim), `suit_tie`, `overalls`, `uniform`, `tshirt_stripe`, `solid`.
+- **Outlines & Shading:** Automatically shaded with `twoTone()` and outlined in plum ink (`#241726`, `includeLimbs: false`) with `noInkFallback(root)` isolation.
+
+### `character.animate(opts)` Capabilities
+| Feature | Available Controls |
+| :--- | :--- |
+| **Locomotion (`state`)** | `IDLE`, `WALK` (Z-roll waddle + 75ms head lag), `RUN` (15% aerial phase), `SNEAK` (`-0.22H` crouch + counter-pitched head), `SIT` (`chair`, `front_splayed`, `lounge`, `ground_lean`, `slumped` + `standToSitProgress`), `CRAWL`, `LADDER`, `ZERO_G` |
+| **Gestures (`gesture`)** | `none`, `hands_on_hips`, `arms_crossed`, `point` (`pointTargetLocal`), `arms_up_panic`, `shrug`, `facepalm`, `clap`, `cheer`, `wave` |
+| **Face (`face`)** | 17 `Expression3DId` presets (`neutral`, `deadpan`, `happy`, `grin`, `smug`, `wink`, `shock`, `panic`, `angry`, `rage`, `worried`, `nervous`, `wince`, `sleep`, `hypno`, `blowing`, `talking`), 2D FX (`sweat`, `head_shake`, `anger_sparks`, `blush`), deterministic auto-blink, and `7–10 Hz` speech lip-snap (`isSpeaking`) |
+| **Physics & Framing** | `headBeatTimeSec` (`1.0 → 1.07 → 1.0` over `0.15s`), `squashImpulseTimeSec` / `squashImpulseAmp`, `cameraWorldPos` (`20%–35%` head camera cheat), `leftArm.propSocket` / `rightArm.propSocket`, and `setHandMode("nub" \| "mitten")` |
+
+### Minimal Per-Frame Template
+```ts
+// 1. Instantiate once in useMemo & mount under env.root (dispose in cleanup useEffect):
+const bob = new Studio3DCharacter(BOB_BLUEPRINT);
+env.root.add(bob.root);
+
+// 2. Drive each frame inside the scene component:
+bob.animate({
+  state: "WALK",
+  timeSec: f / 30,
+  gesture: "none",
+  face: { expression: "talking", isSpeaking: true, timeSec: f / 30, seed: 1 },
+  cameraWorldPos: camPosVec3,
+});
+```
+
+---
+
+## Bob Animation Library (Legacy 2D-in-3D Reference)
 
 Every episode featuring Bob **must** use the permanent animation library in `channels/bobsaysso/characters/bob-anim/` (import from `channels/bobsaysso/characters/bob-anim`, i.e. `index.ts`). Do not recreate animations from scratch, and do not use the legacy `drawBobCharacter` poses for Bob when a library clip exists. (Jack and Cal animations are not built yet — use `drawJack` / `drawCal` until they are added.)
 
@@ -111,7 +149,7 @@ places.push({
 ---
 
 ### Stage 4 — Preview Inspection, Gated Render & QA
-1. Render preview stills (`npx remotion still`) and visually inspect framing, expressions, ground contact, lighting, **and Bob's library-driven contact points (feet on floor, seat/table clearance, hands on props, no clipping)** before full render.
+1. Render preview stills (`npx remotion still`) and visually inspect 3D character framing, hair/outfit `+Z` alignment, connected limbs, grounded feet, lighting, and prop socket contact before full render.
 2. **Mandatory Production Render Gate (`render:episode`):** Always render via `npm run render:episode`, which enforces `typecheck`, `check:bridge`, and `check:visual`:
    ```powershell
    Push-Location D:\SkafAnimationStudio\apps\renderer

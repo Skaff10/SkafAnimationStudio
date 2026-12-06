@@ -13,6 +13,9 @@ import {
   type BobPose,
   type BobReaction,
   drawArmLimb,
+  evalMotion,
+  type MotionId,
+  type ArmAng,
   type HandShape,
 } from "../../../apps/renderer/src/studio";
 
@@ -54,6 +57,10 @@ export interface MainCastOpts {
   reactionPhase?: number;
   facing?: -1 | 0 | 1;
   light?: number;
+  /** Procedural body motion (works in both front and side view). See StudioMotions.ts */
+  motion?: MotionId;
+  /** cyclic motions: phase in cycles; one-shots: progress 0..1. Use motionProgress(). */
+  motionT?: number;
 }
 
 type CastId = "bob" | "jack" | "cal";
@@ -539,14 +546,16 @@ function drawCastMember(p: Pen, spec: CastSpec, opts: MainCastOpts = {}): void {
     armR,
     reaction = "none",
     reactionPhase = 0,
-    facing = 0,
+    facing: facingOpt = 0,
     light = rad(-120),
   } = opts;
 
   const side = view === "side";
+  const mo = opts.motion ? evalMotion(opts.motion, opts.motionT ?? 0) : null;
+  const facing = mo && !side && mo.headTurn ? mo.headTurn : facingOpt;
   const lid = blink === true ? 1 : Number(blink) || 0;
   const two = Math.PI * 2;
-  const sq = clamp(squash, -0.25, 0.25);
+  const sq = clamp(squash + (mo ? mo.squash + (side ? 0 : mo.pitch * 0.0012) : 0), -0.25, 0.25);
 
   const baseH = headBlob(spec.seed, spec.headA, side ? 1 : facing);
   const H: Blob = {
@@ -560,13 +569,14 @@ function drawCastMember(p: Pen, spec: CastSpec, opts: MainCastOpts = {}): void {
   const W = 2 * H.a;
   const HH = 2 * H.b;
   const u = W / 100;
-  const sole = 975 - bounce;
+  const sole = 975 - bounce - (mo ? mo.bounce * HH : 0);
   const vScale = 1 - sq;
   const tall = (1 + spec.torsoLen * vScale + spec.legsLen * vScale) * HH;
   const bob = pose === "walk" ? 0.018 * tall * Math.cos(2 * two * phase) : 0;
-  const torsoBot = pose === "sit" ? sole - 0.2 * HH * vScale : sole - spec.legsLen * vScale * HH + bob;
+  const hipDropPx = mo ? mo.hipDrop * HH : 0;
+  const torsoBot = (pose === "sit" ? sole - 0.2 * HH * vScale : sole - spec.legsLen * vScale * HH + bob) + hipDropPx;
   const chin = torsoBot - spec.torsoLen * vScale * HH;
-  const hc = chin - H.b;
+  const hc = chin - H.b + (mo ? mo.headDrop * HH + (side ? 0 : mo.headPitch * 0.0035 * HH) : 0);
   const hipY = torsoBot - 0.12 * HH * vScale;
   const thick = thickAngle(light);
   const ow = 4.9 * u;
@@ -606,7 +616,38 @@ function drawCastMember(p: Pen, spec: CastSpec, opts: MainCastOpts = {}): void {
     }
   };
 
-  if (pose === "sit") {
+  if (mo) {
+    // Motion legs: two-bone IK from the (possibly dropped) hip to a posed foot
+    const restLen = (spec.legsLen * vScale - 0.12 * vScale) * HH - 4 * u;
+    const seg = (restLen * 0.985) / 2;
+    const stanceWm = spec.id === "bob" ? 19 : spec.id === "jack" ? 13 : 17;
+    for (const s of [-1, 1] as const) {
+      const lg = s < 0 ? mo.legL : mo.legR;
+      const hx = 300 + (side ? s * 4 * u : s * (stanceWm * 0.72) * u);
+      const fx = side ? 300 + s * 3 * u + lg.fwd * HH : 300 + s * stanceWm * u + s * lg.out * HH;
+      const fy = sole - 4 * u - lg.lift * HH;
+      let dx = fx - hx;
+      let dy = fy - hipY;
+      let D = Math.hypot(dx, dy) || 1;
+      const maxD = seg * 2 * 0.999;
+      const fxc = D > maxD ? hx + (dx / D) * maxD : fx;
+      const fyc = D > maxD ? hipY + (dy / D) * maxD : fy;
+      dx = fxc - hx;
+      dy = fyc - hipY;
+      D = Math.hypot(dx, dy) || 1;
+      const hh = Math.sqrt(Math.max(0, seg * seg - (D / 2) * (D / 2)));
+      let nx = -dy / D;
+      let ny = dx / D;
+      const bendDir: P2 = side ? [1, 0.25] : [s * 0.7, 0.1];
+      if (nx * bendDir[0] + ny * bendDir[1] < 0) {
+        nx = -nx;
+        ny = -ny;
+      }
+      const k: P2 = [hx + dx / 2 + nx * hh, hipY + dy / 2 + ny * hh];
+      p.stroke(curve([hx, hipY], k, [fxc, fyc]), spec.limbW * u, side && s < 0 ? farLegCol : legCol);
+      drawShoe(fxc, fyc, s);
+    }
+  } else if (pose === "sit") {
     for (const s of [-1, 1]) {
       const h: P2 = [300 + s * (spec.torsoW * 16) * u, hipY];
       const k: P2 = [300 + s * 34 * u, hipY + 0.2 * HH];
